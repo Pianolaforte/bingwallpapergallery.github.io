@@ -1,4 +1,148 @@
 {
+  "SanibelMangroves": {
+    "name": "SanibelMangroves",
+    "urlbase": "/th?id=OHR.SanibelMangroves_EN-US7417090778",
+    "date": "20261205",
+    "dateFormatted": "December 05, 2026",
+    "markets": [
+      {
+        "code": "en-US",
+        "name": "US",
+        "flag": "us"
+      },
+      {
+        "code": "en-GB",
+        "name": "UK",
+        "flag": "gb"
+      },
+      {
+        "code": "en-CA",
+        "name": "CA",
+        "flag": "ca"
+      },
+      {
+        "code": "de-DE",
+        "name": "DE",
+        "flag": "de"
+      },
+      {
+        "code": "fr-FR",
+        "name": "FR",
+        "flag": "fr"
+      },
+      {
+        "code": "it-IT",
+        "name": "IT",
+        "flag": "it"
+      },
+      {
+        "code": "es-ES",
+        "name": "ES",
+        "flag": "es"
+      },
+      {
+        "code": "pt-BR",
+        "name": "BR",
+        "flag": "br"
+      },
+      {
+        "code": "ja-JP",
+        "name": "JP",
+        "flag": "jp"
+      },
+      {
+        "code": "zh-CN",
+        "name": "CN",
+        "flag": "cn"
+      },
+      {
+        "code": "en-IN",
+        "name": "IN",
+        "flag": "in"
+      }
+    ],
+    "titles": {
+      "en-US": "Life along the water's edge. Bowman's Beach Mangrove Canal, Sanibel Island, Florida",
+      "en-GB": "Life along the water's edge. Bowman's Beach Mangrove Canal, Sanibel Island, Florida",
+      "en-CA": "Life along the water's edge. Bowman's Beach Mangrove Canal, Sanibel Island, Florida",
+      "de-DE": "Leben am Wasser. Mangrovenkanal, Sanibel Island, Florida",
+      "fr-FR": "Entre plage et mangrove. Canal dans les mangroves, île de Sanibel",
+      "it-IT": "Dove l’acqua incontra la vita",
+      "es-ES": "La vida a la orilla del agua. Canal de manglares de Bowman's Beach, Isla de Sanibel",
+      "pt-BR": "O mangue tá cheio de vida",
+      "ja-JP": "水辺に息づく命. ボウマンズ・ビーチのマングローブ水路",
+      "zh-CN": "鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国",
+      "en-IN": "Life along the water's edge. Bowman's Beach Mangrove Canal, Sanibel Island, Florida"
+    },
+    "copyrights": {
+      "en-US": "Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)",
+      "en-GB": "Bowman's Beach Mangrove Canal, Sanibel Island, Florida, USA (© Diana Robinson Photography/Getty Images)",
+      "en-CA": "Bowman's Beach Mangrove Canal, Sanibel Island, Florida, USA (© Diana Robinson Photography/Getty Images)",
+      "de-DE": "Bowman’s Beach Mangrovenkanal, Sanibel Island, Florida, USA (© Diana Robinson Photography/Getty Images)",
+      "fr-FR": "Mangroves sur l’île de Sanibel, Floride, États-Unis (© Diana Robinson Photography/Getty Images)",
+      "it-IT": "Canale tra le mangrovie, Bowman's Beach, Sanibel Island, Florida, USA (© Diana Robinson Photography/Getty Images)",
+      "es-ES": "Canal de manglares de Bowman's Beach, Isla de Sanibel, Florida, EE. UU. (© Diana Robinson Photography/Getty Images)",
+      "pt-BR": "Canal de manguezal de Bowman's Beach, Ilha de Sanibel, Flórida, EUA  (© Diana Robinson Photography/Getty Images)",
+      "ja-JP": "ボウマンズ・ビーチのマングローブ水路、サニベル島、フロリダ州、アメリカ (© Diana Robinson Photography/Getty Images)",
+      "zh-CN": "鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)",
+      "en-IN": "Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)"
+    },
+    "descs": {
+      "en-US": "At Bowman's Beach, a tranquil canal winds through a lush coastal landscape. Mangroves thrive along the water's edge, stabilizing the shoreline and filtering the water. Their intricate root systems create a valuable habitat for fish, alligators, and the occasional manatee, while protecting shorelines from erosion, waves, and storm surges. Their overhead branches host birds like osprey, herons, and egrets. In today's image, the rippling canal reflects a wash of pink, purple, and blue across the sky, creating a calm and colorful view of Florida's coast.",
+      "en-GB": "At Bowman's Beach, a tranquil canal winds through a lush coastal landscape. Mangroves thrive along the water's edge, stabilising the shoreline and filtering the water. Their intricate root systems create a valuable habitat for fish, alligators and the occasional manatee, while helping to protect the coastline from erosion and the effects of waves and storm surges. Their branches provide perches for birds such as ospreys, herons and egrets. In today's image, the still canal reflects a wash of pink, purple and blue across the sky, creating a calm and colourful view of Florida's coast.",
+      "en-CA": "At Bowman's Beach, a tranquil canal winds through a lush coastal landscape. Mangroves thrive along the water's edge, stabilizing the shoreline and filtering the water. Their intricate root systems create a valuable habitat for fish, alligators and the occasional manatee, while protecting shorelines from erosion, waves and storm surges. Their overhead branches host birds like osprey, herons and egrets. In today's image, the still canal reflects a wash of pink, purple and blue across the sky, creating a calm and colourful view of Florida's coast.",
+      "de-DE": "Am Bowman’s Beach schlängelt sich ein ruhiger Kanal durch eine üppige Küstenlandschaft. Mangroven gedeihen am Ufer, stabilisieren die Küstenlinie und filtern das Wasser. Ihr komplexes Wurzelsystem schafft einen wertvollen Lebensraum für Fische, Alligatoren und gelegentlich auch Manatis und schützt gleichzeitig die Küsten vor Erosion, hohen Wellen und Sturmfluten. In ihren überhängenden Ästen nisten Vögel wie Fischadler, Reiher und Silberreiher. Auf dem heutigen Bild spiegelt der stille Kanal ein Farbenspiel aus Rosa, Violett und Blau am Himmel wider und schafft so einen ruhigen und farbenfrohen Blick auf die Küste Floridas.",
+      "fr-FR": "Près de la plage de Bowman, ce canal paisible serpente à travers la mangrove. Sa végétation dense favorise la stabilisation du rivage et filtre l'eau qui s’écoule. Son système racinaire complexe offre un habitat précieux aux poissons, aux alligators et, parfois, aux lamantins, tout en protégeant les côtes de l'érosion, des vagues et des tempêtes. Les branches au-dessus de l'eau abritent des oiseaux tels que des balbuzards, des hérons et des aigrettes. Sur l'image, le canal reflète des nuances de rose, de violet et de bleu qui colorent le ciel, offrant une vision sereine du littoral de la Floride.",
+      "es-ES": "En Bowman's Beach, un tranquilo canal serpentea por un exuberante paisaje costero. Los manglares prosperan a la orilla del agua, estabilizan la costa y filtran el agua. Sus intrincados sistemas de raíces crean un valioso hábitat para peces, caimanes y algún que otro manatí, a la vez que protegen el litoral de la erosión, las olas y las marejadas ciclónicas. Sus ramas superiores acogen aves como águilas pescadoras, garzas y garcetas. En la imagen de hoy, el canal en calma refleja en el cielo un baño de rosa, púrpura y azul, y crea una vista serena y colorida de la costa de Florida.",
+      "ja-JP": "水辺に息づく命. ボウマンズ・ビーチのマングローブ水路、サニベル島、フロリダ州、アメリカ. フロリダ州のサニベル島にあるボウマンズ・ビーチでは、緑豊かなマングローブの間を静かな水路が流れています。水辺に育つマングローブの複雑な根は、魚などの生き物のすみかとなり、海岸を波や浸食から守る役割も果たしています。枝にはミサゴやサギなどの鳥たちが集まり、運がよければマナティーに出会えることもあります。穏やかな水面にはピンクや紫、青に染まった空が映り込み、美しい景色が広がっています。",
+      "en-IN": "At Bowman's Beach, a tranquil canal winds through a lush coastal landscape. Mangroves thrive along the water's edge, stabilising the shoreline and filtering the water. Their intricate root systems create a valuable habitat for fish, alligators and the occasional manatee, while protecting shorelines from erosion, waves and storm surges. Their overhead branches host birds like osprey, herons and egrets. In today's image, the still canal reflects a wash of pink, purple and blue across the sky, creating a calm and colourful view of Florida's coast.",
+      "it-IT": "A Bowman’s Beach, un tranquillo canale si snoda tra le rigogliose mangrovie di Sanibel Island, sulla costa della Florida. Le intricate radici degli alberi proteggono la riva da erosione e mareggiate, offrendo rifugio a pesci, alligatori e lamantini. Tra i rami delle mangrovie trovano invece riparo falchi pescatori, aironi e garzette. Nell’immagine di oggi, questo placido specchio d’acqua riflette le suggestive sfumature rosa, viola e azzurre del cielo. Per un momento, il canale raccoglie tutti i colori della sera, mentre la vita continua a scorrere, discreta, lungo le sue rive.",
+      "pt-BR": "Em Bowman's Beach, um canal tranquilo serpenteia por uma paisagem costeira exuberante. Os manguezais prosperam ao longo das margens, estabilizando a costa e filtrando a água. Seus complexos sistemas radiculares criam um habitat valioso para peixes, jacarés e, ocasionalmente, peixes-boi, ao mesmo tempo em que protegem a costa contra a erosão, as ondas e as marés de tempestade. Seus galhos, que se estendem sobre a água, servem de abrigo para aves como águias-pescadoras, garças e garças-brancas. Na imagem de hoje, as águas calmas do canal refletem tons de rosa, roxo e azul que se espalham pelo céu, criando uma vista serena e colorida da costa da Flórida.",
+      "zh-CN": "在鲍曼海滩，一条宁静的运河蜿蜒穿过葱郁的海岸景观。红树林植物沿水边繁茂生长，稳固海岸线并过滤水质。它们盘根错节的根系为鱼类、短吻鳄和偶尔到访的海牛营造了宝贵的栖息地，同时保护海岸免受侵蚀、海浪和风暴潮的冲击。头顶的枝杈则成为鱼鹰、鹭类和白鹭类等鸟儿的栖息之所。今天的照片中，平静的运河映出天空中交织的粉色、紫色和蓝色，呈现出佛罗里达州海岸宁静而绚丽的景致。"
+    },
+    "quickFacts": {
+      "zh-CN": "红树通过根部过滤盐分，而黑红树和白红树则通过叶片上的盐腺排盐，以适应潮汐带来的海水。"
+    },
+    "captions": {
+      "en-US": "Bowman's Beach Mangrove Canal, Sanibel Island, Florida",
+      "en-GB": "Bowman's Beach Mangrove Canal, Sanibel Island, Florida",
+      "en-CA": "Bowman's Beach Mangrove Canal, Sanibel Island, Florida",
+      "de-DE": "Mangrovenkanal, Sanibel Island, Florida",
+      "fr-FR": "Canal dans les mangroves, île de Sanibel",
+      "it-IT": "",
+      "es-ES": "Canal de manglares de Bowman's Beach, Isla de Sanibel",
+      "pt-BR": "",
+      "ja-JP": "ボウマンズ・ビーチのマングローブ水路",
+      "zh-CN": "",
+      "en-IN": "Bowman's Beach Mangrove Canal, Sanibel Island, Florida"
+    },
+    "copyrightlinks": {
+      "en-US": "https://www.bing.com/search?q=Bowmans+Beach+Mangrove+Canal+Sanibel+Island+Florida&form=hpcapt&filters=HpDate%3a%2220261205_0800%22",
+      "en-GB": "https://www.bing.com/search?q=Bowmans+Beach+Mangrove+Canal+Sanibel+Island+Florida&form=hpcapt&filters=HpDate%3a%2220261205_0000%22",
+      "en-CA": "https://www.bing.com/search?q=Bowmans+Beach+Mangrove+Canal+Sanibel+Island+Florida&form=hpcapt&filters=HpDate%3a%2220261205_0500%22",
+      "de-DE": "https://www.bing.com/search?q=Bowmans+Beach+Mangrovenkanal%2c+Sanibel+Island%2c+Florida&form=hpcapt&filters=HpDate%3a%2220261204_2300%22",
+      "fr-FR": "https://www.bing.com/search?q=canal+dans+mangrove+bowman%27s+beach+sanibel&form=hpcapt&filters=HpDate%3a%2220261204_2300%22",
+      "it-IT": "https://www.bing.com/search?q=Canale+tra+Mangrovie+Bowmans+Beach+Sanibel+Island+Florida&form=hpcapt",
+      "es-ES": "https://www.bing.com/search?q=Canal+de+Manglares+de+Bowmans+Beach+Isla+Sanibel+Florida&form=hpcapt&filters=HpDate%3a%2220261204_2300%22",
+      "pt-BR": "https://www.bing.com/search?q=Canal+de+manguezal+de+Bowmans+Beach+Ilha+de+Sanibel+Fl%c3%b3rida&form=hpcapt&mkt=pt-br",
+      "ja-JP": "https://www.bing.com/search?q=%e3%83%9c%e3%82%a6%e3%83%9e%e3%83%b3%e3%82%ba%e3%83%bb%e3%83%93%e3%83%bc%e3%83%81+%e3%83%9e%e3%83%b3%e3%82%b0%e3%83%ad%e3%83%bc%e3%83%96+%e3%82%b5%e3%83%8b%e3%83%99%e3%83%ab%e5%b3%b6+%e3%83%95%e3%83%ad%e3%83%aa%e3%83%80&form=hpcapt&filters=HpDate%3a%2220261204_1500%22",
+      "zh-CN": "https://www.bing.com/search?q=%e9%b2%8d%e6%9b%bc%e6%b5%b7%e6%bb%a9%e7%ba%a2%e6%a0%91%e6%9e%97%e8%bf%90%e6%b2%b3+%e8%90%a8%e5%b0%bc%e8%b4%9d%e5%b0%94%e5%b2%9b+%e4%bd%9b%e7%bd%97%e9%87%8c%e8%be%be%e5%b7%9e&form=hpcapt&mkt=zh-cn",
+      "en-IN": "https://www.bing.com/search?q=Bowmans+Beach+Mangrove+Canal+Sanibel+Island+Florida&form=hpcapt&filters=HpDate%3a%2220261204_1830%22"
+    },
+    "urlbases": {
+      "en-US": "/th?id=OHR.SanibelMangroves_EN-US7417090778",
+      "en-GB": "/th?id=OHR.SanibelMangroves_EN-GB6051247615",
+      "en-CA": "/th?id=OHR.SanibelMangroves_EN-CA0289941743",
+      "de-DE": "/th?id=OHR.SanibelMangroves_DE-DE2071542938",
+      "fr-FR": "/th?id=OHR.SanibelMangroves_FR-FR5951256915",
+      "it-IT": "/th?id=OHR.SanibelMangroves_IT-IT1241747655",
+      "es-ES": "/th?id=OHR.SanibelMangroves_ES-ES6056121075",
+      "pt-BR": "/th?id=OHR.SanibelMangroves_PT-BR5211681438",
+      "ja-JP": "/th?id=OHR.SanibelMangroves_JA-JP9170961291",
+      "zh-CN": "/th?id=OHR.SanibelMangroves_ZH-CN3894715519",
+      "en-IN": "/th?id=OHR.SanibelMangroves_EN-IN9001508760"
+    }
+  },
   "CheetahLove": {
     "name": "CheetahLove",
     "urlbase": "/th?id=OHR.CheetahLove_EN-US7276134357",
@@ -791,7 +935,7 @@
       "es-ES": "Rozando el mar. Puente de Sommarøy al anochecer, Noruega",
       "pt-BR": "Quase flutuando no mar",
       "ja-JP": "海を渡る一本の橋. 夕暮れのソマロイ橋、ノルウェー",
-      "zh-CN": "俯瞰挪威特罗姆瑟的索马若伊大桥",
+      "zh-CN": "掠过海面",
       "en-IN": "Skimming the sea. Sommarøy Bridge at dusk, Norway"
     },
     "copyrights": {
@@ -814,7 +958,7 @@
       "de-DE": "Beleuchtet von Straßenlaternen überspannt die Sommarøy-Brücke diesen schmalen Abschnitt des Europäischen Nordmeeres als einzige Verbindung zu der gleichnamigen kleinen Fischerinsel. Aus der Ferne könnte man meinen, die weißen Sandstränden und das türkisfarbene Meer befinden sich in den Tropen, doch Sommarøy liegt nördlich des Polarkreises und die Gewässer hier sind eisig kalt.",
       "fr-FR": "Éclairé par des lampadaires, le pont de Sommarøy enjambe ce bras étroit de la mer de Norvège et est la seule voie d’accès à la petite île de pêcheurs du même nom. Avec ses plages de sable blanc et ses eaux turquoise, on se croirait sous les tropiques. Mais Sommarøy se trouve au nord du cercle polaire arctique. Des eaux glacées l’entourent.",
       "es-ES": "Iluminado por farolas al cruzar este estrecho tramo del mar de Noruega, el puente de Sommarøy es la única carretera que conduce a la pequeña isla pesquera que comparte su nombre. Desde lejos, con sus playas de arena blanca y sus aguas turquesa, podrías pensar que estás en algún lugar tropical. Pero Sommarøy se encuentra al norte del círculo polar ártico, y las aguas que cruzas son gélidas.",
-      "ja-JP": "海を渡る一本の橋. 上空から見たソマロイ橋、トロムソ、ノルウェー. ノルウェー北部にあるソマロイ島には、小さな漁村があります。島へはソマロイ橋を渡って行くことができます。白い砂浜とターコイズブルーの海が広がり、まるで南国のリゾートのようですが、実は北極圏にあります。夏には太陽が沈まない白夜が約69日間続き、冬には太陽が昇らない極夜が訪れます。冬はオーロラ、夏はフィヨルドの美しい景色など、季節ごとに違った自然の魅力を楽しめます。",
+      "ja-JP": "ノルウェー北部にあるソマロイ島には、小さな漁村があります。島へはソマロイ橋を渡って行くことができます。白い砂浜とターコイズブルーの海が広がり、まるで南国のリゾートのようですが、実は北極圏にあります。夏には太陽が沈まない白夜が約69日間続き、冬には太陽が昇らない極夜が訪れます。冬はオーロラ、夏はフィヨルドの美しい景色など、季節ごとに違った自然の魅力を楽しめます。",
       "en-IN": "Lit by streetlights as it crosses this narrow stretch of the Norwegian Sea, Sommarøy Bridge is the only road onto the small fishing island that shares its name. From a distance, with its white sand beaches and turquoise waters, you might think you were somewhere tropical. But Sommarøy sits north of the Arctic Circle and those are icy waters you're crossing.",
       "it-IT": "Al calar della sera, i lampioni disegnano una scia luminosa sul ponte di Sommarøy, che collega l’omonima isola di pescatori alla più grande Kvaløya, sfiorando le acque gelide del Mare di Norvegia. Le spiagge bianche e il mare turchese ricordano sorprendentemente i colori dei tropici, nonostante si trovino al Circolo Polare Artico. Qui, tra maggio e luglio il sole non tramonta per 69 interminabili giorni, mentre da novembre a gennaio regna incontrastata la notte polare. Ogni stagione offre ai visitatori esperienze indimenticabili tra fiordi, aurore boreali e suggestivi paesaggi artici.",
       "pt-BR": "Iluminada por postes de luz ao cruzar este trecho estreito do Mar da Noruega, a Ponte de Sommarøy é o único acesso rodoviário à pequena ilha pesqueira. Vista de longe, com suas praias de areia branca e águas azul-turquesa, é fácil imaginar que o cenário seja tropical. Sommarøy fica ao norte do Círculo Polar Ártico, e essas águas são geladas. É uma terra de extremos, onde o sol da meia-noite proporciona 69 dias de luz contínua entre maio e julho, enquanto a noite polar mergulha a região na escuridão de novembro a janeiro.",
@@ -1637,56 +1781,6 @@
         "code": "en-US",
         "name": "US",
         "flag": "us"
-      },
-      {
-        "code": "en-GB",
-        "name": "UK",
-        "flag": "gb"
-      },
-      {
-        "code": "en-CA",
-        "name": "CA",
-        "flag": "ca"
-      },
-      {
-        "code": "de-DE",
-        "name": "DE",
-        "flag": "de"
-      },
-      {
-        "code": "fr-FR",
-        "name": "FR",
-        "flag": "fr"
-      },
-      {
-        "code": "it-IT",
-        "name": "IT",
-        "flag": "it"
-      },
-      {
-        "code": "es-ES",
-        "name": "ES",
-        "flag": "es"
-      },
-      {
-        "code": "pt-BR",
-        "name": "BR",
-        "flag": "br"
-      },
-      {
-        "code": "ja-JP",
-        "name": "JP",
-        "flag": "jp"
-      },
-      {
-        "code": "zh-CN",
-        "name": "CN",
-        "flag": "cn"
-      },
-      {
-        "code": "en-IN",
-        "name": "IN",
-        "flag": "in"
       }
     ],
     "titles": {
@@ -1732,114 +1826,20 @@
       "zh-CN": "坎塔布里亚自治区的圣胡斯塔隐修院依崖而建，朝南的门上方有一扇小方窗，为堂内引入光线。"
     },
     "captions": {
-      "en-US": "The chapel and hermitage of Santa Justa in Cantabria, Spain",
-      "en-GB": "The chapel and hermitage of Santa Justa in Cantabria, Spain",
-      "en-CA": "The chapel and hermitage of Santa Justa in Cantabria, Spain",
-      "de-DE": "Die Kapelle von Santa Justa in Kantabrien, Spanien",
-      "fr-FR": "Ermitage de Santa Justa en Cantabrie, Espagne",
-      "it-IT": "",
-      "es-ES": "Capilla y ermita de Santa Justa, Cantabria, España",
-      "pt-BR": "",
-      "ja-JP": "サンタ・フスタ礼拝堂、カンタブリア州、スペイン",
-      "zh-CN": "",
-      "en-IN": "The chapel and hermitage of Santa Justa in Cantabria, Spain"
+      "en-US": "The chapel and hermitage of Santa Justa in Cantabria, Spain"
     },
     "copyrightlinks": {
-      "en-US": "https://www.bing.com/search?q=Ermita+Santa+Justa+chapel&form=hpcapt&filters=HpDate%3a%2220261122_0800%22",
-      "en-GB": "https://www.bing.com/search?q=Ermita+Santa+Justa+chapel&form=hpcapt&filters=HpDate%3a%2220261122_0000%22",
-      "en-CA": "https://www.bing.com/search?q=Ermita+Santa+Justa+chapel&form=hpcapt&filters=HpDate%3a%2220261122_0500%22",
-      "de-DE": "https://www.bing.com/search?q=Einsiedelei+Santa+Justa+Spanien&form=hpcapt&filters=HpDate%3a%2220261121_2300%22",
-      "fr-FR": "https://www.bing.com/search?q=Ermitage+de+Santa+Justa&form=hpcapt&filters=HpDate%3a%2220261121_2300%22",
-      "it-IT": "https://www.bing.com/search?q=Cappella+Ermita+Santa+Justa&form=hpcapt",
-      "es-ES": "https://www.bing.com/search?q=Capilla+y+Ermita+de+Santa+Justa&form=hpcapt&filters=HpDate%3a%2220261121_2300%22",
-      "pt-BR": "https://www.bing.com/search?q=Ermida+Santa+Justa+na+Cant%c3%a1bria&form=hpcapt&mkt=pt-br",
-      "ja-JP": "https://www.bing.com/search?q=%e3%82%b5%e3%83%b3%e3%82%bf%e3%83%bb%e3%83%95%e3%82%b9%e3%82%bf%e7%a4%bc%e6%8b%9d%e5%a0%82&form=hpcapt&filters=HpDate%3a%2220261121_1500%22",
-      "zh-CN": "https://www.bing.com/search?q=%e5%9c%a3%e8%83%a1%e6%96%af%e5%a1%94%e5%b0%8f%e6%95%99%e5%a0%82&form=hpcapt&mkt=zh-cn",
-      "en-IN": "https://www.bing.com/search?q=Ermita+Santa+Justa+chapel&form=hpcapt&filters=HpDate%3a%2220261121_1830%22"
+      "en-US": "https://www.bing.com/search?q=Ermita+Santa+Justa+chapel&form=hpcapt&filters=HpDate%3a%2220261122_0800%22"
     },
     "urlbases": {
-      "en-US": "/th?id=OHR.JustaHermitage_EN-US0130271816",
-      "en-GB": "/th?id=OHR.JustaHermitage_EN-GB3758221368",
-      "en-CA": "/th?id=OHR.JustaHermitage_EN-CA5542255570",
-      "de-DE": "/th?id=OHR.JustaHermitage_DE-DE4182731523",
-      "fr-FR": "/th?id=OHR.JustaHermitage_FR-FR2303317894",
-      "it-IT": "/th?id=OHR.JustaHermitage_IT-IT2553496386",
-      "es-ES": "/th?id=OHR.JustaHermitage_ES-ES5920553602",
-      "pt-BR": "/th?id=OHR.JustaHermitage_PT-BR5712827780",
-      "ja-JP": "/th?id=OHR.JustaHermitage_JA-JP5350379708",
-      "zh-CN": "/th?id=OHR.JustaHermitage_ZH-CN3751022621",
-      "en-IN": "/th?id=OHR.JustaHermitage_EN-IN3031288581"
+      "en-US": "/th?id=OHR.JustaHermitage_EN-US0130271816"
     }
   },
-  "RedNice": {
-    "name": "RedNice",
-    "urlbase": "/th?id=OHR.RedNice_EN-US9978351403",
-    "date": "20261121",
-    "dateFormatted": "November 21, 2026",
-    "markets": [
-      {
-        "code": "en-US",
-        "name": "US",
-        "flag": "us"
-      }
-    ],
-    "titles": {
-      "en-US": "Terracotta dreams. Nice, Provence-Alpes-Côte d'Azur, France",
-      "en-GB": "Terracotta dreams. Nice, Provence-Alpes-Côte d'Azur, France",
-      "en-CA": "Terracotta dreams. Nice, Provence-Alpes-Côte d'Azur, France",
-      "de-DE": "Ein Traum aus Terrakotta. Nizza, Provence-Alpes-Côte d'Azur, Frankreich",
-      "fr-FR": "Mosaïque de terre cuite. Nice, Provence-Alpes-Côte d'Azur",
-      "it-IT": "Un sogno color terracotta",
-      "es-ES": "Sueños de terracota. Niza, Provenza-Alpes-Costa Azul, Francia",
-      "pt-BR": "Sonhos em terracota",
-      "ja-JP": "テラコッタ色に染まる街. ニース、プロヴァンス＝アルプ＝コート・ダジュール地域圏、フランス",
-      "zh-CN": "陶瓦屋顶下的梦",
-      "en-IN": "Terracotta dreams. Nice, Provence-Alpes-Côte d'Azur, France"
-    },
-    "copyrights": {
-      "en-US": "Nice, Provence-Alpes-Côte d'Azur, France (© Siripong Kaewla-iad/Getty Images)",
-      "en-GB": "Nice, Provence-Alpes-Côte d'Azur, France (© Siripong Kaewla-iad/Getty Images)",
-      "en-CA": "Nice, Provence-Alpes-Côte d'Azur, France (© Siripong Kaewla-iad/Getty Images)",
-      "de-DE": "Nizza, Provence-Alpes-Côte d'Azur, Frankreich (© Siripong Kaewla-iad/Getty Images)",
-      "fr-FR": "Nice, Provence-Alpes-Côte d'Azur (© Siripong Kaewla-iad/Getty Images)",
-      "it-IT": "Nizza, Provenza-Alpi-Costa Azzurra, Francia (© Siripong Kaewla-iad/Getty Images)",
-      "es-ES": "Niza, Provenza-Alpes-Costa Azul, Francia (© Siripong Kaewla-iad/Getty Images)",
-      "pt-BR": "Nice, Provença-Alpes-Costa Azul, França (© Siripong Kaewla-iad/Getty Images)",
-      "ja-JP": "ニース、プロヴァンス＝アルプ＝コート・ダジュール地域圏、フランス (© Siripong Kaewla-iad/Getty Images)",
-      "zh-CN": "法国普罗旺斯-阿尔卑斯-蔚蓝海岸大区尼斯 (© Siripong Kaewla-iad/Getty Images)",
-      "en-IN": "Nice, Provence-Alpes-Côte d'Azur, France (© Siripong Kaewla-iad/Getty Images)"
-    },
-    "descs": {
-      "en-US": "Bathed in a sun-kissed glow, Nice is a patchwork of terracotta rooftops, historic churches, and pastel façades along the French Riviera, as seen in today's image. Founded by ancient Greeks and long connected to the Italian royal House of Savoy, Nice officially became part of France in 1860. Today, that layered past remains visible throughout the coastal city in the south of France, where old-world architecture meets the blue Mediterranean waters and sunlit hills of the Côte d'Azur.",
-      "en-GB": "Bathed in a sun-kissed glow, Nice is a patchwork of terracotta rooftops, historic churches and pastel façades along the French Riviera, as seen in today's image. Founded by the ancient Greeks and long associated with the Italian House of Savoy, Nice officially became part of France in 1860. Today, its layered past remains visible throughout this coastal city in the south of France, where historic architecture meets the blue waters of the Mediterranean and the sunlit hills of the Côte d'Azur.",
-      "en-CA": "Bathed in a sun-kissed glow, Nice is a patchwork of terracotta rooftops, historic churches and pastel façades along the French Riviera, as seen in today's image. Founded by ancient Greeks and long connected to the Italian royal House of Savoy, Nice officially became part of France in 1860. Today, that layered past remains visible throughout the coastal city in the south of France, where old-world architecture meets the blue Mediterranean waters and sunlit hills of the Côte d'Azur.",
-      "de-DE": "In sanftes Sonnenlicht getaucht, präsentiert sich die Altstadt von Nizza auf dem heutigen Bild als ein Mosaik aus mediterranen Terrakotta-Dächern, alten Kirchtürmen und Häuserfassaden in Pastelltönen entlang der französischen Riviera. Von den alten Griechen gegründet und lange Zeit mit dem italienischen Königshaus Savoyen verbunden, wurde Nizza 1860 offiziell Teil Frankreichs. Bis heute ist diese facettenreiche Vergangenheit in der südfranzösischen Küstenstadt sichtbar, wo Architektur der alten Welt auf das Blau des Mittelmeers und die sonnigen Hügel der Côte d’Azur trifft.",
-      "fr-FR": "Baigné de lumière, le quartier du Vieux-Nice est constitué d’une mosaïque de toits en terre cuite, d’églises historiques et de façades aux couleurs ocre. Fondée par les Grecs de l’Antiquité et longtemps liée à la maison royale italienne de Savoie, Nice a officiellement été rattachée à la France en 1860. Aujourd’hui, son passé riche et varié demeure perceptible dans toute la ville, où une architecture d’antan côtoie les eaux bleues de la Méditerranée.",
-      "es-ES": "Bañada por una luz dorada, Niza forma un mosaico de tejados de terracota, iglesias históricas y fachadas en tonos pastel junto a la Riviera francesa. Fundada por los antiguos griegos y vinculada durante siglos a la casa real italiana de Saboya, Niza pasó oficialmente a formar parte de Francia en 1860.",
-      "ja-JP": "やわらかな陽光に包まれたニースは、テラコッタ色の屋根や歴史ある教会、パステルカラーの建物が寄り集まった、まるでパッチワークのような街です。古代ギリシャ人によって築かれたこの街は、長くサヴォイア家と深い関わりを持ち、正式にフランス領となったのは1860年でした。今も旧市街にはイタリアの面影が残り、古い街並みが紺碧の地中海と陽光あふれるコート・ダジュールの丘に溶け込んでいます。",
-      "en-IN": "Bathed in a sun-kissed glow, Nice is a patchwork of terracotta rooftops, historic churches and pastel façades along the French Riviera, as seen in today's image. Founded by ancient Greeks and long connected to the Italian royal House of Savoy, Nice officially became part of France in 1860. Today, that layered past remains visible throughout the coastal city in the south of France, where old-world architecture meets the blue Mediterranean waters and sunlit hills of the Côte d'Azur.",
-      "it-IT": "Avvolta da una luce dorata, Nizza si presenta nella foto di oggi come un mosaico di tetti in terracotta, chiese storiche e facciate color pastello sul litorale della Costa Azzurra. Fondata dagli antichi Greci e a lungo legata ai Savoia, la città diventò ufficialmente francese nel 1860. Ancora oggi le tracce del suo passato si incontrano in ogni angolo, tra eleganti architetture d’altri tempi, colline assolate e le acque azzurre del Mediterraneo, che fanno da scenario a questa affascinante città del sud della Francia.",
-      "pt-BR": "Banhada por uma luz dourada do sol, Nice forma um mosaico de telhados de terracota, igrejas históricas e fachadas em tons pastel ao longo da Riviera Francesa, como mostra a imagem de hoje. Fundada pelos antigos gregos e por muito tempo ligada à Casa de Saboia, a dinastia real italiana, Nice tornou-se oficialmente parte da França em 1860. Hoje, esse passado marcado por diferentes influências ainda pode ser visto por toda essa cidade costeira do sul da França, onde a arquitetura de traços históricos encontra as águas azuis do Mediterrâneo e as colinas banhadas pelo sol da Côte d'Azur.",
-      "zh-CN": "在今天的图片中，尼斯沐浴在温暖的阳光下：赤陶色屋顶、历史悠久的教堂和柔和色调的建筑外墙，拼成法国蔚蓝海岸的一幅斑斓图景。尼斯由古希腊人建立，长期与意大利王室萨伏依王朝有着渊源，并于1860年正式成为法国的一部分。如今，在这座位于法国南部的海滨城市，那段层层叠叠的历史依然随处可见：古老的建筑与蔚蓝的地中海海水、蔚蓝海岸阳光照耀的山丘交相辉映。"
-    },
-    "quickFacts": {
-      "zh-CN": "1824年，英国游客在尼斯海滨开辟了一条小路，后来逐渐发展为享有盛誉的英国人步行大道（Promenade des Anglais）。"
-    },
-    "captions": {
-      "en-US": "Nice, Provence-Alpes-Côte d'Azur, France"
-    },
-    "copyrightlinks": {
-      "en-US": "https://www.bing.com/search?q=Nice+France&form=hpcapt&filters=HpDate%3a%2220261121_0800%22"
-    },
-    "urlbases": {
-      "en-US": "/th?id=OHR.RedNice_EN-US9978351403"
-    }
-  },
-  "SanibelMangroves": {
-    "name": "SanibelMangroves",
-    "urlbase": "/th?id=OHR.SanibelMangroves_EN-GB6051247615",
-    "date": "20261205",
-    "dateFormatted": "December 05, 2026",
+  "BlueDanube": {
+    "name": "BlueDanube",
+    "urlbase": "/th?id=OHR.BlueDanube_EN-GB6153173745",
+    "date": "20261206",
+    "dateFormatted": "December 06, 2026",
     "markets": [
       {
         "code": "en-GB",
@@ -1893,82 +1893,82 @@
       }
     ],
     "titles": {
-      "en-GB": "Life along the water's edge. Bowman's Beach Mangrove Canal, Sanibel Island, Florida",
-      "en-CA": "Life along the water's edge. Bowman's Beach Mangrove Canal, Sanibel Island, Florida",
-      "de-DE": "Leben am Wasser. Mangrovenkanal, Sanibel Island, Florida",
-      "fr-FR": "Entre plage et mangrove. Canal dans les mangroves, île de Sanibel",
-      "it-IT": "Dove l’acqua incontra la vita",
-      "es-ES": "La vida a la orilla del agua. Canal de manglares de Bowman's Beach, Isla de Sanibel",
-      "pt-BR": "O mangue tá cheio de vida",
-      "ja-JP": "水辺に息づく命. ボウマンズ・ビーチのマングローブ水路",
-      "zh-CN": "鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国",
-      "en-IN": "Life along the water's edge. Bowman's Beach Mangrove Canal, Sanibel Island, Florida",
-      "en-US": "Life along the water's edge. Bowman's Beach Mangrove Canal, Sanibel Island, Florida"
+      "en-GB": "Storybook panorama. Fisherman's Bastion overlooking the River Danube, Hungary",
+      "en-CA": "Storybook panorama. Fisherman's Bastion overlooking the River Danube, Hungary",
+      "de-DE": "Ein Panorama wie aus dem Bilderbuch. Die Fischerbastei mit Blick auf die Donau, Ungarn",
+      "fr-FR": "Millénaire d’une nation. Le Bastion des pêcheurs surplombant le Danube",
+      "it-IT": "Un panorama da fiaba",
+      "es-ES": "Panorama de cuento. Bastión de los Pescadores con vistas al Danubio, Hungría",
+      "pt-BR": "Cadê o príncipe dessa vista?",
+      "ja-JP": "おとぎ話のような絶景. ドナウ川を見下ろす漁夫の砦、ハンガリー",
+      "zh-CN": "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利",
+      "en-IN": "Storybook panorama. Fisherman's Bastion overlooking the River Danube, Hungary",
+      "en-US": "Storybook panorama. Fisherman's Bastion overlooking the Danube, Budapest, Hungary"
     },
     "copyrights": {
-      "en-GB": "Bowman's Beach Mangrove Canal, Sanibel Island, Florida, USA (© Diana Robinson Photography/Getty Images)",
-      "en-CA": "Bowman's Beach Mangrove Canal, Sanibel Island, Florida, USA (© Diana Robinson Photography/Getty Images)",
-      "de-DE": "Bowman’s Beach Mangrovenkanal, Sanibel Island, Florida, USA (© Diana Robinson Photography/Getty Images)",
-      "fr-FR": "Mangroves sur l’île de Sanibel, Floride, États-Unis (© Diana Robinson Photography/Getty Images)",
-      "it-IT": "Canale tra le mangrovie, Bowman's Beach, Sanibel Island, Florida, USA (© Diana Robinson Photography/Getty Images)",
-      "es-ES": "Canal de manglares de Bowman's Beach, Isla de Sanibel, Florida, EE. UU. (© Diana Robinson Photography/Getty Images)",
-      "pt-BR": "Canal de manguezal de Bowman's Beach, Ilha de Sanibel, Flórida, EUA  (© Diana Robinson Photography/Getty Images)",
-      "ja-JP": "ボウマンズ・ビーチのマングローブ水路、サニベル島、フロリダ州、アメリカ (© Diana Robinson Photography/Getty Images)",
-      "zh-CN": "鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)",
-      "en-IN": "Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)",
-      "en-US": "© Diana Robinson Photography/Getty Images"
+      "en-GB": "Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)",
+      "en-CA": "Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)",
+      "de-DE": "Die Fischerbastei mit Blick auf die Donau, Budapest, Ungarn (© ZoltanGabor/Getty Images)",
+      "fr-FR": "Le Bastion des pêcheurs surplombant le Danube, Budapest, Hongrie (© ZoltanGabor/Getty Images)",
+      "it-IT": "Bastione dei Pescatori sul Danubio, Budapest, Ungheria (© ZoltanGabor/Getty Images)",
+      "es-ES": "Bastión de los Pescadores con vistas al río Danubio, Budapest, Hungría (© ZoltanGabor/Getty Images)",
+      "pt-BR": "Bastião dos Pescadores com vista para o rio Danúbio, Budapeste, Hungria (© ZoltanGabor/Getty Images)",
+      "ja-JP": "ドナウ川を見下ろす漁夫の砦、ブダペスト、ハンガリー (© ZoltanGabor/Getty Images)",
+      "zh-CN": "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)",
+      "en-IN": "Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)",
+      "en-US": "© ZoltanGabor/Getty Images"
     },
     "descs": {
-      "en-GB": "At Bowman's Beach, a tranquil canal winds through a lush coastal landscape. Mangroves thrive along the water's edge, stabilising the shoreline and filtering the water. Their intricate root systems create a valuable habitat for fish, alligators and the occasional manatee, while helping to protect the coastline from erosion and the effects of waves and storm surges. Their branches provide perches for birds such as ospreys, herons and egrets. In today's image, the still canal reflects a wash of pink, purple and blue across the sky, creating a calm and colourful view of Florida's coast.",
-      "en-CA": "At Bowman's Beach, a tranquil canal winds through a lush coastal landscape. Mangroves thrive along the water's edge, stabilizing the shoreline and filtering the water. Their intricate root systems create a valuable habitat for fish, alligators and the occasional manatee, while protecting shorelines from erosion, waves and storm surges. Their overhead branches host birds like osprey, herons and egrets. In today's image, the still canal reflects a wash of pink, purple and blue across the sky, creating a calm and colourful view of Florida's coast.",
-      "de-DE": "Am Bowman’s Beach schlängelt sich ein ruhiger Kanal durch eine üppige Küstenlandschaft. Mangroven gedeihen am Ufer, stabilisieren die Küstenlinie und filtern das Wasser. Ihr komplexes Wurzelsystem schafft einen wertvollen Lebensraum für Fische, Alligatoren und gelegentlich auch Manatis und schützt gleichzeitig die Küsten vor Erosion, hohen Wellen und Sturmfluten. In ihren überhängenden Ästen nisten Vögel wie Fischadler, Reiher und Silberreiher. Auf dem heutigen Bild spiegelt der stille Kanal ein Farbenspiel aus Rosa, Violett und Blau am Himmel wider und schafft so einen ruhigen und farbenfrohen Blick auf die Küste Floridas.",
-      "fr-FR": "Près de la plage de Bowman, ce canal paisible serpente à travers la mangrove. Sa végétation dense favorise la stabilisation du rivage et filtre l'eau qui s’écoule. Son système racinaire complexe offre un habitat précieux aux poissons, aux alligators et, parfois, aux lamantins, tout en protégeant les côtes de l'érosion, des vagues et des tempêtes. Les branches au-dessus de l'eau abritent des oiseaux tels que des balbuzards, des hérons et des aigrettes. Sur l'image, le canal reflète des nuances de rose, de violet et de bleu qui colorent le ciel, offrant une vision sereine du littoral de la Floride.",
-      "es-ES": "En Bowman's Beach, un tranquilo canal serpentea por un exuberante paisaje costero. Los manglares prosperan a la orilla del agua, estabilizan la costa y filtran el agua. Sus intrincados sistemas de raíces crean un valioso hábitat para peces, caimanes y algún que otro manatí, a la vez que protegen el litoral de la erosión, las olas y las marejadas ciclónicas. Sus ramas superiores acogen aves como águilas pescadoras, garzas y garcetas. En la imagen de hoy, el canal en calma refleja en el cielo un baño de rosa, púrpura y azul, y crea una vista serena y colorida de la costa de Florida.",
-      "ja-JP": "水辺に息づく命. ボウマンズ・ビーチのマングローブ水路、サニベル島、フロリダ州、アメリカ. フロリダ州のサニベル島にあるボウマンズ・ビーチでは、緑豊かなマングローブの間を静かな水路が流れています。水辺に育つマングローブの複雑な根は、魚などの生き物のすみかとなり、海岸を波や浸食から守る役割も果たしています。枝にはミサゴやサギなどの鳥たちが集まり、運がよければマナティーに出会えることもあります。穏やかな水面にはピンクや紫、青に染まった空が映り込み、美しい景色が広がっています。",
-      "en-IN": "At Bowman's Beach, a tranquil canal winds through a lush coastal landscape. Mangroves thrive along the water's edge, stabilising the shoreline and filtering the water. Their intricate root systems create a valuable habitat for fish, alligators and the occasional manatee, while protecting shorelines from erosion, waves and storm surges. Their overhead branches host birds like osprey, herons and egrets. In today's image, the still canal reflects a wash of pink, purple and blue across the sky, creating a calm and colourful view of Florida's coast.",
-      "en-US": "At Bowman's Beach, a tranquil canal winds through a lush coastal landscape. Mangroves thrive along the water's edge, stabilizing the shoreline and filtering the water. Their intricate root systems create a valuable habitat for fish, alligators, and the occasional manatee, while protecting shorelines from erosion, waves, and storm surges. Their overhead branches host birds like osprey, herons, and egrets. In today's image, the rippling canal reflects a wash of pink, purple, and blue across the sky, creating a calm and colorful view of Florida's coast.",
-      "it-IT": "A Bowman’s Beach, un tranquillo canale si snoda tra le rigogliose mangrovie di Sanibel Island, sulla costa della Florida. Le intricate radici degli alberi proteggono la riva da erosione e mareggiate, offrendo rifugio a pesci, alligatori e lamantini. Tra i rami delle mangrovie trovano invece riparo falchi pescatori, aironi e garzette. Nell’immagine di oggi, questo placido specchio d’acqua riflette le suggestive sfumature rosa, viola e azzurre del cielo. Per un momento, il canale raccoglie tutti i colori della sera, mentre la vita continua a scorrere, discreta, lungo le sue rive.",
-      "pt-BR": "Em Bowman's Beach, um canal tranquilo serpenteia por uma paisagem costeira exuberante. Os manguezais prosperam ao longo das margens, estabilizando a costa e filtrando a água. Seus complexos sistemas radiculares criam um habitat valioso para peixes, jacarés e, ocasionalmente, peixes-boi, ao mesmo tempo em que protegem a costa contra a erosão, as ondas e as marés de tempestade. Seus galhos, que se estendem sobre a água, servem de abrigo para aves como águias-pescadoras, garças e garças-brancas. Na imagem de hoje, as águas calmas do canal refletem tons de rosa, roxo e azul que se espalham pelo céu, criando uma vista serena e colorida da costa da Flórida.",
-      "zh-CN": "在鲍曼海滩，一条宁静的运河蜿蜒穿过葱郁的海岸景观。红树林植物沿水边繁茂生长，稳固海岸线并过滤水质。它们盘根错节的根系为鱼类、短吻鳄和偶尔到访的海牛营造了宝贵的栖息地，同时保护海岸免受侵蚀、海浪和风暴潮的冲击。头顶的枝杈则成为鱼鹰、鹭类和白鹭类等鸟儿的栖息之所。今天的照片中，平静的运河映出天空中交织的粉色、紫色和蓝色，呈现出佛罗里达州海岸宁静而绚丽的景致。"
+      "en-GB": "Perched high above the River Danube, Fisherman's Bastion offers sweeping views across Budapest from the historic Buda Castle District, part of a UNESCO World Heritage Site. Built between 1895 and 1902 to mark the millennium of the founding of the Hungarian state, the medieval-inspired structure features seven towers representing the Magyar chieftains associated with the founding of Hungary in 895. In today's image, the Bastion's stone towers look across the winding Danube towards the prominent Hungarian Parliament Building, while the city of Budapest glows beneath a colourful evening sky, creating a dreamy, cinematic panorama.",
+      "en-CA": "Perched high above the Danube river, Fisherman's Bastion offers sweeping views across Budapest from the historic Buda Castle District, part of a UNESCO World Heritage Site. Built between 1895 and 1902 to mark the Hungarian state's millennial anniversary, the medieval-inspired structure features seven towers symbolizing the Magyar chieftains associated with the founding of Hungary in 895. In today's image, the Bastion's storybook-like stone towers look across the winding Danube toward the prominent Hungarian Parliament Building, while the rest of Budapest glows beneath a colourful evening sky, creating a dreamy, cinematic panorama.",
+      "de-DE": "Hoch über der Donau thront die Fischerbastei im historischen Burgviertel in Buda, das zum UNESCO-Weltkulturerbe gehört. Von hier aus genießt man einen atemberaubenden Blick über ganz Budapest. Das mittelalterlich anmutende Bauwerk wurde zwischen 1895 und 1902 anlässlich des tausendjährigen Jubiläums des ungarischen Staates erbaut. Die Bastei besteht aus sieben Türmen, welche die sieben Stammesführer der Magyaren symbolisieren, die Ungarn 895 gegründet haben. Auf dem heutigen Bild blicken die märchenhaften Steintürme auf die schöne blaue Donau und das imposante ungarische Parlamentsgebäude hinab, während die Stadt dahinter in sanftes Abendlicht getaucht ist.",
+      "fr-FR": "Perché au-dessus du Danube, le Bastion des Pêcheurs offre une vue imprenable sur Budapest depuis le quartier historique du château de Buda, inscrit au patrimoine mondial de l’UNESCO. Construit entre 1895 et 1902 pour marquer le millénaire de l’État hongrois, cet édifice de style médiévale comporte sept tours symbolisant les chefs magyars associés à la fondation de la Hongrie en 895.",
+      "es-ES": "Ubicado sobre el Danubio, el Bastión de los Pescadores ofrece amplias vistas de Budapest desde el histórico barrio del Castillo de Buda, parte de un sitio Patrimonio de la Humanidad de la UNESCO. Construido entre 1895 y 1902 para conmemorar el milenario del Estado húngaro, este bastión de inspiración medieval cuenta con siete torres que simbolizan a los jefes magiares asociados con la fundación de Hungría en el año 895. En la imagen de hoy, las torres de piedra del Bastión, dignas de un cuento, se asoman al serpenteante Danubio hacia el destacado edificio del Parlamento húngaro, mientras el resto de Budapest resplandece bajo un colorido cielo vespertino, creando un panorama onírico y cinematográfico.",
+      "ja-JP": "ハンガリーの首都ブダペストにある漁夫の砦は、ドナウ川と美しい街並みを一望できる人気のスポットです。1895年から1902年にかけて建てられたこの建物には、ハンガリー建国に関わった7つの部族を象徴する塔が並んでいます。おとぎ話に出てきそうな石造りの塔の向こうには、ゆったりと流れるドナウ川と壮麗な国会議事堂が見えます。夕暮れには街が色鮮やかな空に包まれ、まるで映画のワンシーンのような景色が広がります。",
+      "en-IN": "Perched high above the Danube River, Fisherman's Bastion offers sweeping views across Budapest from the historic Buda Castle District, part of a UNESCO World Heritage Site. Built between 1895 and 1902 to mark the Hungarian state's millennial anniversary, the medieval-inspired structure features seven towers symbolising the Magyar chieftains associated with the founding of Hungary in 895. In today's image, the Bastion's stone towers look across the winding Danube towards the prominent Hungarian Parliament Building, while the rest of Budapest glows beneath a colourful evening sky, creating a dreamy, cinematic panorama.",
+      "en-US": "Perched high above the Danube River, Fisherman's Bastion offers sweeping views across Budapest from the historic Buda Castle District, part of a UNESCO World Heritage Site. Built between 1895 and 1902 to mark the Hungarian state's millennial anniversary, the medieval-inspired structure features seven towers symbolizing the Magyar chieftains associated with the founding of Hungary in 895. In today's image, the Bastion's storybook-like stone towers look across the winding Danube toward the prominent Hungarian Parliament Building, while the rest of Budapest glows beneath a colorful evening sky, creating a dreamy, cinematic panorama.",
+      "it-IT": "Dall’alto del Castello di Buda, patrimonio UNESCO, il Bastione dei Pescatori offre una vista mozzafiato sulla città di Budapest. Costruito tra il 1895 e il 1902 per celebrare il millennio dello Stato ungherese, il castello richiama l’architettura medievale con sette torri dedicate ai capi delle tribù magiare, legati alla fondazione dell’Ungheria nell’895. Nell’immagine di oggi, le fiabesche torri di pietra sovrastano il Danubio, oltre il quale si staglia il Palazzo del Parlamento, mentre la città si tinge dei colori della sera creando un panorama da sogno.",
+      "pt-BR": "Erguido no alto, acima do rio Danúbio, o Bastião dos Pescadores oferece vistas panorâmicas de Budapeste a partir do histórico Distrito do Castelo de Buda, que integra um Patrimônio Mundial da UNESCO. Construído entre 1895 e 1902 para celebrar o milésimo aniversário do Estado húngaro, o monumento, inspirado na arquitetura medieval, possui sete torres que simbolizam os chefes magiares associados à fundação da Hungria, em 895. Na imagem de hoje, as torres de pedra do Bastião, que parecem saídas de um conto de fadas, contemplam o sinuoso Danúbio em direção ao imponente edifício do Parlamento Húngaro, enquanto o restante de Budapeste brilha sob um céu colorido ao entardecer, criando um panorama de atmosfera cinematográfica e quase onírica.",
+      "zh-CN": "渔人堡高踞多瑙河畔，坐落于历史悠久的布达城堡区。从这里可以饱览布达佩斯的风光；该区是联合国教科文组织世界遗产的一部分。这座中世纪风格的建筑建于1895年至1902年，为纪念匈牙利建国一千周年而修建。它的七座塔楼象征着与公元895年匈牙利建国有关的马扎尔部落首领。在今天的图片中，渔人堡宛如童话世界里的石塔隔着蜿蜒的多瑙河，遥望醒目的匈牙利国会大厦。暮色中的布达佩斯沐浴在绚丽的晚霞下，呈现出梦幻般的电影画面。"
     },
     "quickFacts": {
-      "zh-CN": "红树通过根部过滤盐分，而黑红树和白红树则通过叶片上的盐腺排盐，以适应潮汐带来的海水。"
+      "zh-CN": "渔人堡城墙下藏着圣米迦勒礼拜堂，这座隐秘圣所的部分墙体可追溯至中世纪。"
     },
     "captions": {
-      "en-GB": "Bowman's Beach Mangrove Canal, Sanibel Island, Florida",
-      "en-CA": "Bowman's Beach Mangrove Canal, Sanibel Island, Florida",
-      "de-DE": "Mangrovenkanal, Sanibel Island, Florida",
-      "fr-FR": "Canal dans les mangroves, île de Sanibel",
+      "en-GB": "Fisherman's Bastion overlooking the River Danube, Hungary",
+      "en-CA": "Fisherman's Bastion overlooking the River Danube, Hungary",
+      "de-DE": "Die Fischerbastei mit Blick auf die Donau, Ungarn",
+      "fr-FR": "Le Bastion des pêcheurs surplombant le Danube",
       "it-IT": "",
-      "es-ES": "Canal de manglares de Bowman's Beach, Isla de Sanibel",
+      "es-ES": "Bastión de los Pescadores con vistas al Danubio, Hungría",
       "pt-BR": "",
-      "ja-JP": "ボウマンズ・ビーチのマングローブ水路",
+      "ja-JP": "ドナウ川を見下ろす漁夫の砦、ハンガリー",
       "zh-CN": "",
-      "en-IN": "Bowman's Beach Mangrove Canal, Sanibel Island, Florida"
+      "en-IN": "Fisherman's Bastion overlooking the River Danube, Hungary"
     },
     "copyrightlinks": {
-      "en-GB": "https://www.bing.com/search?q=Bowmans+Beach+Mangrove+Canal+Sanibel+Island+Florida&form=hpcapt&filters=HpDate%3a%2220261205_0000%22",
-      "en-CA": "https://www.bing.com/search?q=Bowmans+Beach+Mangrove+Canal+Sanibel+Island+Florida&form=hpcapt&filters=HpDate%3a%2220261205_0500%22",
-      "de-DE": "https://www.bing.com/search?q=Bowmans+Beach+Mangrovenkanal%2c+Sanibel+Island%2c+Florida&form=hpcapt&filters=HpDate%3a%2220261204_2300%22",
-      "fr-FR": "https://www.bing.com/search?q=canal+dans+mangrove+bowman%27s+beach+sanibel&form=hpcapt&filters=HpDate%3a%2220261204_2300%22",
-      "it-IT": "https://www.bing.com/search?q=Canale+tra+Mangrovie+Bowmans+Beach+Sanibel+Island+Florida&form=hpcapt",
-      "es-ES": "https://www.bing.com/search?q=Canal+de+Manglares+de+Bowmans+Beach+Isla+Sanibel+Florida&form=hpcapt&filters=HpDate%3a%2220261204_2300%22",
-      "pt-BR": "https://www.bing.com/search?q=Canal+de+manguezal+de+Bowmans+Beach+Ilha+de+Sanibel+Fl%c3%b3rida&form=hpcapt&mkt=pt-br",
-      "ja-JP": "https://www.bing.com/search?q=%e3%83%9c%e3%82%a6%e3%83%9e%e3%83%b3%e3%82%ba%e3%83%bb%e3%83%93%e3%83%bc%e3%83%81+%e3%83%9e%e3%83%b3%e3%82%b0%e3%83%ad%e3%83%bc%e3%83%96+%e3%82%b5%e3%83%8b%e3%83%99%e3%83%ab%e5%b3%b6+%e3%83%95%e3%83%ad%e3%83%aa%e3%83%80&form=hpcapt&filters=HpDate%3a%2220261204_1500%22",
-      "zh-CN": "https://www.bing.com/search?q=%e9%b2%8d%e6%9b%bc%e6%b5%b7%e6%bb%a9%e7%ba%a2%e6%a0%91%e6%9e%97%e8%bf%90%e6%b2%b3+%e8%90%a8%e5%b0%bc%e8%b4%9d%e5%b0%94%e5%b2%9b+%e4%bd%9b%e7%bd%97%e9%87%8c%e8%be%be%e5%b7%9e&form=hpcapt&mkt=zh-cn",
-      "en-IN": "https://www.bing.com/search?q=Bowmans+Beach+Mangrove+Canal+Sanibel+Island+Florida&form=hpcapt&filters=HpDate%3a%2220261204_1830%22"
+      "en-GB": "https://www.bing.com/search?q=fishermans+bastion&form=hpcapt&filters=HpDate%3a%2220261206_0000%22",
+      "en-CA": "https://www.bing.com/search?q=fishermans+bastion&form=hpcapt&filters=HpDate%3a%2220261206_0500%22",
+      "de-DE": "https://www.bing.com/search?q=Fischerbastei&form=hpcapt&filters=HpDate%3a%2220261205_2300%22",
+      "fr-FR": "https://www.bing.com/search?q=bastion+des+p%c3%aacheurs&form=hpcapt&filters=HpDate%3a%2220261205_2300%22",
+      "it-IT": "https://www.bing.com/search?q=bastione+dei+pescatori&form=hpcapt",
+      "es-ES": "https://www.bing.com/search?q=Basti%c3%b3n+de+los+Pescadores&form=hpcapt&filters=HpDate%3a%2220261205_2300%22",
+      "pt-BR": "https://www.bing.com/search?q=Basti%c3%a3o+dos+pescadores&form=hpcapt&mkt=pt-br",
+      "ja-JP": "https://www.bing.com/search?q=%e6%bc%81%e5%a4%ab%e3%81%ae%e7%a0%a6&form=hpcapt&filters=HpDate%3a%2220261205_1500%22",
+      "zh-CN": "https://www.bing.com/search?q=%e6%b8%94%e4%ba%ba%e5%a0%a1&form=hpcapt&mkt=zh-cn",
+      "en-IN": "https://www.bing.com/search?q=fishermans+bastion&form=hpcapt&filters=HpDate%3a%2220261205_1830%22"
     },
     "urlbases": {
-      "en-GB": "/th?id=OHR.SanibelMangroves_EN-GB6051247615",
-      "en-CA": "/th?id=OHR.SanibelMangroves_EN-CA0289941743",
-      "de-DE": "/th?id=OHR.SanibelMangroves_DE-DE2071542938",
-      "fr-FR": "/th?id=OHR.SanibelMangroves_FR-FR5951256915",
-      "it-IT": "/th?id=OHR.SanibelMangroves_IT-IT1241747655",
-      "es-ES": "/th?id=OHR.SanibelMangroves_ES-ES6056121075",
-      "pt-BR": "/th?id=OHR.SanibelMangroves_PT-BR5211681438",
-      "ja-JP": "/th?id=OHR.SanibelMangroves_JA-JP9170961291",
-      "zh-CN": "/th?id=OHR.SanibelMangroves_ZH-CN3894715519",
-      "en-IN": "/th?id=OHR.SanibelMangroves_EN-IN9001508760"
+      "en-GB": "/th?id=OHR.BlueDanube_EN-GB6153173745",
+      "en-CA": "/th?id=OHR.BlueDanube_EN-CA5882086385",
+      "de-DE": "/th?id=OHR.BlueDanube_DE-DE4416388051",
+      "fr-FR": "/th?id=OHR.BlueDanube_FR-FR6093280311",
+      "it-IT": "/th?id=OHR.BlueDanube_IT-IT2541102273",
+      "es-ES": "/th?id=OHR.BlueDanube_ES-ES8407881629",
+      "pt-BR": "/th?id=OHR.BlueDanube_PT-BR5392580478",
+      "ja-JP": "/th?id=OHR.BlueDanube_JA-JP8580928336",
+      "zh-CN": "/th?id=OHR.BlueDanube_ZH-CN4053999132",
+      "en-IN": "/th?id=OHR.BlueDanube_EN-IN9151016317"
     }
   },
   "RFHilo": {
@@ -2102,6 +2102,70 @@
       "ja-JP": "/th?id=OHR.RFHilo_JA-JP7653681991",
       "zh-CN": "/th?id=OHR.RFHilo_ZH-CN5962114314",
       "en-IN": "/th?id=OHR.RFHilo_EN-IN3818497787"
+    }
+  },
+  "RedNice": {
+    "name": "RedNice",
+    "urlbase": "/th?id=OHR.RedNice_EN-US9978351403",
+    "date": "20261121",
+    "dateFormatted": "November 21, 2026",
+    "markets": [
+      {
+        "code": "en-US",
+        "name": "US",
+        "flag": "us"
+      }
+    ],
+    "titles": {
+      "en-US": "Terracotta dreams. Nice, Provence-Alpes-Côte d'Azur, France",
+      "en-GB": "Terracotta dreams. Nice, Provence-Alpes-Côte d'Azur, France",
+      "en-CA": "Terracotta dreams. Nice, Provence-Alpes-Côte d'Azur, France",
+      "de-DE": "Ein Traum aus Terrakotta. Nizza, Provence-Alpes-Côte d'Azur, Frankreich",
+      "fr-FR": "Mosaïque de terre cuite. Nice, Provence-Alpes-Côte d'Azur",
+      "it-IT": "Un sogno color terracotta",
+      "es-ES": "Sueños de terracota. Niza, Provenza-Alpes-Costa Azul, Francia",
+      "pt-BR": "Sonhos em terracota",
+      "ja-JP": "テラコッタ色に染まる街. ニース、プロヴァンス＝アルプ＝コート・ダジュール地域圏、フランス",
+      "zh-CN": "陶瓦屋顶下的梦",
+      "en-IN": "Terracotta dreams. Nice, Provence-Alpes-Côte d'Azur, France"
+    },
+    "copyrights": {
+      "en-US": "Nice, Provence-Alpes-Côte d'Azur, France (© Siripong Kaewla-iad/Getty Images)",
+      "en-GB": "Nice, Provence-Alpes-Côte d'Azur, France (© Siripong Kaewla-iad/Getty Images)",
+      "en-CA": "Nice, Provence-Alpes-Côte d'Azur, France (© Siripong Kaewla-iad/Getty Images)",
+      "de-DE": "Nizza, Provence-Alpes-Côte d'Azur, Frankreich (© Siripong Kaewla-iad/Getty Images)",
+      "fr-FR": "Nice, Provence-Alpes-Côte d'Azur (© Siripong Kaewla-iad/Getty Images)",
+      "it-IT": "Nizza, Provenza-Alpi-Costa Azzurra, Francia (© Siripong Kaewla-iad/Getty Images)",
+      "es-ES": "Niza, Provenza-Alpes-Costa Azul, Francia (© Siripong Kaewla-iad/Getty Images)",
+      "pt-BR": "Nice, Provença-Alpes-Costa Azul, França (© Siripong Kaewla-iad/Getty Images)",
+      "ja-JP": "ニース、プロヴァンス＝アルプ＝コート・ダジュール地域圏、フランス (© Siripong Kaewla-iad/Getty Images)",
+      "zh-CN": "法国普罗旺斯-阿尔卑斯-蔚蓝海岸大区尼斯 (© Siripong Kaewla-iad/Getty Images)",
+      "en-IN": "Nice, Provence-Alpes-Côte d'Azur, France (© Siripong Kaewla-iad/Getty Images)"
+    },
+    "descs": {
+      "en-US": "Bathed in a sun-kissed glow, Nice is a patchwork of terracotta rooftops, historic churches, and pastel façades along the French Riviera, as seen in today's image. Founded by ancient Greeks and long connected to the Italian royal House of Savoy, Nice officially became part of France in 1860. Today, that layered past remains visible throughout the coastal city in the south of France, where old-world architecture meets the blue Mediterranean waters and sunlit hills of the Côte d'Azur.",
+      "en-GB": "Bathed in a sun-kissed glow, Nice is a patchwork of terracotta rooftops, historic churches and pastel façades along the French Riviera, as seen in today's image. Founded by the ancient Greeks and long associated with the Italian House of Savoy, Nice officially became part of France in 1860. Today, its layered past remains visible throughout this coastal city in the south of France, where historic architecture meets the blue waters of the Mediterranean and the sunlit hills of the Côte d'Azur.",
+      "en-CA": "Bathed in a sun-kissed glow, Nice is a patchwork of terracotta rooftops, historic churches and pastel façades along the French Riviera, as seen in today's image. Founded by ancient Greeks and long connected to the Italian royal House of Savoy, Nice officially became part of France in 1860. Today, that layered past remains visible throughout the coastal city in the south of France, where old-world architecture meets the blue Mediterranean waters and sunlit hills of the Côte d'Azur.",
+      "de-DE": "In sanftes Sonnenlicht getaucht, präsentiert sich die Altstadt von Nizza auf dem heutigen Bild als ein Mosaik aus mediterranen Terrakotta-Dächern, alten Kirchtürmen und Häuserfassaden in Pastelltönen entlang der französischen Riviera. Von den alten Griechen gegründet und lange Zeit mit dem italienischen Königshaus Savoyen verbunden, wurde Nizza 1860 offiziell Teil Frankreichs. Bis heute ist diese facettenreiche Vergangenheit in der südfranzösischen Küstenstadt sichtbar, wo Architektur der alten Welt auf das Blau des Mittelmeers und die sonnigen Hügel der Côte d’Azur trifft.",
+      "fr-FR": "Baigné de lumière, le quartier du Vieux-Nice est constitué d’une mosaïque de toits en terre cuite, d’églises historiques et de façades aux couleurs ocre. Fondée par les Grecs de l’Antiquité et longtemps liée à la maison royale italienne de Savoie, Nice a officiellement été rattachée à la France en 1860. Aujourd’hui, son passé riche et varié demeure perceptible dans toute la ville, où une architecture d’antan côtoie les eaux bleues de la Méditerranée.",
+      "es-ES": "Bañada por una luz dorada, Niza forma un mosaico de tejados de terracota, iglesias históricas y fachadas en tonos pastel junto a la Riviera francesa. Fundada por los antiguos griegos y vinculada durante siglos a la casa real italiana de Saboya, Niza pasó oficialmente a formar parte de Francia en 1860.",
+      "ja-JP": "やわらかな陽光に包まれたニースは、テラコッタ色の屋根や歴史ある教会、パステルカラーの建物が寄り集まった、まるでパッチワークのような街です。古代ギリシャ人によって築かれたこの街は、長くサヴォイア家と深い関わりを持ち、正式にフランス領となったのは1860年でした。今も旧市街にはイタリアの面影が残り、古い街並みが紺碧の地中海と陽光あふれるコート・ダジュールの丘に溶け込んでいます。",
+      "en-IN": "Bathed in a sun-kissed glow, Nice is a patchwork of terracotta rooftops, historic churches and pastel façades along the French Riviera, as seen in today's image. Founded by ancient Greeks and long connected to the Italian royal House of Savoy, Nice officially became part of France in 1860. Today, that layered past remains visible throughout the coastal city in the south of France, where old-world architecture meets the blue Mediterranean waters and sunlit hills of the Côte d'Azur.",
+      "it-IT": "Avvolta da una luce dorata, Nizza si presenta nella foto di oggi come un mosaico di tetti in terracotta, chiese storiche e facciate color pastello sul litorale della Costa Azzurra. Fondata dagli antichi Greci e a lungo legata ai Savoia, la città diventò ufficialmente francese nel 1860. Ancora oggi le tracce del suo passato si incontrano in ogni angolo, tra eleganti architetture d’altri tempi, colline assolate e le acque azzurre del Mediterraneo, che fanno da scenario a questa affascinante città del sud della Francia.",
+      "pt-BR": "Banhada por uma luz dourada do sol, Nice forma um mosaico de telhados de terracota, igrejas históricas e fachadas em tons pastel ao longo da Riviera Francesa, como mostra a imagem de hoje. Fundada pelos antigos gregos e por muito tempo ligada à Casa de Saboia, a dinastia real italiana, Nice tornou-se oficialmente parte da França em 1860. Hoje, esse passado marcado por diferentes influências ainda pode ser visto por toda essa cidade costeira do sul da França, onde a arquitetura de traços históricos encontra as águas azuis do Mediterrâneo e as colinas banhadas pelo sol da Côte d'Azur.",
+      "zh-CN": "在今天的图片中，尼斯沐浴在温暖的阳光下：赤陶色屋顶、历史悠久的教堂和柔和色调的建筑外墙，拼成法国蔚蓝海岸的一幅斑斓图景。尼斯由古希腊人建立，长期与意大利王室萨伏依王朝有着渊源，并于1860年正式成为法国的一部分。如今，在这座位于法国南部的海滨城市，那段层层叠叠的历史依然随处可见：古老的建筑与蔚蓝的地中海海水、蔚蓝海岸阳光照耀的山丘交相辉映。"
+    },
+    "quickFacts": {
+      "zh-CN": "1824年，英国游客在尼斯海滨开辟了一条小路，后来逐渐发展为享有盛誉的英国人步行大道（Promenade des Anglais）。"
+    },
+    "captions": {
+      "en-US": "Nice, Provence-Alpes-Côte d'Azur, France"
+    },
+    "copyrightlinks": {
+      "en-US": "https://www.bing.com/search?q=Nice+France&form=hpcapt&filters=HpDate%3a%2220261121_0800%22"
+    },
+    "urlbases": {
+      "en-US": "/th?id=OHR.RedNice_EN-US9978351403"
     }
   },
   "Megaptera": {
