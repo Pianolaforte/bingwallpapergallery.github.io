@@ -1,4 +1,148 @@
 {
+  "BlueDanube": {
+    "name": "BlueDanube",
+    "urlbase": "/th?id=OHR.BlueDanube_EN-US7561156212",
+    "date": "20261206",
+    "dateFormatted": "December 06, 2026",
+    "markets": [
+      {
+        "code": "en-US",
+        "name": "US",
+        "flag": "us"
+      },
+      {
+        "code": "en-GB",
+        "name": "UK",
+        "flag": "gb"
+      },
+      {
+        "code": "en-CA",
+        "name": "CA",
+        "flag": "ca"
+      },
+      {
+        "code": "de-DE",
+        "name": "DE",
+        "flag": "de"
+      },
+      {
+        "code": "fr-FR",
+        "name": "FR",
+        "flag": "fr"
+      },
+      {
+        "code": "it-IT",
+        "name": "IT",
+        "flag": "it"
+      },
+      {
+        "code": "es-ES",
+        "name": "ES",
+        "flag": "es"
+      },
+      {
+        "code": "pt-BR",
+        "name": "BR",
+        "flag": "br"
+      },
+      {
+        "code": "ja-JP",
+        "name": "JP",
+        "flag": "jp"
+      },
+      {
+        "code": "zh-CN",
+        "name": "CN",
+        "flag": "cn"
+      },
+      {
+        "code": "en-IN",
+        "name": "IN",
+        "flag": "in"
+      }
+    ],
+    "titles": {
+      "en-US": "Storybook panorama. Fisherman's Bastion overlooking the Danube, Hungary",
+      "en-GB": "Storybook panorama. Fisherman's Bastion overlooking the River Danube, Hungary",
+      "en-CA": "Storybook panorama. Fisherman's Bastion overlooking the River Danube, Hungary",
+      "de-DE": "Ein Panorama wie aus dem Bilderbuch. Die Fischerbastei mit Blick auf die Donau, Ungarn",
+      "fr-FR": "Millénaire d’une nation. Le Bastion des pêcheurs surplombant le Danube",
+      "it-IT": "Un panorama da fiaba",
+      "es-ES": "Panorama de cuento. Bastión de los Pescadores con vistas al Danubio, Hungría",
+      "pt-BR": "Cadê o príncipe dessa vista?",
+      "ja-JP": "おとぎ話のような絶景. ドナウ川を見下ろす漁夫の砦、ハンガリー",
+      "zh-CN": "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利",
+      "en-IN": "Storybook panorama. Fisherman's Bastion overlooking the River Danube, Hungary"
+    },
+    "copyrights": {
+      "en-US": "Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)",
+      "en-GB": "Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)",
+      "en-CA": "Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)",
+      "de-DE": "Die Fischerbastei mit Blick auf die Donau, Budapest, Ungarn (© ZoltanGabor/Getty Images)",
+      "fr-FR": "Le Bastion des pêcheurs surplombant le Danube, Budapest, Hongrie (© ZoltanGabor/Getty Images)",
+      "it-IT": "Bastione dei Pescatori sul Danubio, Budapest, Ungheria (© ZoltanGabor/Getty Images)",
+      "es-ES": "Bastión de los Pescadores con vistas al río Danubio, Budapest, Hungría (© ZoltanGabor/Getty Images)",
+      "pt-BR": "Bastião dos Pescadores com vista para o rio Danúbio, Budapeste, Hungria (© ZoltanGabor/Getty Images)",
+      "ja-JP": "ドナウ川を見下ろす漁夫の砦、ブダペスト、ハンガリー (© ZoltanGabor/Getty Images)",
+      "zh-CN": "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)",
+      "en-IN": "Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)"
+    },
+    "descs": {
+      "en-US": "Perched high above the Danube River, Fisherman's Bastion offers sweeping views across Budapest from the historic Buda Castle District, part of a UNESCO World Heritage Site. Built between 1895 and 1902 to mark the Hungarian state's millennial anniversary, the medieval-inspired structure features seven towers symbolizing the Magyar chieftains associated with the founding of Hungary in 895. In today's image, the Bastion's storybook-like stone towers look across the winding Danube toward the prominent Hungarian Parliament Building, while the rest of Budapest glows beneath a colorful evening sky, creating a dreamy, cinematic panorama.",
+      "en-GB": "Perched high above the River Danube, Fisherman's Bastion offers sweeping views across Budapest from the historic Buda Castle District, part of a UNESCO World Heritage Site. Built between 1895 and 1902 to mark the millennium of the founding of the Hungarian state, the medieval-inspired structure features seven towers representing the Magyar chieftains associated with the founding of Hungary in 895. In today's image, the Bastion's stone towers look across the winding Danube towards the prominent Hungarian Parliament Building, while the city of Budapest glows beneath a colourful evening sky, creating a dreamy, cinematic panorama.",
+      "en-CA": "Perched high above the Danube river, Fisherman's Bastion offers sweeping views across Budapest from the historic Buda Castle District, part of a UNESCO World Heritage Site. Built between 1895 and 1902 to mark the Hungarian state's millennial anniversary, the medieval-inspired structure features seven towers symbolizing the Magyar chieftains associated with the founding of Hungary in 895. In today's image, the Bastion's storybook-like stone towers look across the winding Danube toward the prominent Hungarian Parliament Building, while the rest of Budapest glows beneath a colourful evening sky, creating a dreamy, cinematic panorama.",
+      "de-DE": "Hoch über der Donau thront die Fischerbastei im historischen Burgviertel in Buda, das zum UNESCO-Weltkulturerbe gehört. Von hier aus genießt man einen atemberaubenden Blick über ganz Budapest. Das mittelalterlich anmutende Bauwerk wurde zwischen 1895 und 1902 anlässlich des tausendjährigen Jubiläums des ungarischen Staates erbaut. Die Bastei besteht aus sieben Türmen, welche die sieben Stammesführer der Magyaren symbolisieren, die Ungarn 895 gegründet haben. Auf dem heutigen Bild blicken die märchenhaften Steintürme auf die schöne blaue Donau und das imposante ungarische Parlamentsgebäude hinab, während die Stadt dahinter in sanftes Abendlicht getaucht ist.",
+      "fr-FR": "Perché au-dessus du Danube, le Bastion des Pêcheurs offre une vue imprenable sur Budapest depuis le quartier historique du château de Buda, inscrit au patrimoine mondial de l’UNESCO. Construit entre 1895 et 1902 pour marquer le millénaire de l’État hongrois, cet édifice de style médiévale comporte sept tours symbolisant les chefs magyars associés à la fondation de la Hongrie en 895.",
+      "es-ES": "Ubicado sobre el Danubio, el Bastión de los Pescadores ofrece amplias vistas de Budapest desde el histórico barrio del Castillo de Buda, parte de un sitio Patrimonio de la Humanidad de la UNESCO. Construido entre 1895 y 1902 para conmemorar el milenario del Estado húngaro, este bastión de inspiración medieval cuenta con siete torres que simbolizan a los jefes magiares asociados con la fundación de Hungría en el año 895. En la imagen de hoy, las torres de piedra del Bastión, dignas de un cuento, se asoman al serpenteante Danubio hacia el destacado edificio del Parlamento húngaro, mientras el resto de Budapest resplandece bajo un colorido cielo vespertino, creando un panorama onírico y cinematográfico.",
+      "ja-JP": "ハンガリーの首都ブダペストにある漁夫の砦は、ドナウ川と美しい街並みを一望できる人気のスポットです。1895年から1902年にかけて建てられたこの建物には、ハンガリー建国に関わった7つの部族を象徴する塔が並んでいます。おとぎ話に出てきそうな石造りの塔の向こうには、ゆったりと流れるドナウ川と壮麗な国会議事堂が見えます。夕暮れには街が色鮮やかな空に包まれ、まるで映画のワンシーンのような景色が広がります。",
+      "en-IN": "Perched high above the Danube River, Fisherman's Bastion offers sweeping views across Budapest from the historic Buda Castle District, part of a UNESCO World Heritage Site. Built between 1895 and 1902 to mark the Hungarian state's millennial anniversary, the medieval-inspired structure features seven towers symbolising the Magyar chieftains associated with the founding of Hungary in 895. In today's image, the Bastion's stone towers look across the winding Danube towards the prominent Hungarian Parliament Building, while the rest of Budapest glows beneath a colourful evening sky, creating a dreamy, cinematic panorama.",
+      "it-IT": "Dall’alto del Castello di Buda, patrimonio UNESCO, il Bastione dei Pescatori offre una vista mozzafiato sulla città di Budapest. Costruito tra il 1895 e il 1902 per celebrare il millennio dello Stato ungherese, il castello richiama l’architettura medievale con sette torri dedicate ai capi delle tribù magiare, legati alla fondazione dell’Ungheria nell’895. Nell’immagine di oggi, le fiabesche torri di pietra sovrastano il Danubio, oltre il quale si staglia il Palazzo del Parlamento, mentre la città si tinge dei colori della sera creando un panorama da sogno.",
+      "pt-BR": "Erguido no alto, acima do rio Danúbio, o Bastião dos Pescadores oferece vistas panorâmicas de Budapeste a partir do histórico Distrito do Castelo de Buda, que integra um Patrimônio Mundial da UNESCO. Construído entre 1895 e 1902 para celebrar o milésimo aniversário do Estado húngaro, o monumento, inspirado na arquitetura medieval, possui sete torres que simbolizam os chefes magiares associados à fundação da Hungria, em 895. Na imagem de hoje, as torres de pedra do Bastião, que parecem saídas de um conto de fadas, contemplam o sinuoso Danúbio em direção ao imponente edifício do Parlamento Húngaro, enquanto o restante de Budapeste brilha sob um céu colorido ao entardecer, criando um panorama de atmosfera cinematográfica e quase onírica.",
+      "zh-CN": "渔人堡高踞多瑙河畔，坐落于历史悠久的布达城堡区。从这里可以饱览布达佩斯的风光；该区是联合国教科文组织世界遗产的一部分。这座中世纪风格的建筑建于1895年至1902年，为纪念匈牙利建国一千周年而修建。它的七座塔楼象征着与公元895年匈牙利建国有关的马扎尔部落首领。在今天的图片中，渔人堡宛如童话世界里的石塔隔着蜿蜒的多瑙河，遥望醒目的匈牙利国会大厦。暮色中的布达佩斯沐浴在绚丽的晚霞下，呈现出梦幻般的电影画面。"
+    },
+    "quickFacts": {
+      "zh-CN": "渔人堡城墙下藏着圣米迦勒礼拜堂，这座隐秘圣所的部分墙体可追溯至中世纪。"
+    },
+    "captions": {
+      "en-US": "Fisherman's Bastion overlooking the Danube, Hungary",
+      "en-GB": "Fisherman's Bastion overlooking the River Danube, Hungary",
+      "en-CA": "Fisherman's Bastion overlooking the River Danube, Hungary",
+      "de-DE": "Die Fischerbastei mit Blick auf die Donau, Ungarn",
+      "fr-FR": "Le Bastion des pêcheurs surplombant le Danube",
+      "it-IT": "",
+      "es-ES": "Bastión de los Pescadores con vistas al Danubio, Hungría",
+      "pt-BR": "",
+      "ja-JP": "ドナウ川を見下ろす漁夫の砦、ハンガリー",
+      "zh-CN": "",
+      "en-IN": "Fisherman's Bastion overlooking the River Danube, Hungary"
+    },
+    "copyrightlinks": {
+      "en-US": "https://www.bing.com/search?q=fishermans+bastion&form=hpcapt&filters=HpDate%3a%2220261206_0800%22",
+      "en-GB": "https://www.bing.com/search?q=fishermans+bastion&form=hpcapt&filters=HpDate%3a%2220261206_0000%22",
+      "en-CA": "https://www.bing.com/search?q=fishermans+bastion&form=hpcapt&filters=HpDate%3a%2220261206_0500%22",
+      "de-DE": "https://www.bing.com/search?q=Fischerbastei&form=hpcapt&filters=HpDate%3a%2220261205_2300%22",
+      "fr-FR": "https://www.bing.com/search?q=bastion+des+p%c3%aacheurs&form=hpcapt&filters=HpDate%3a%2220261205_2300%22",
+      "it-IT": "https://www.bing.com/search?q=bastione+dei+pescatori&form=hpcapt",
+      "es-ES": "https://www.bing.com/search?q=Basti%c3%b3n+de+los+Pescadores&form=hpcapt&filters=HpDate%3a%2220261205_2300%22",
+      "pt-BR": "https://www.bing.com/search?q=Basti%c3%a3o+dos+pescadores&form=hpcapt&mkt=pt-br",
+      "ja-JP": "https://www.bing.com/search?q=%e6%bc%81%e5%a4%ab%e3%81%ae%e7%a0%a6&form=hpcapt&filters=HpDate%3a%2220261205_1500%22",
+      "zh-CN": "https://www.bing.com/search?q=%e6%b8%94%e4%ba%ba%e5%a0%a1&form=hpcapt&mkt=zh-cn",
+      "en-IN": "https://www.bing.com/search?q=fishermans+bastion&form=hpcapt&filters=HpDate%3a%2220261205_1830%22"
+    },
+    "urlbases": {
+      "en-US": "/th?id=OHR.BlueDanube_EN-US7561156212",
+      "en-GB": "/th?id=OHR.BlueDanube_EN-GB6153173745",
+      "en-CA": "/th?id=OHR.BlueDanube_EN-CA5882086385",
+      "de-DE": "/th?id=OHR.BlueDanube_DE-DE4416388051",
+      "fr-FR": "/th?id=OHR.BlueDanube_FR-FR6093280311",
+      "it-IT": "/th?id=OHR.BlueDanube_IT-IT2541102273",
+      "es-ES": "/th?id=OHR.BlueDanube_ES-ES8407881629",
+      "pt-BR": "/th?id=OHR.BlueDanube_PT-BR5392580478",
+      "ja-JP": "/th?id=OHR.BlueDanube_JA-JP8580928336",
+      "zh-CN": "/th?id=OHR.BlueDanube_ZH-CN4053999132",
+      "en-IN": "/th?id=OHR.BlueDanube_EN-IN9151016317"
+    }
+  },
   "SanibelMangroves": {
     "name": "SanibelMangroves",
     "urlbase": "/th?id=OHR.SanibelMangroves_EN-US7417090778",
@@ -791,7 +935,7 @@
       "es-ES": "El paisaje deslizante de Skye. El Quiraing, Isla de Skye, Escocia",
       "pt-BR": "Skye saiu do lugar?",
       "ja-JP": "今も動き続ける大地. スカイ島のクイラング",
-      "zh-CN": "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰",
+      "zh-CN": "滑移中的斯凯岛",
       "en-IN": "Skye's sliding landscape. The Quiraing, Trotternish, Isle of Skye, Scotland"
     },
     "copyrights": {
@@ -814,7 +958,7 @@
       "de-DE": "Frohen Sankt-Andreas-Tag! Um diesen schottischen Feiertag zu feiern, werfen wir einen Blick auf eine der außergewöhnlichsten Landschaften Schottlands, die durch gewaltige Erdrutsche auf der Insel Skye entstanden ist. Vor Millionen von Jahren lagerten sich hier Schichten aus schwerer Lava auf weichem Lehm und Felsgestein ab, bevor sie allmählich in Richtung Meer abrutschten. So entstanden steile Hänge, versteckte Hochebenen und zerklüftete Felsformationen auf der Halbinsel Trotternish, die die nördlichste Spitze von Skye bildet.",
       "fr-FR": "Nous vous invitons aujourd’hui à contempler l'un des paysages les plus singuliers d'Écosse. Il y a des millions d'années sur l'île de Skye, des couches de lave se sont déposées sur les sols d'argile et de roches tendres, avant de glisser progressivement vers la mer. Ce phénomène a donné naissance à des formations rocheuses déchiquetées le long de la péninsule de Trotternish, au nord de l'île de Skye.",
       "es-ES": "¡Feliz Día de San Andrés! Para celebrar la fiesta escocesa, contemplamos uno de los paisajes más extraordinarios de Escocia, formado por antiguos deslizamientos de tierra en la isla de Skye. Hace millones de años, capas de lava pesada se asentaron aquí sobre arcilla y roca blandas y fueron deslizándose poco a poco hacia el mar. De ese proceso resultaron empinadas laderas, mesetas ocultas y formaciones rocosas escarpadas a lo largo de la península de Trotternish, que constituye el extremo norte de Skye.",
-      "ja-JP": "今も動き続ける大地. クイラング、トロッターニッシュ半島、スカイ島、スコットランド. スコットランドのスカイ島にあるクイラングは、長い年月をかけた地滑りによって生まれた不思議な景観で知られています。かつて重い溶岩の層が柔らかい岩の上に重なり、少しずつ海に向かって滑り落ちたことで、切り立った崖や独特の形をした岩が生まれました。驚くことに、今も地面は毎年数cmずつ動いているといわれています。緑豊かな丘と荒々しい岩山が織りなす景色は、スカイ島ならではの見どころです。",
+      "ja-JP": "スコットランドのスカイ島にあるクイラングは、長い年月をかけた地滑りによって生まれた不思議な景観で知られています。かつて重い溶岩の層が柔らかい岩の上に重なり、少しずつ海に向かって滑り落ちたことで、切り立った崖や独特の形をした岩が生まれました。驚くことに、今も地面は毎年数cmずつ動いているといわれています。緑豊かな丘と荒々しい岩山が織りなす景色は、スカイ島ならではの見どころです。",
       "en-IN": "We're looking out over one of Scotland's most otherworldly landscapes, formed by ancient landslides on the Isle of Skye. Millions of years ago, layers of heavy lava settled here on top of soft clay and rock, before gradually sliding down towards the sea. It left steep slopes, hidden plateaus and jagged rock formations along the Trotternish Peninsula, which forms Skye's northernmost tip.",
       "it-IT": "Oggi è il giorno di Sant’Andrea e, per celebrare il patrono della Scozia, lo sguardo si posa sul Quiraing, uno dei paesaggi più sorprendenti dell’isola di Skye. Milioni di anni fa, pesanti strati di lava scivolarono lentamente verso il mare, creando le formazioni frastagliate che vediamo oggi sulla penisola di Trotternish, dove la terra continua a muoversi di qualche centimetro ogni anno. Si racconta che un tempo i contadini del luogo nascondessero il bestiame tra queste rocce, per sottrarlo alle razzie vichinghe. Tra storie del passato, antichi castelli e villaggi pittoreschi, Skye conserva ancora oggi il suo fascino selvaggio.",
       "pt-BR": "Hoje é Dia de Santo André. Na Escócia, a data tem um significado especial, já que ele é o santo padroeiro do país. Para marcar a ocasião, a imagem de hoje nos leva a uma das paisagens mais impressionantes da Escócia, formada por antigos deslizamentos de terra na Ilha de Skye. Há milhões de anos, pesadas camadas de lava se acumularam sobre argila e rochas mais macias e, aos poucos, deslizaram em direção ao mar. Esse processo deixou encostas íngremes, planaltos escondidos e formações rochosas irregulares ao longo da Península de Trotternish, que forma a extremidade norte da Ilha de Skye.",
@@ -1627,56 +1771,6 @@
         "code": "en-US",
         "name": "US",
         "flag": "us"
-      },
-      {
-        "code": "en-GB",
-        "name": "UK",
-        "flag": "gb"
-      },
-      {
-        "code": "en-CA",
-        "name": "CA",
-        "flag": "ca"
-      },
-      {
-        "code": "de-DE",
-        "name": "DE",
-        "flag": "de"
-      },
-      {
-        "code": "fr-FR",
-        "name": "FR",
-        "flag": "fr"
-      },
-      {
-        "code": "it-IT",
-        "name": "IT",
-        "flag": "it"
-      },
-      {
-        "code": "es-ES",
-        "name": "ES",
-        "flag": "es"
-      },
-      {
-        "code": "pt-BR",
-        "name": "BR",
-        "flag": "br"
-      },
-      {
-        "code": "ja-JP",
-        "name": "JP",
-        "flag": "jp"
-      },
-      {
-        "code": "zh-CN",
-        "name": "CN",
-        "flag": "cn"
-      },
-      {
-        "code": "en-IN",
-        "name": "IN",
-        "flag": "in"
       }
     ],
     "titles": {
@@ -1732,114 +1826,20 @@
       "en-IN": "The Fibonacci sequence was popularised through a 13th-century maths problem about multiplying rabbits."
     },
     "captions": {
-      "en-US": "Fibonacci Day",
-      "en-GB": "Fibonacci Day",
-      "en-CA": "Fibonacci Day",
-      "de-DE": "Fibonacci-Tag",
-      "fr-FR": "Journée de Fibonacci",
-      "it-IT": "",
-      "es-ES": "Día de Fibonacci",
-      "pt-BR": "",
-      "ja-JP": "渦を巻くシダの若芽",
-      "zh-CN": "",
-      "en-IN": "Fibonacci Day"
+      "en-US": "Fibonacci Day"
     },
     "copyrightlinks": {
-      "en-US": "https://www.bing.com/search?q=fibonacci+day&form=hpcapt&filters=HpDate%3a%2220261123_0800%22",
-      "en-GB": "https://www.bing.com/search?q=fibonacci+day&form=hpcapt&filters=HpDate%3a%2220261123_0000%22",
-      "en-CA": "https://www.bing.com/search?q=fibonacci+day&form=hpcapt&filters=HpDate%3a%2220261123_0500%22",
-      "de-DE": "https://www.bing.com/search?q=Fibonacci-Tag&form=hpcapt&filters=HpDate%3a%2220261122_2300%22",
-      "fr-FR": "https://www.bing.com/search?q=Journ%c3%a9e+de+Fibonacci&form=hpcapt&filters=HpDate%3a%2220261122_2300%22",
-      "it-IT": "https://www.bing.com/search?q=fibonacci+day&form=hpcapt",
-      "es-ES": "https://www.bing.com/search?q=D%c3%ada+de+Fibonacci&form=hpcapt&filters=HpDate%3a%2220261122_2300%22",
-      "pt-BR": "https://www.bing.com/search?q=Dia+de+Fibonacci&form=hpcapt&mkt=pt-br",
-      "ja-JP": "https://www.bing.com/search?q=%e3%83%95%e3%82%a3%e3%83%9c%e3%83%8a%e3%83%83%e3%83%81%e6%95%b0%e5%88%97&form=hpcapt&filters=HpDate%3a%2220261122_1500%22",
-      "zh-CN": "https://www.bing.com/search?q=%e6%96%90%e6%b3%a2%e9%82%a3%e5%a5%91%e6%97%a5&form=hpcapt&mkt=zh-cn",
-      "en-IN": "https://www.bing.com/search?q=fibonacci+day&form=hpcapt&filters=HpDate%3a%2220261122_1830%22"
+      "en-US": "https://www.bing.com/search?q=fibonacci+day&form=hpcapt&filters=HpDate%3a%2220261123_0800%22"
     },
     "urlbases": {
-      "en-US": "/th?id=OHR.FibonacciFern_EN-US6307771770",
-      "en-GB": "/th?id=OHR.FibonacciFern_EN-GB6785963710",
-      "en-CA": "/th?id=OHR.FibonacciFern_EN-CA6531851443",
-      "de-DE": "/th?id=OHR.FibonacciFern_DE-DE6300100112",
-      "fr-FR": "/th?id=OHR.FibonacciFern_FR-FR6204076819",
-      "it-IT": "/th?id=OHR.FibonacciFern_IT-IT3074319544",
-      "es-ES": "/th?id=OHR.FibonacciFern_ES-ES6597098315",
-      "pt-BR": "/th?id=OHR.FibonacciFern_PT-BR5976883875",
-      "ja-JP": "/th?id=OHR.FibonacciFern_JA-JP6039925060",
-      "zh-CN": "/th?id=OHR.FibonacciFern_ZH-CN3882237848",
-      "en-IN": "/th?id=OHR.FibonacciFern_EN-IN6938090263"
+      "en-US": "/th?id=OHR.FibonacciFern_EN-US6307771770"
     }
   },
-  "JustaHermitage": {
-    "name": "JustaHermitage",
-    "urlbase": "/th?id=OHR.JustaHermitage_EN-US0130271816",
-    "date": "20261122",
-    "dateFormatted": "November 22, 2026",
-    "markets": [
-      {
-        "code": "en-US",
-        "name": "US",
-        "flag": "us"
-      }
-    ],
-    "titles": {
-      "en-US": "Shelter among the waves. The chapel and hermitage of Santa Justa in Cantabria, Spain",
-      "en-GB": "Shelter among the waves. The chapel and hermitage of Santa Justa in Cantabria, Spain",
-      "en-CA": "Shelter among the waves. The chapel and hermitage of Santa Justa in Cantabria, Spain",
-      "de-DE": "Kapelle im Fels. Die Kapelle von Santa Justa in Kantabrien, Spanien",
-      "fr-FR": "Refuge au milieu des vagues. Ermitage de Santa Justa en Cantabrie, Espagne",
-      "it-IT": "Un rifugio tra le onde",
-      "es-ES": "Un refugio entre las olas. Capilla y ermita de Santa Justa, Cantabria, España",
-      "pt-BR": "Um cantinho entre as ondas",
-      "ja-JP": "波間にたたずむ隠れ家. サンタ・フスタ礼拝堂、カンタブリア州、スペイン",
-      "zh-CN": "海浪间的庇护所",
-      "en-IN": "Shelter among the waves. The chapel and hermitage of Santa Justa in Cantabria, Spain"
-    },
-    "copyrights": {
-      "en-US": "The chapel and hermitage of Santa Justa in Cantabria, Spain (© Tramont_ana/Getty Images)",
-      "en-GB": "The chapel and hermitage of Santa Justa in Cantabria, Spain (© Tramont_ana/Getty Images)",
-      "en-CA": "The chapel and hermitage of Santa Justa in Cantabria, Spain (© Tramont_ana/Getty Images)",
-      "de-DE": "Die Kapelle und Einsiedelei von Santa Justa in Kantabrien, Spanien (© Tramont_ana/Getty Images)",
-      "fr-FR": "Ermitage de Santa Justa, Cantabrie, Espagne (© Tramont_ana/Getty Images)",
-      "it-IT": "Cappella e Eremo di Santa Justa, Cantabria, Spagna (© Tramont_ana/Getty Images)",
-      "es-ES": "Capilla y ermita de Santa Justa, Cantabria (© Tramont_ana/Getty Images)",
-      "pt-BR": "Ermida de Santa Justa, na Cantábria, Espanha (© Tramont_ana/Getty Images)",
-      "ja-JP": "サンタ・フスタ礼拝堂、カンタブリア州、スペイン (© Tramont_ana/Getty Images)",
-      "zh-CN": "西班牙坎塔布里亚自治区的圣胡斯塔隐修院与小教堂 (© Tramont_ana/Getty Images)",
-      "en-IN": "The chapel and hermitage of Santa Justa in Cantabria, Spain (© Tramont_ana/Getty Images)"
-    },
-    "descs": {
-      "en-US": "Tucked into the cliffs of northern Spain's rugged coastline, the 16th-century Hermitage of Santa Justa seen in today's image overlooks the crashing waves of the Cantabrian Sea. Built partly into the rock and associated with relics of Saints Justa and Rufina, the small chapel eventually became a pilgrimage site, its sheltered stone walls creating a remarkable contrast with the powerful waves and rocky cliffs surrounding it.",
-      "en-GB": "Tucked into the rugged coastline of northern Spain, the 16th-century Hermitage of Santa Justa, featured in today's image, overlooks the crashing waves of the Cantabrian Sea. Built partly into the rock and associated with the relics of Saints Justa and Rufina, the small chapel eventually became a pilgrimage site. Its sheltered stone walls create a striking contrast with the powerful waves and rugged cliffs around it.",
-      "en-CA": "Tucked into the cliffs of northern Spain's rugged coastline, the 16th-century Hermitage of Santa Justa seen in today's image overlooks the crashing waves of the Cantabrian Sea. Built partly into the rock and associated with relics of Saints Justa and Rufina, the small chapel eventually became a pilgrimage site, its sheltered stone walls creating a remarkable contrast with the powerful waves and rocky cliffs surrounding it.",
-      "de-DE": "Eingebettet in die Klippen der rauen Küste Nordspaniens blickt die Einsiedelei Santa Justa aus dem 16. Jahrhundert auf die tosenden Wellen des Kantabrischen Meeres. Die kleine Kapelle, die teilweise in den Fels hinein gehauen wurde und mit den Reliquien der Heiligen Justa und Rufina in Verbindung gebracht wird, entwickelte sich im Laufe der Zeit zu einem Wallfahrtsort. Ihre schützenden Steinmauern bilden einen eindrucksvollen Kontrast zu den gewaltigen Wellen und schroffen Felsklippen, von denen sie umgeben ist.",
-      "fr-FR": "Niché dans les falaises du littoral nord de l'Espagne, l'ermitage de Santa Justa, datant du XVIe siècle surplombe les vagues déferlantes de la mer Cantabrique. Construite en partie à flanc de rocher et associée aux reliques des saintes Justa et Rufina, cette petite chapelle est finalement devenue un lieu de pèlerinage, ses murs de pierre abrités créant un contraste remarquable avec les vagues puissantes et les falaises rocheuses qui l'entourent.",
-      "es-ES": "Enclavada en los acantilados de la escarpada costa del norte de España y construida en el siglo XVI, la ermita de Santa Justa domina las olas del mar Cantábrico. Construida parcialmente en la roca y asociada a reliquias de las santas Justa y Rufina, la pequeña capilla acabó convirtiéndose en lugar de peregrinación.",
-      "ja-JP": "スペイン北部の荒々しい海岸線には、断崖に寄り添うように建つ小さな礼拝堂があります。16世紀に造られたサンタ・フスタ礼拝堂で、建物の一部は岩をくり抜いてつくられています。聖フスタと聖ルフィナの聖遺物を祀ったことから、やがてカンタブリア海沿岸でも早くから知られる巡礼地となりました。打ち寄せる波とごつごつした岩に囲まれながらも、石壁に守られた礼拝堂の姿は、まわりの力強い自然と見事なコントラストを描いています。",
-      "en-IN": "Tucked into the cliffs of northern Spain's rugged coastline, the 16th-century Hermitage of Santa Justa, seen in today's image, overlooks the crashing waves of the Cantabrian Sea. Built partly into the rock and associated with relics of Saints Justa and Rufina, the small chapel eventually became a pilgrimage site, its sheltered stone walls creating a remarkable contrast with the powerful waves and rocky cliffs surrounding it.",
-      "it-IT": "Incastonato nelle scogliere della frastagliata costa settentrionale della Spagna, l’Eremo di Santa Justa, risalente al XVI secolo, domina le onde impetuose del Mar Cantabrico. Parzialmente scavata nella roccia e tradizionalmente associata alle reliquie delle sante Giusta e Rufina, la piccola cappella divenne nel tempo meta di pellegrinaggi. Le sue pareti in pietra, protette dalla roccia, creano un suggestivo contrasto con la forza del mare e le scogliere che la circondano.",
-      "pt-BR": "Aninhada nas falésias da costa acidentada do norte da Espanha, a Ermida de Santa Justa, do século XVI e vista na imagem de hoje, debruça-se sobre as ondas que quebram no Mar Cantábrico. Construída em parte dentro da própria rocha e associada a relíquias das santas Justa e Rufina, a pequena capela acabou se tornando um local de peregrinação. Suas paredes de pedra, abrigadas pela falésia, criam um contraste impressionante com as ondas impetuosas e as falésias rochosas ao redor.",
-      "zh-CN": "今天图片中的圣胡斯塔隐修院建于16世纪，坐落在西班牙坎塔布里亚自治区北部崎岖海岸的悬崖间，俯瞰坎塔布连海上翻涌的浪涛。这座小教堂部分嵌入岩石中，与圣胡斯塔与圣鲁菲娜的圣髑有关，后来成为一处朝圣地。它受到庇护的石墙，与四周汹涌的海浪和嶙峋的悬崖形成鲜明对比。"
-    },
-    "quickFacts": {
-      "zh-CN": "坎塔布里亚自治区的圣胡斯塔隐修院依崖而建，朝南的门上方有一扇小方窗，为堂内引入光线。"
-    },
-    "captions": {
-      "en-US": "The chapel and hermitage of Santa Justa in Cantabria, Spain"
-    },
-    "copyrightlinks": {
-      "en-US": "https://www.bing.com/search?q=Ermita+Santa+Justa+chapel&form=hpcapt&filters=HpDate%3a%2220261122_0800%22"
-    },
-    "urlbases": {
-      "en-US": "/th?id=OHR.JustaHermitage_EN-US0130271816"
-    }
-  },
-  "BlueDanube": {
-    "name": "BlueDanube",
-    "urlbase": "/th?id=OHR.BlueDanube_EN-GB6153173745",
-    "date": "20261206",
-    "dateFormatted": "December 06, 2026",
+  "BNPsunrise": {
+    "name": "BNPsunrise",
+    "urlbase": "/th?id=OHR.BNPsunrise_EN-GB4709270627",
+    "date": "20261207",
+    "dateFormatted": "December 07, 2026",
     "markets": [
       {
         "code": "en-GB",
@@ -1882,93 +1882,77 @@
         "flag": "jp"
       },
       {
-        "code": "zh-CN",
-        "name": "CN",
-        "flag": "cn"
-      },
-      {
         "code": "en-IN",
         "name": "IN",
         "flag": "in"
       }
     ],
     "titles": {
-      "en-GB": "Storybook panorama. Fisherman's Bastion overlooking the River Danube, Hungary",
-      "en-CA": "Storybook panorama. Fisherman's Bastion overlooking the River Danube, Hungary",
-      "de-DE": "Ein Panorama wie aus dem Bilderbuch. Die Fischerbastei mit Blick auf die Donau, Ungarn",
-      "fr-FR": "Millénaire d’une nation. Le Bastion des pêcheurs surplombant le Danube",
-      "it-IT": "Un panorama da fiaba",
-      "es-ES": "Panorama de cuento. Bastión de los Pescadores con vistas al Danubio, Hungría",
-      "pt-BR": "Cadê o príncipe dessa vista?",
-      "ja-JP": "おとぎ話のような絶景. ドナウ川を見下ろす漁夫の砦、ハンガリー",
-      "zh-CN": "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利",
-      "en-IN": "Storybook panorama. Fisherman's Bastion overlooking the River Danube, Hungary",
-      "en-US": "Storybook panorama. Fisherman's Bastion overlooking the Danube, Budapest, Hungary"
+      "en-GB": "Beauty in Banff. Moraine Lake, Banff National Park, Canada",
+      "en-CA": "Beauty in Banff. Moraine Lake, Banff National Park",
+      "de-DE": "Strahlende Schönheit. Moraine Lake, Banff-Nationalpark, Kanada",
+      "fr-FR": "Reflet de la beauté. Lac Moraine, Parc national de Banff",
+      "it-IT": "La bellezza di Banff",
+      "es-ES": "Belleza en Banff. Lago Moraine, Parque Nacional Banff, Canadá",
+      "pt-BR": "Banff, para tudo e olha!",
+      "ja-JP": "バンフが誇る絶景. モレーン湖、バンフ国立公園、カナダ",
+      "en-IN": "Beauty in Banff. Moraine Lake, Banff National Park, Canada"
     },
     "copyrights": {
-      "en-GB": "Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)",
-      "en-CA": "Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)",
-      "de-DE": "Die Fischerbastei mit Blick auf die Donau, Budapest, Ungarn (© ZoltanGabor/Getty Images)",
-      "fr-FR": "Le Bastion des pêcheurs surplombant le Danube, Budapest, Hongrie (© ZoltanGabor/Getty Images)",
-      "it-IT": "Bastione dei Pescatori sul Danubio, Budapest, Ungheria (© ZoltanGabor/Getty Images)",
-      "es-ES": "Bastión de los Pescadores con vistas al río Danubio, Budapest, Hungría (© ZoltanGabor/Getty Images)",
-      "pt-BR": "Bastião dos Pescadores com vista para o rio Danúbio, Budapeste, Hungria (© ZoltanGabor/Getty Images)",
-      "ja-JP": "ドナウ川を見下ろす漁夫の砦、ブダペスト、ハンガリー (© ZoltanGabor/Getty Images)",
-      "zh-CN": "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)",
-      "en-IN": "Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)",
-      "en-US": "© ZoltanGabor/Getty Images"
+      "en-GB": "Moraine Lake, Banff National Park, Canada (© sara_winter/Getty Images)",
+      "en-CA": "Moraine Lake, Banff National Park (© sara_winter/Getty Images)",
+      "de-DE": "Moraine Lake, Banff-Nationalpark, Kanada (© sara_winter/Getty Images)",
+      "fr-FR": "Lac Moraine, Parc national de Banff, Canada (© sara_winter/Getty Images)",
+      "it-IT": "Lago Moraine, Parco Nazionale Banff, Canada (© sara_winter/Getty Images)",
+      "es-ES": "Lago Moraine, Parque Nacional Banff, Canadá (© sara_winter/Getty Images)",
+      "pt-BR": "Lago Moraine, Parque Nacional de Banff, Canadá (© sara_winter/Getty Images)",
+      "ja-JP": "モレーン湖、バンフ国立公園、カナダ (© sara_winter/Getty Images)",
+      "en-IN": "Moraine Lake, Banff National Park, Canada (© sara_winter/Getty Images)"
     },
     "descs": {
-      "en-GB": "Perched high above the River Danube, Fisherman's Bastion offers sweeping views across Budapest from the historic Buda Castle District, part of a UNESCO World Heritage Site. Built between 1895 and 1902 to mark the millennium of the founding of the Hungarian state, the medieval-inspired structure features seven towers representing the Magyar chieftains associated with the founding of Hungary in 895. In today's image, the Bastion's stone towers look across the winding Danube towards the prominent Hungarian Parliament Building, while the city of Budapest glows beneath a colourful evening sky, creating a dreamy, cinematic panorama.",
-      "en-CA": "Perched high above the Danube river, Fisherman's Bastion offers sweeping views across Budapest from the historic Buda Castle District, part of a UNESCO World Heritage Site. Built between 1895 and 1902 to mark the Hungarian state's millennial anniversary, the medieval-inspired structure features seven towers symbolizing the Magyar chieftains associated with the founding of Hungary in 895. In today's image, the Bastion's storybook-like stone towers look across the winding Danube toward the prominent Hungarian Parliament Building, while the rest of Budapest glows beneath a colourful evening sky, creating a dreamy, cinematic panorama.",
-      "de-DE": "Hoch über der Donau thront die Fischerbastei im historischen Burgviertel in Buda, das zum UNESCO-Weltkulturerbe gehört. Von hier aus genießt man einen atemberaubenden Blick über ganz Budapest. Das mittelalterlich anmutende Bauwerk wurde zwischen 1895 und 1902 anlässlich des tausendjährigen Jubiläums des ungarischen Staates erbaut. Die Bastei besteht aus sieben Türmen, welche die sieben Stammesführer der Magyaren symbolisieren, die Ungarn 895 gegründet haben. Auf dem heutigen Bild blicken die märchenhaften Steintürme auf die schöne blaue Donau und das imposante ungarische Parlamentsgebäude hinab, während die Stadt dahinter in sanftes Abendlicht getaucht ist.",
-      "fr-FR": "Perché au-dessus du Danube, le Bastion des Pêcheurs offre une vue imprenable sur Budapest depuis le quartier historique du château de Buda, inscrit au patrimoine mondial de l’UNESCO. Construit entre 1895 et 1902 pour marquer le millénaire de l’État hongrois, cet édifice de style médiévale comporte sept tours symbolisant les chefs magyars associés à la fondation de la Hongrie en 895.",
-      "es-ES": "Ubicado sobre el Danubio, el Bastión de los Pescadores ofrece amplias vistas de Budapest desde el histórico barrio del Castillo de Buda, parte de un sitio Patrimonio de la Humanidad de la UNESCO. Construido entre 1895 y 1902 para conmemorar el milenario del Estado húngaro, este bastión de inspiración medieval cuenta con siete torres que simbolizan a los jefes magiares asociados con la fundación de Hungría en el año 895. En la imagen de hoy, las torres de piedra del Bastión, dignas de un cuento, se asoman al serpenteante Danubio hacia el destacado edificio del Parlamento húngaro, mientras el resto de Budapest resplandece bajo un colorido cielo vespertino, creando un panorama onírico y cinematográfico.",
-      "ja-JP": "ハンガリーの首都ブダペストにある漁夫の砦は、ドナウ川と美しい街並みを一望できる人気のスポットです。1895年から1902年にかけて建てられたこの建物には、ハンガリー建国に関わった7つの部族を象徴する塔が並んでいます。おとぎ話に出てきそうな石造りの塔の向こうには、ゆったりと流れるドナウ川と壮麗な国会議事堂が見えます。夕暮れには街が色鮮やかな空に包まれ、まるで映画のワンシーンのような景色が広がります。",
-      "en-IN": "Perched high above the Danube River, Fisherman's Bastion offers sweeping views across Budapest from the historic Buda Castle District, part of a UNESCO World Heritage Site. Built between 1895 and 1902 to mark the Hungarian state's millennial anniversary, the medieval-inspired structure features seven towers symbolising the Magyar chieftains associated with the founding of Hungary in 895. In today's image, the Bastion's stone towers look across the winding Danube towards the prominent Hungarian Parliament Building, while the rest of Budapest glows beneath a colourful evening sky, creating a dreamy, cinematic panorama.",
-      "en-US": "Perched high above the Danube River, Fisherman's Bastion offers sweeping views across Budapest from the historic Buda Castle District, part of a UNESCO World Heritage Site. Built between 1895 and 1902 to mark the Hungarian state's millennial anniversary, the medieval-inspired structure features seven towers symbolizing the Magyar chieftains associated with the founding of Hungary in 895. In today's image, the Bastion's storybook-like stone towers look across the winding Danube toward the prominent Hungarian Parliament Building, while the rest of Budapest glows beneath a colorful evening sky, creating a dreamy, cinematic panorama.",
-      "it-IT": "Dall’alto del Castello di Buda, patrimonio UNESCO, il Bastione dei Pescatori offre una vista mozzafiato sulla città di Budapest. Costruito tra il 1895 e il 1902 per celebrare il millennio dello Stato ungherese, il castello richiama l’architettura medievale con sette torri dedicate ai capi delle tribù magiare, legati alla fondazione dell’Ungheria nell’895. Nell’immagine di oggi, le fiabesche torri di pietra sovrastano il Danubio, oltre il quale si staglia il Palazzo del Parlamento, mentre la città si tinge dei colori della sera creando un panorama da sogno.",
-      "pt-BR": "Erguido no alto, acima do rio Danúbio, o Bastião dos Pescadores oferece vistas panorâmicas de Budapeste a partir do histórico Distrito do Castelo de Buda, que integra um Patrimônio Mundial da UNESCO. Construído entre 1895 e 1902 para celebrar o milésimo aniversário do Estado húngaro, o monumento, inspirado na arquitetura medieval, possui sete torres que simbolizam os chefes magiares associados à fundação da Hungria, em 895. Na imagem de hoje, as torres de pedra do Bastião, que parecem saídas de um conto de fadas, contemplam o sinuoso Danúbio em direção ao imponente edifício do Parlamento Húngaro, enquanto o restante de Budapeste brilha sob um céu colorido ao entardecer, criando um panorama de atmosfera cinematográfica e quase onírica.",
-      "zh-CN": "渔人堡高踞多瑙河畔，坐落于历史悠久的布达城堡区。从这里可以饱览布达佩斯的风光；该区是联合国教科文组织世界遗产的一部分。这座中世纪风格的建筑建于1895年至1902年，为纪念匈牙利建国一千周年而修建。它的七座塔楼象征着与公元895年匈牙利建国有关的马扎尔部落首领。在今天的图片中，渔人堡宛如童话世界里的石塔隔着蜿蜒的多瑙河，遥望醒目的匈牙利国会大厦。暮色中的布达佩斯沐浴在绚丽的晚霞下，呈现出梦幻般的电影画面。"
+      "en-GB": "Set among the rugged peaks of Banff National Park, Moraine Lake is one of Canada's most striking alpine settings. Its vivid turquoise waters are fed by glaciers and surrounded by the soaring summits of the Valley of the Ten Peaks. The lake's distinctive colour comes from fine particles of rock carried in by glacial meltwater, which scatter the sunlight. From the shoreline, forests of spruce and fir frame the view, while walking trails offer different perspectives of the surrounding Canadian Rockies. It's a scene shaped by ice, stone and time.",
+      "en-CA": "Set among the rugged peaks of Banff National Park, Moraine Lake is one of Canada's most striking mountain landscapes. Its vivid turquoise waters are fed by glaciers and surrounded by the soaring summits of the Valley of the Ten Peaks. The lake's distinctive colour comes from fine rock particles carried in by glacial meltwater, which scatter the sunlight. From the shoreline, forests of spruce and fir frame the view, while hiking trails offer different perspectives of the surrounding Canadian Rockies. It's a scene shaped by ice, stone and time.",
+      "de-DE": "Eingebettet zwischen den schroffen Gipfeln des Banff-Nationalparks bietet der Moraine Lake eine der beeindruckendsten Berglandschaften Kanadas. Sein strahlend türkisfarbenes Wasser wird von Gletschern gespeist und ist umgeben von den hoch aufragenden Gipfeln des „Valley of the Ten Peaks“. Die auffällige Farbe des Sees entsteht durch feine Gesteinspartikel, die vom Gletscherschmelzwasser mitgeführt werden und das Sonnenlicht reflektieren. Das Ufer wird von Fichten- und Tannenwäldern eingerahmt, während Wanderwege unterschiedliche Blickwinkel auf die umliegenden kanadischen Rocky Mountains bieten. Eine Landschaft, geformt von Eis, Fels und dem Lauf der Zeit.",
+      "fr-FR": "Niché au cœur des sommets escarpés du parc national de Banff, le lac Moraine offre l’un des paysages de montagne les plus saisissants du Canada. Ses eaux d’un turquoise éclatant sont alimentées par des glaciers et entourées par les sommets vertigineux de la Vallée des Dix Pics. La couleur caractéristique du lac provient des fines particules rocheuses transportées par l'eau de fonte des glaciers et qui diffusent la lumière du soleil.",
+      "es-ES": "Entre los escarpados picos del Parque Nacional Banff, el lago Moraine es uno de los paisajes de montaña más impresionantes de Canadá. Sus aguas de un turquesa intenso se alimentan de glaciares y están rodeadas por las imponentes cumbres del valle de los Diez Picos. El color característico del lago procede de finas partículas de roca que arrastra el agua de deshielo glaciar y que dispersan la luz del sol. Desde la orilla, bosques de abetos y piceas enmarcan la vista, mientras que los senderos ofrecen distintas perspectivas de las Montañas Rocosas canadienses. Es una escena modelada por el hielo, la piedra y el tiempo.",
+      "ja-JP": "バンフが誇る絶景. モレーン湖、バンフ国立公園、カナダ. カナダのバンフ国立公園にあるモレーン湖は、ターコイズブルーの湖水と雄大な山々が美しい場所です。周囲には「テン・ピークス」と呼ばれる山々がそびえ、湖畔には針葉樹の森が広がっています。この湖の鮮やかな色の秘密は、氷河の雪解け水に含まれる細かな岩の粒です。水中に漂う粒が太陽の光を散乱させることで、湖が青緑色に輝いて見えるのです。湖畔の散策路からは、カナディアンロッキーの雄大な景色を楽しめます。",
+      "en-IN": "Set among the rugged peaks of Banff National Park, Moraine Lake is one of Canada's most striking mountain landscapes. Nestled in the Valley of the Ten Peaks, the lake owes its turquoise colour to the fine rock particles suspended in its glacial meltwater. They scatter the sunlight when it hits, reflecting blue-green wavelengths. From the shoreline, forests of spruce and fir frame the view, while hiking trails offer different perspectives of the surrounding Canadian Rockies.",
+      "it-IT": "Incastonato tra le cime imponenti del Parco Nazionale Banff, il lago Moraine è considerato come uno dei più spettacolari del Canada. Le sue acque turchesi, alimentate dai ghiacciai, riflettono perfettamente le iconiche vette della Valle dei Dieci Picchi. A donare al lago il suo suggestivo colore, sono minuscole particelle di roccia trasportate dall’acqua di fusione, che diffondono la luce del sole. Rigogliosi boschi di abeti fanno da cornice al paesaggio, ricco di sentieri con scorci mozzafiato sulle Montagne Rocciose canadesi. È un luogo modellato dal ghiaccio e dal tempo, dove a ogni passo la natura offre una nuova prospettiva.",
+      "pt-BR": "Situado entre os picos escarpados do Parque Nacional de Banff, o Lago Moraine é uma das paisagens montanhosas mais impressionantes do Canadá. Suas águas de um intenso tom turquesa são alimentadas por geleiras e cercadas pelos cumes imponentes do Vale dos Dez Picos. A cor característica do lago vem de finas partículas de rocha transportadas pela água do degelo glacial, que dispersam a luz do sol. Às margens, florestas de coníferas emolduram a paisagem, enquanto trilhas oferecem diferentes perspectivas das Montanhas Rochosas Canadenses ao redor. É um cenário moldado pelo gelo, pela pedra e pelo tempo."
     },
-    "quickFacts": {
-      "zh-CN": "渔人堡城墙下藏着圣米迦勒礼拜堂，这座隐秘圣所的部分墙体可追溯至中世纪。"
-    },
+    "quickFacts": {},
     "captions": {
-      "en-GB": "Fisherman's Bastion overlooking the River Danube, Hungary",
-      "en-CA": "Fisherman's Bastion overlooking the River Danube, Hungary",
-      "de-DE": "Die Fischerbastei mit Blick auf die Donau, Ungarn",
-      "fr-FR": "Le Bastion des pêcheurs surplombant le Danube",
+      "en-GB": "Moraine Lake, Banff National Park, Canada",
+      "en-CA": "Moraine Lake, Banff National Park",
+      "de-DE": "Moraine Lake, Banff-Nationalpark, Kanada",
+      "fr-FR": "Lac Moraine, Parc national de Banff",
       "it-IT": "",
-      "es-ES": "Bastión de los Pescadores con vistas al Danubio, Hungría",
+      "es-ES": "Lago Moraine, Parque Nacional Banff, Canadá",
       "pt-BR": "",
-      "ja-JP": "ドナウ川を見下ろす漁夫の砦、ハンガリー",
-      "zh-CN": "",
-      "en-IN": "Fisherman's Bastion overlooking the River Danube, Hungary"
+      "ja-JP": "モレーン湖、バンフ国立公園、カナダ",
+      "en-IN": "Moraine Lake, Banff National Park, Canada"
     },
     "copyrightlinks": {
-      "en-GB": "https://www.bing.com/search?q=fishermans+bastion&form=hpcapt&filters=HpDate%3a%2220261206_0000%22",
-      "en-CA": "https://www.bing.com/search?q=fishermans+bastion&form=hpcapt&filters=HpDate%3a%2220261206_0500%22",
-      "de-DE": "https://www.bing.com/search?q=Fischerbastei&form=hpcapt&filters=HpDate%3a%2220261205_2300%22",
-      "fr-FR": "https://www.bing.com/search?q=bastion+des+p%c3%aacheurs&form=hpcapt&filters=HpDate%3a%2220261205_2300%22",
-      "it-IT": "https://www.bing.com/search?q=bastione+dei+pescatori&form=hpcapt",
-      "es-ES": "https://www.bing.com/search?q=Basti%c3%b3n+de+los+Pescadores&form=hpcapt&filters=HpDate%3a%2220261205_2300%22",
-      "pt-BR": "https://www.bing.com/search?q=Basti%c3%a3o+dos+pescadores&form=hpcapt&mkt=pt-br",
-      "ja-JP": "https://www.bing.com/search?q=%e6%bc%81%e5%a4%ab%e3%81%ae%e7%a0%a6&form=hpcapt&filters=HpDate%3a%2220261205_1500%22",
-      "zh-CN": "https://www.bing.com/search?q=%e6%b8%94%e4%ba%ba%e5%a0%a1&form=hpcapt&mkt=zh-cn",
-      "en-IN": "https://www.bing.com/search?q=fishermans+bastion&form=hpcapt&filters=HpDate%3a%2220261205_1830%22"
+      "en-GB": "https://www.bing.com/search?q=Moraine+Lake+Banff+National+Park&form=hpcapt&filters=HpDate%3a%2220261207_0000%22",
+      "en-CA": "https://www.bing.com/search?q=Moraine+Lake+Banff+National+Park&form=hpcapt&filters=HpDate%3a%2220261207_0500%22",
+      "de-DE": "https://www.bing.com/search?q=Moraine+Lake+im+Banff-Nationalpark&form=hpcapt&filters=HpDate%3a%2220261206_2300%22",
+      "fr-FR": "https://www.bing.com/search?q=Lac+Moraine+Parc+national+de+Banff&form=hpcapt&filters=HpDate%3a%2220261206_2300%22",
+      "it-IT": "https://www.bing.com/search?q=Lago+Moraine+Parco+Nazionale+Banff&form=hpcapt",
+      "es-ES": "https://www.bing.com/search?q=Lago+Moraine+Parque+Nacional+Banff&form=hpcapt&filters=HpDate%3a%2220261206_2300%22",
+      "pt-BR": "https://www.bing.com/search?q=Lago+Moraine+Parque+Nacional+de+Banff&form=hpcapt&mkt=pt-br",
+      "ja-JP": "https://www.bing.com/search?q=%e3%83%a2%e3%83%ac%e3%83%bc%e3%83%b3%e6%b9%96+%e3%83%90%e3%83%b3%e3%83%95%e5%9b%bd%e7%ab%8b%e5%85%ac%e5%9c%92&form=hpcapt&filters=HpDate%3a%2220261206_1500%22",
+      "en-IN": "https://www.bing.com/search?q=Moraine+Lake+Banff+National+Park&form=hpcapt&filters=HpDate%3a%2220261206_1830%22"
     },
     "urlbases": {
-      "en-GB": "/th?id=OHR.BlueDanube_EN-GB6153173745",
-      "en-CA": "/th?id=OHR.BlueDanube_EN-CA5882086385",
-      "de-DE": "/th?id=OHR.BlueDanube_DE-DE4416388051",
-      "fr-FR": "/th?id=OHR.BlueDanube_FR-FR6093280311",
-      "it-IT": "/th?id=OHR.BlueDanube_IT-IT2541102273",
-      "es-ES": "/th?id=OHR.BlueDanube_ES-ES8407881629",
-      "pt-BR": "/th?id=OHR.BlueDanube_PT-BR5392580478",
-      "ja-JP": "/th?id=OHR.BlueDanube_JA-JP8580928336",
-      "zh-CN": "/th?id=OHR.BlueDanube_ZH-CN4053999132",
-      "en-IN": "/th?id=OHR.BlueDanube_EN-IN9151016317"
+      "en-GB": "/th?id=OHR.BNPsunrise_EN-GB4709270627",
+      "en-CA": "/th?id=OHR.BNPsunrise_EN-CA0511521920",
+      "de-DE": "/th?id=OHR.BNPsunrise_DE-DE5003533892",
+      "fr-FR": "/th?id=OHR.BNPsunrise_FR-FR6648118172",
+      "it-IT": "/th?id=OHR.BNPsunrise_IT-IT2933010710",
+      "es-ES": "/th?id=OHR.BNPsunrise_ES-ES8696159763",
+      "pt-BR": "/th?id=OHR.BNPsunrise_PT-BR1172546843",
+      "ja-JP": "/th?id=OHR.BNPsunrise_JA-JP1250916799",
+      "en-IN": "/th?id=OHR.BNPsunrise_EN-IN9408285419"
     }
   },
   "RFHilo": {
@@ -2102,6 +2086,104 @@
       "ja-JP": "/th?id=OHR.RFHilo_JA-JP7653681991",
       "zh-CN": "/th?id=OHR.RFHilo_ZH-CN5962114314",
       "en-IN": "/th?id=OHR.RFHilo_EN-IN3818497787"
+    }
+  },
+  "DaxueY26": {
+    "name": "DaxueY26",
+    "urlbase": "/th?id=OHR.DaxueY26_ZH-CN4028726564",
+    "date": "20261206",
+    "dateFormatted": "December 06, 2026",
+    "markets": [
+      {
+        "code": "zh-CN",
+        "name": "CN",
+        "flag": "cn"
+      }
+    ],
+    "titles": {
+      "zh-CN": "喀纳斯冬日雪景，新疆，中国"
+    },
+    "copyrights": {
+      "zh-CN": "喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)"
+    },
+    "descs": {
+      "zh-CN": "在中国传统文化中，大雪意味着仲冬时节正式拉开序幕。随着气温逐渐下降，雪花纷纷飘落，大地也进入静谧的休养时节。中国各地延续着丰富的冬日习俗：北方人家忙着腌制肉食、储藏冬菜，为寒冬做好准备；人们也会围坐一桌，品尝温热滋补的时令美食，在团聚中感受冬日的温情。从迎接初雪到围炉共享家常滋味，这些传统习俗承载着中国人顺应时节、珍惜生活的朴素智慧。"
+    },
+    "quickFacts": {
+      "zh-CN": "大雪是中国传统二十四节气中的第二十一个节气，通常在每年12月7日前后到来。此时天气愈发寒冷，许多地区降雪渐多，天地间逐渐铺展出银装素裹的冬日景象。"
+    },
+    "captions": {
+      "zh-CN": ""
+    },
+    "copyrightlinks": {
+      "zh-CN": "https://www.bing.com/search?q=%e5%a4%a7%e9%9b%aa%e8%8a%82%e6%b0%94&form=hpcapt&mkt=zh-cn"
+    },
+    "urlbases": {
+      "zh-CN": "/th?id=OHR.DaxueY26_ZH-CN4028726564"
+    }
+  },
+  "JustaHermitage": {
+    "name": "JustaHermitage",
+    "urlbase": "/th?id=OHR.JustaHermitage_EN-US0130271816",
+    "date": "20261122",
+    "dateFormatted": "November 22, 2026",
+    "markets": [
+      {
+        "code": "en-US",
+        "name": "US",
+        "flag": "us"
+      }
+    ],
+    "titles": {
+      "en-US": "Shelter among the waves. The chapel and hermitage of Santa Justa in Cantabria, Spain",
+      "en-GB": "Shelter among the waves. The chapel and hermitage of Santa Justa in Cantabria, Spain",
+      "en-CA": "Shelter among the waves. The chapel and hermitage of Santa Justa in Cantabria, Spain",
+      "de-DE": "Kapelle im Fels. Die Kapelle von Santa Justa in Kantabrien, Spanien",
+      "fr-FR": "Refuge au milieu des vagues. Ermitage de Santa Justa en Cantabrie, Espagne",
+      "it-IT": "Un rifugio tra le onde",
+      "es-ES": "Un refugio entre las olas. Capilla y ermita de Santa Justa, Cantabria, España",
+      "pt-BR": "Um cantinho entre as ondas",
+      "ja-JP": "波間にたたずむ隠れ家. サンタ・フスタ礼拝堂、カンタブリア州、スペイン",
+      "zh-CN": "海浪间的庇护所",
+      "en-IN": "Shelter among the waves. The chapel and hermitage of Santa Justa in Cantabria, Spain"
+    },
+    "copyrights": {
+      "en-US": "The chapel and hermitage of Santa Justa in Cantabria, Spain (© Tramont_ana/Getty Images)",
+      "en-GB": "The chapel and hermitage of Santa Justa in Cantabria, Spain (© Tramont_ana/Getty Images)",
+      "en-CA": "The chapel and hermitage of Santa Justa in Cantabria, Spain (© Tramont_ana/Getty Images)",
+      "de-DE": "Die Kapelle und Einsiedelei von Santa Justa in Kantabrien, Spanien (© Tramont_ana/Getty Images)",
+      "fr-FR": "Ermitage de Santa Justa, Cantabrie, Espagne (© Tramont_ana/Getty Images)",
+      "it-IT": "Cappella e Eremo di Santa Justa, Cantabria, Spagna (© Tramont_ana/Getty Images)",
+      "es-ES": "Capilla y ermita de Santa Justa, Cantabria (© Tramont_ana/Getty Images)",
+      "pt-BR": "Ermida de Santa Justa, na Cantábria, Espanha (© Tramont_ana/Getty Images)",
+      "ja-JP": "サンタ・フスタ礼拝堂、カンタブリア州、スペイン (© Tramont_ana/Getty Images)",
+      "zh-CN": "西班牙坎塔布里亚自治区的圣胡斯塔隐修院与小教堂 (© Tramont_ana/Getty Images)",
+      "en-IN": "The chapel and hermitage of Santa Justa in Cantabria, Spain (© Tramont_ana/Getty Images)"
+    },
+    "descs": {
+      "en-US": "Tucked into the cliffs of northern Spain's rugged coastline, the 16th-century Hermitage of Santa Justa seen in today's image overlooks the crashing waves of the Cantabrian Sea. Built partly into the rock and associated with relics of Saints Justa and Rufina, the small chapel eventually became a pilgrimage site, its sheltered stone walls creating a remarkable contrast with the powerful waves and rocky cliffs surrounding it.",
+      "en-GB": "Tucked into the rugged coastline of northern Spain, the 16th-century Hermitage of Santa Justa, featured in today's image, overlooks the crashing waves of the Cantabrian Sea. Built partly into the rock and associated with the relics of Saints Justa and Rufina, the small chapel eventually became a pilgrimage site. Its sheltered stone walls create a striking contrast with the powerful waves and rugged cliffs around it.",
+      "en-CA": "Tucked into the cliffs of northern Spain's rugged coastline, the 16th-century Hermitage of Santa Justa seen in today's image overlooks the crashing waves of the Cantabrian Sea. Built partly into the rock and associated with relics of Saints Justa and Rufina, the small chapel eventually became a pilgrimage site, its sheltered stone walls creating a remarkable contrast with the powerful waves and rocky cliffs surrounding it.",
+      "de-DE": "Eingebettet in die Klippen der rauen Küste Nordspaniens blickt die Einsiedelei Santa Justa aus dem 16. Jahrhundert auf die tosenden Wellen des Kantabrischen Meeres. Die kleine Kapelle, die teilweise in den Fels hinein gehauen wurde und mit den Reliquien der Heiligen Justa und Rufina in Verbindung gebracht wird, entwickelte sich im Laufe der Zeit zu einem Wallfahrtsort. Ihre schützenden Steinmauern bilden einen eindrucksvollen Kontrast zu den gewaltigen Wellen und schroffen Felsklippen, von denen sie umgeben ist.",
+      "fr-FR": "Niché dans les falaises du littoral nord de l'Espagne, l'ermitage de Santa Justa, datant du XVIe siècle surplombe les vagues déferlantes de la mer Cantabrique. Construite en partie à flanc de rocher et associée aux reliques des saintes Justa et Rufina, cette petite chapelle est finalement devenue un lieu de pèlerinage, ses murs de pierre abrités créant un contraste remarquable avec les vagues puissantes et les falaises rocheuses qui l'entourent.",
+      "es-ES": "Enclavada en los acantilados de la escarpada costa del norte de España y construida en el siglo XVI, la ermita de Santa Justa domina las olas del mar Cantábrico. Construida parcialmente en la roca y asociada a reliquias de las santas Justa y Rufina, la pequeña capilla acabó convirtiéndose en lugar de peregrinación.",
+      "ja-JP": "スペイン北部の荒々しい海岸線には、断崖に寄り添うように建つ小さな礼拝堂があります。16世紀に造られたサンタ・フスタ礼拝堂で、建物の一部は岩をくり抜いてつくられています。聖フスタと聖ルフィナの聖遺物を祀ったことから、やがてカンタブリア海沿岸でも早くから知られる巡礼地となりました。打ち寄せる波とごつごつした岩に囲まれながらも、石壁に守られた礼拝堂の姿は、まわりの力強い自然と見事なコントラストを描いています。",
+      "en-IN": "Tucked into the cliffs of northern Spain's rugged coastline, the 16th-century Hermitage of Santa Justa, seen in today's image, overlooks the crashing waves of the Cantabrian Sea. Built partly into the rock and associated with relics of Saints Justa and Rufina, the small chapel eventually became a pilgrimage site, its sheltered stone walls creating a remarkable contrast with the powerful waves and rocky cliffs surrounding it.",
+      "it-IT": "Incastonato nelle scogliere della frastagliata costa settentrionale della Spagna, l’Eremo di Santa Justa, risalente al XVI secolo, domina le onde impetuose del Mar Cantabrico. Parzialmente scavata nella roccia e tradizionalmente associata alle reliquie delle sante Giusta e Rufina, la piccola cappella divenne nel tempo meta di pellegrinaggi. Le sue pareti in pietra, protette dalla roccia, creano un suggestivo contrasto con la forza del mare e le scogliere che la circondano.",
+      "pt-BR": "Aninhada nas falésias da costa acidentada do norte da Espanha, a Ermida de Santa Justa, do século XVI e vista na imagem de hoje, debruça-se sobre as ondas que quebram no Mar Cantábrico. Construída em parte dentro da própria rocha e associada a relíquias das santas Justa e Rufina, a pequena capela acabou se tornando um local de peregrinação. Suas paredes de pedra, abrigadas pela falésia, criam um contraste impressionante com as ondas impetuosas e as falésias rochosas ao redor.",
+      "zh-CN": "今天图片中的圣胡斯塔隐修院建于16世纪，坐落在西班牙坎塔布里亚自治区北部崎岖海岸的悬崖间，俯瞰坎塔布连海上翻涌的浪涛。这座小教堂部分嵌入岩石中，与圣胡斯塔与圣鲁菲娜的圣髑有关，后来成为一处朝圣地。它受到庇护的石墙，与四周汹涌的海浪和嶙峋的悬崖形成鲜明对比。"
+    },
+    "quickFacts": {
+      "zh-CN": "坎塔布里亚自治区的圣胡斯塔隐修院依崖而建，朝南的门上方有一扇小方窗，为堂内引入光线。"
+    },
+    "captions": {
+      "en-US": "The chapel and hermitage of Santa Justa in Cantabria, Spain"
+    },
+    "copyrightlinks": {
+      "en-US": "https://www.bing.com/search?q=Ermita+Santa+Justa+chapel&form=hpcapt&filters=HpDate%3a%2220261122_0800%22"
+    },
+    "urlbases": {
+      "en-US": "/th?id=OHR.JustaHermitage_EN-US0130271816"
     }
   },
   "RedNice": {
