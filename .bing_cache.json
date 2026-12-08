@@ -1,4 +1,180 @@
 {
+  "LaplandTree": {
+    "name": "LaplandTree",
+    "urlbase": "/th?id=OHR.LaplandTree_EN-US7910101091",
+    "date": "20261208",
+    "dateFormatted": "December 08, 2026",
+    "markets": [
+      {
+        "code": "en-US",
+        "name": "US",
+        "flag": "us"
+      },
+      {
+        "code": "en-GB",
+        "name": "UK",
+        "flag": "gb"
+      },
+      {
+        "code": "en-CA",
+        "name": "CA",
+        "flag": "ca"
+      },
+      {
+        "code": "de-DE",
+        "name": "DE",
+        "flag": "de"
+      },
+      {
+        "code": "fr-FR",
+        "name": "FR",
+        "flag": "fr"
+      },
+      {
+        "code": "it-IT",
+        "name": "IT",
+        "flag": "it"
+      },
+      {
+        "code": "es-ES",
+        "name": "ES",
+        "flag": "es"
+      },
+      {
+        "code": "pt-BR",
+        "name": "BR",
+        "flag": "br"
+      },
+      {
+        "code": "ja-JP",
+        "name": "JP",
+        "flag": "jp"
+      },
+      {
+        "code": "zh-CN",
+        "name": "CN",
+        "flag": "cn"
+      },
+      {
+        "code": "en-IN",
+        "name": "IN",
+        "flag": "in"
+      }
+    ],
+    "titles": {
+      "en-US": "Dance of the Northern Lights. Northern Lights, Levi, Lapland, Finland",
+      "en-GB": "Dance of the Northern Lights. Levi, Lapland, Finland",
+      "en-CA": "Dance of the Northern Lights. Levi, Lapland, Finland",
+      "de-DE": "Tanz der Nordlichter. Nordlichter, Lappland, Finnland",
+      "fr-FR": "Danse des aurores boréales. Aurores boréales à Levi, Finlande",
+      "it-IT": "La magia dell’aurora boreale",
+      "es-ES": "La danza de la aurora boreal. Levi, Laponia, Finlandia",
+      "pt-BR": "O céu entrou na dança",
+      "ja-JP": "夜空に舞うオーロラ. オーロラに照らされた雪の森、レヴィ、フィンランド",
+      "zh-CN": "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰",
+      "en-IN": "Dance of the Northern Lights. Levi, Lapland, Finland"
+    },
+    "copyrights": {
+      "en-US": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)",
+      "en-GB": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)",
+      "en-CA": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)",
+      "de-DE": "Schneebedeckter Wald unter den Nordlichtern, Levi, Lappland, Finnland (© Roberto Moiola/Getty Images)",
+      "fr-FR": "Forêt sous les aurores boréales, Levi, Laponie, Finlande  (© Roberto Moiola/Getty Images)",
+      "it-IT": "Aurora boreale, foresta innevata a Levi, Lapponia, Finlandia (© Roberto Moiola/Getty Images)",
+      "es-ES": "Bosque cubierto de nieve bajo la aurora boreal, Levi, Laponia, Finlandia (© Roberto Moiola/Getty Images)",
+      "pt-BR": "Floresta coberta de neve sob a aurora boreal, Levi, Lapônia, Finlândia (© Roberto Moiola/Getty Images)",
+      "ja-JP": "オーロラの下に広がる雪の森、レヴィ、ラップランド地方、フィンランド (© Roberto Moiola/Getty Images)",
+      "zh-CN": "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)",
+      "en-IN": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)"
+    },
+    "descs": {
+      "en-US": "North of the Arctic Circle, Finnish Lapland experiences long winter nights that provide a dark canvas for the wondrous aurora borealis. This night sky spectacle happens when charged solar particles crash into gases in Earth's upper atmosphere and can be seen roughly 200 nights a year in this region. Its snow-covered evergreen forests are also home to one of the season's most familiar symbols: the Christmas tree. In today's image, brilliant green ribbons sweep across the night sky above a lone snow-laden evergreen in Levi, creating a wintry scene that feels straight out of a snow globe—a fitting sight for National Christmas Tree Day.",
+      "en-GB": "North of the Arctic Circle, Finnish Lapland experiences long winter nights that provide a dark canvas for the wondrous aurora borealis. This night-sky spectacle occurs when charged solar particles collide with gases in the Earth's upper atmosphere and can be seen on roughly 200 nights a year in this region. Its snow-covered evergreen forests are also home to one of Christmas's most familiar symbols: the Christmas tree. In today's image, brilliant green ribbons sweep across the night sky above a lone snow-laden evergreen in Levi, creating a wintry scene that feels straight out of a snow globe – a fitting sight in the run-up to Christmas.",
+      "en-CA": "North of the Arctic Circle, Finnish Lapland experiences long winter nights that provide a dark canvas for the wondrous aurora borealis. This night sky spectacle happens when charged solar particles crash into gases in Earth's upper atmosphere and can be seen roughly 200 nights a year in this region. Its snow-covered evergreen forests are also home to one of the season's most familiar symbols: the Christmas tree. In today's image, brilliant green ribbons sweep across the night sky above a lone snow-laden evergreen in Levi, creating a wintry scene that feels straight out of a snow globe.",
+      "de-DE": "Nördlich des Polarkreises sorgen lange Winternächte im finnischen Lappland für eine dunkle Bühne, auf der sich die faszinierenden Nordlichter perfekt in Szene setzen können. Dieses spektakuläre Naturschauspiel zeigt sich an etwa 200 Nächten im Jahr, wenn geladene Sonnenpartikel auf Gase in der oberen Erdatmosphäre treffen. Die schneebedeckten Nadelwälder beherbergen zudem eines der bekanntesten Symbole dieser Jahreszeit: den Weihnachtsbaum. Auf dem heutigen Bild ziehen leuchtend grüne Lichtstreifen am Nachthimmel über einen schneebedeckten Tannenbaum in Levi und schaffen eine winterliche Szene, die direkt aus einer Schneekugel stammen könnte – ein passender Anblick für die Adventzeit.",
+      "fr-FR": "Au nord du cercle polaire arctique, la Laponie finlandaise connaît de longues nuits hivernales qui offrent une toile de fond idéale aux merveilleuses aurores boréales. Ce spectacle céleste nocturne se produit sous l'effet de la collision des particules solaires avec des gaz présents dans la haute atmosphère terrestre. Dans cette région, il est possible de l'observer environ 200 nuits par an. Les forêts de conifères recouvertes de neige abritent également l'un des symboles les plus emblématiques de la saison : le sapin de Noël.",
+      "es-ES": "Al norte del círculo polar ártico, la Laponia finlandesa vive largas noches de invierno que ofrecen un lienzo oscuro para la maravillosa aurora boreal. Este espectáculo del cielo nocturno se produce cuando partículas solares cargadas chocan con los gases de la atmósfera superior de la Tierra, y puede verse unas 200 noches al año en esta región. Sus bosques de hoja perenne cubiertos de nieve albergan también uno de los símbolos más familiares de la temporada: el árbol de Navidad. En la imagen de hoy, brillantes cintas verdes recorren el cielo nocturno sobre un árbol de hoja perenne solitario y cargado de nieve en Levi, creando una escena invernal que parece sacada de una bola de nieve.",
+      "ja-JP": "フィンランド北部のラップランド地方では、冬になると長い夜が続き、美しいオーロラを楽しめます。オーロラは、太陽から飛んできた粒子が地球の大気とぶつかることで生まれる光の現象です。この地域では年間約200日、オーロラが見られるといわれています。写真では、レヴィの雪に覆われた森の上に緑色のオーロラがゆらゆらと広がり、雪をまとった一本の常緑樹が浮かび上がっています。まるでスノードームの中に迷い込んだような、幻想的な冬の風景です。",
+      "en-IN": "North of the Arctic Circle, Finnish Lapland experiences long winter nights that provide a dark canvas for the wondrous aurora borealis. This night sky spectacle happens when charged solar particles crash into gases in Earth's upper atmosphere and can be seen roughly 200 nights a year in this region. In today's image, brilliant green ribbons sweep across the night sky above a lone snow-laden evergreen in Levi, creating a wintry scene that feels straight out of a snow globe.",
+      "it-IT": "A nord del Circolo Polare Artico, le lunghe notti della Lapponia diventano il palcoscenico ideale per l’aurora boreale. Uno spettacolo incredibile, visibile per circa 200 notti all’anno, che si scatena quando il vento solare incontra i gas dell’alta atmosfera terrestre. I boschi di sempreverdi si vestono di neve, evocando uno dei simboli più amati delle feste: l’albero di Natale. Nell’immagine di oggi, a Levi, nastri di luce verde illuminano un abete solitario, in uno scenario magico che ricorda una palla di vetro natalizia.",
+      "pt-BR": "Ao norte do Círculo Polar Ártico, a Lapônia finlandesa passa por longas noites de inverno, que criam um cenário escuro para a fascinante aurora boreal. Esse espetáculo no céu acontece quando partículas solares carregadas colidem com gases na alta atmosfera da Terra e pode ser observado em cerca de 200 noites por ano nessa região. Suas florestas de coníferas cobertas de neve também abrigam um dos símbolos mais conhecidos desta época do ano: a árvore de Natal. Na imagem de hoje, faixas verdes brilhantes cruzam o céu noturno acima de uma solitária árvore coberta de neve em Levi, criando uma paisagem de inverno que parece saída de um globo de neve e captura a magia da temporada de festas.",
+      "zh-CN": "在北极圈以北，芬兰拉普兰漫长的冬夜为绚丽的北极光提供了一片漆黑的天幕。带电的太阳粒子撞击地球高层大气中的气体，便形成了这场夜空奇观。在这一地区，一年中大约有200个夜晚可以观赏到北极光。这里白雪覆盖的常青树林中，还生长着这个季节最为人熟悉的象征之一：圣诞树。在今天的图片中，莱维一棵覆满白雪的常青树上方，明亮的绿色光带掠过夜空，宛如雪景球中的冬日世界。"
+    },
+    "quickFacts": {
+      "zh-CN": "在芬兰拉普兰，从统计数据来看，北极光活动在秋季和春季最活跃，尤其是在春分和秋分前后。"
+    },
+    "captions": {
+      "en-US": "Northern Lights, Levi, Lapland, Finland",
+      "en-GB": "Levi, Lapland, Finland",
+      "en-CA": "Levi, Lapland, Finland",
+      "de-DE": "Nordlichter, Lappland, Finnland",
+      "fr-FR": "Aurores boréales à Levi, Finlande",
+      "it-IT": "",
+      "es-ES": "Levi, Laponia, Finlandia",
+      "pt-BR": "",
+      "ja-JP": "オーロラに照らされた雪の森、レヴィ、フィンランド",
+      "zh-CN": "",
+      "en-IN": "Levi, Lapland, Finland"
+    },
+    "copyrightlinks": {
+      "en-US": "https://www.bing.com/search?q=Lapland+Finland&form=hpcapt&filters=HpDate%3a%2220261208_0800%22",
+      "en-GB": "https://www.bing.com/search?q=Finnish+Lapland&form=hpcapt&filters=HpDate%3a%2220261208_0000%22",
+      "en-CA": "https://www.bing.com/search?q=Levi+Lapland+Finland&form=hpcapt&filters=HpDate%3a%2220261208_0500%22",
+      "de-DE": "https://www.bing.com/search?q=Nordlichter&form=hpcapt&filters=HpDate%3a%2220261207_2300%22",
+      "fr-FR": "https://www.bing.com/search?q=aurore+polaire&form=hpcapt&filters=HpDate%3a%2220261207_2300%22",
+      "it-IT": "https://www.bing.com/search?q=foresta+alberi+aurora+boreale&form=hpcapt",
+      "es-ES": "https://www.bing.com/search?q=Levi+Laponia+Finlandia&form=hpcapt&filters=HpDate%3a%2220261207_2300%22",
+      "pt-BR": "https://www.bing.com/search?q=Auroras+boreais&form=hpcapt&mkt=pt-br",
+      "ja-JP": "https://www.bing.com/search?q=%e3%83%ac%e3%83%b4%e3%82%a3+%e3%83%a9%e3%83%83%e3%83%97%e3%83%a9%e3%83%b3%e3%83%89+%e3%82%aa%e3%83%bc%e3%83%ad%e3%83%a9&form=hpcapt&filters=HpDate%3a%2220261207_1500%22",
+      "zh-CN": "https://www.bing.com/search?q=%e5%9c%a3%e8%af%9e%e6%a0%91&form=hpcapt&mkt=zh-cn",
+      "en-IN": "https://www.bing.com/search?q=Finnish+Lapland&form=hpcapt&filters=HpDate%3a%2220261207_1830%22"
+    },
+    "urlbases": {
+      "en-US": "/th?id=OHR.LaplandTree_EN-US7910101091",
+      "en-GB": "/th?id=OHR.LaplandTree_EN-GB5104604888",
+      "en-CA": "/th?id=OHR.LaplandTree_EN-CA6249778300",
+      "de-DE": "/th?id=OHR.LaplandTree_DE-DE5492760380",
+      "fr-FR": "/th?id=OHR.LaplandTree_FR-FR7446657806",
+      "it-IT": "/th?id=OHR.LaplandTree_IT-IT4171627670",
+      "es-ES": "/th?id=OHR.LaplandTree_ES-ES9019504366",
+      "pt-BR": "/th?id=OHR.LaplandTree_PT-BR1548350422",
+      "ja-JP": "/th?id=OHR.LaplandTree_JA-JP1536765917",
+      "zh-CN": "/th?id=OHR.LaplandTree_ZH-CN4766952241",
+      "en-IN": "/th?id=OHR.LaplandTree_EN-IN9575865841"
+    }
+  },
+  "PearlHarborFlag": {
+    "name": "PearlHarborFlag",
+    "urlbase": "/th?id=OHR.PearlHarborFlag_EN-US7679981157",
+    "date": "20261207",
+    "dateFormatted": "December 07, 2026",
+    "markets": [
+      {
+        "code": "en-US",
+        "name": "US",
+        "flag": "us"
+      }
+    ],
+    "titles": {
+      "en-US": "A day of infamy. Pearl Harbor Day"
+    },
+    "copyrights": {
+      "en-US": "American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)"
+    },
+    "descs": {
+      "en-US": "Each December 7, National Pearl Harbor Remembrance Day honors the 2,403 service members and civilians killed during the 1941 surprise attack on Pearl Harbor. A pivotal event that led the United States into World War II, President Franklin D. Roosevelt described it as “a date which will live in infamy,\" emphasizing the shock, betrayal, and historical significance of the event. Established by Congress in 1994, Pearl Harbor Day preserves the memory of a moment that changed US history forever."
+    },
+    "quickFacts": {},
+    "captions": {
+      "en-US": "Pearl Harbor Day"
+    },
+    "copyrightlinks": {
+      "en-US": "https://www.bing.com/search?q=Pearl+Harbor+Day&form=hpcapt&filters=HpDate%3a%2220261207_0800%22"
+    },
+    "urlbases": {
+      "en-US": "/th?id=OHR.PearlHarborFlag_EN-US7679981157"
+    }
+  },
   "BlueDanube": {
     "name": "BlueDanube",
     "urlbase": "/th?id=OHR.BlueDanube_EN-US7561156212",
@@ -791,7 +967,7 @@
       "es-ES": "El hogar de los emperadores. Día de la Antártida",
       "pt-BR": "Realeza de fraque",
       "ja-JP": "氷の大地に暮らす皇帝たち. 南極のコウテイペンギン",
-      "zh-CN": "帝企鹅，毛德皇后地，南极洲",
+      "zh-CN": "帝企鹅的家园",
       "en-IN": "Home of the emperors. Antarctica Day"
     },
     "copyrights": {
@@ -1617,224 +1793,6 @@
       "en-IN": "/th?id=OHR.SunsetPoint_EN-IN8140664778"
     }
   },
-  "CairngormsSquirrel": {
-    "name": "CairngormsSquirrel",
-    "urlbase": "/th?id=OHR.CairngormsSquirrel_EN-US7053432564",
-    "date": "20261124",
-    "dateFormatted": "November 24, 2026",
-    "markets": [
-      {
-        "code": "en-US",
-        "name": "US",
-        "flag": "us"
-      },
-      {
-        "code": "en-GB",
-        "name": "UK",
-        "flag": "gb"
-      },
-      {
-        "code": "en-CA",
-        "name": "CA",
-        "flag": "ca"
-      },
-      {
-        "code": "de-DE",
-        "name": "DE",
-        "flag": "de"
-      },
-      {
-        "code": "fr-FR",
-        "name": "FR",
-        "flag": "fr"
-      },
-      {
-        "code": "it-IT",
-        "name": "IT",
-        "flag": "it"
-      },
-      {
-        "code": "es-ES",
-        "name": "ES",
-        "flag": "es"
-      },
-      {
-        "code": "pt-BR",
-        "name": "BR",
-        "flag": "br"
-      },
-      {
-        "code": "ja-JP",
-        "name": "JP",
-        "flag": "jp"
-      },
-      {
-        "code": "zh-CN",
-        "name": "CN",
-        "flag": "cn"
-      },
-      {
-        "code": "en-IN",
-        "name": "IN",
-        "flag": "in"
-      }
-    ],
-    "titles": {
-      "en-US": "Autumnal camouflage. Red squirrel in Cairngorms National Park, Scotland",
-      "en-GB": "Autumnal camouflage. Red squirrel in Cairngorms National Park, Scotland",
-      "en-CA": "Fall camouflage. Red squirrel in Cairngorms National Park, Scotland",
-      "de-DE": "Herbstliche Tarnung. Eichhörnchen im Cairngorms-Nationalpark",
-      "fr-FR": "Camouflage d’automne. Écureuil roux, parc des Cairngorms, Highlands, Écosse",
-      "it-IT": "Mimetismo d’autunno",
-      "es-ES": "Preparativos para el invierno. Ardilla roja en el Parque Nacional Cairngorms, Escocia",
-      "pt-BR": "Disfarce nível outono",
-      "ja-JP": "紅葉にまぎれて. キタリス、ケアンゴームズ国立公園、スコットランド",
-      "zh-CN": "秋日的保护色",
-      "en-IN": "Autumnal camouflage. Red squirrel in Cairngorms National Park, Scotland"
-    },
-    "copyrights": {
-      "en-US": "Red squirrel in Cairngorms National Park, Highlands, Scotland (© Scotland: The Big Picture/Minden Pictures)",
-      "en-GB": "Red squirrel in Cairngorms National Park, Highlands, Scotland (© Scotland: The Big Picture/Minden Pictures)",
-      "en-CA": "Red squirrel in Cairngorms National Park, Highlands, Scotland (© Scotland: The Big Picture/Minden Pictures)",
-      "de-DE": "Eichhörnchen (Sciurus vulgaris) im Cairngorms-Nationalpark, Highlands, Schottland (© Scotland: The Big Picture/Minden Pictures)",
-      "fr-FR": "Écureuil roux dans le parc national des Cairngorms, Highlands, Écosse (© Scotland: The Big Picture/Minden Pictures)",
-      "it-IT": "Scoiattolo rosso (Sciurus vulgaris), Parco Nazionale Cairngorms, Highlands, Scozia (© Scotland: The Big Picture/Minden Pictures)",
-      "es-ES": "Ardilla roja (Sciurus vulgaris) en el Parque Nacional Cairngorms, Tierras Altas de Escocia (© Scotland: The Big Picture/Minden Pictures)",
-      "pt-BR": "Esquilo-vermelho (Sciurus vulgaris) no Parque Nacional de Cairngorms, Highlands, Escócia (© Scotland: The Big Picture/Minden Pictures)",
-      "ja-JP": "キタリス、ケアンゴームズ国立公園、ハイランド地方、スコットランド (© Scotland: The Big Picture/Minden Pictures)",
-      "zh-CN": "红松鼠，凯恩戈姆斯国家公园，苏格兰高地 (© Scotland: The Big Picture/Minden Pictures)",
-      "en-IN": "Red squirrel in Cairngorms National Park, Highlands, Scotland (© Scotland: The Big Picture/Minden Pictures)"
-    },
-    "descs": {
-      "en-US": "As Britain's only native squirrel species, red squirrels thrive in Scotland's Cairngorms National Park. An important refuge, the park offers ancient Caledonian pine forests and newer conifer woodlands, with plentiful habitat and food for squirrels foraging for Scots pine seeds, nuts, and other tasty morsels year-round. In today's image, a red squirrel is perched amid warm orange and yellow leaves, looking right at home as it ponders its next move in the Scottish Highlands.",
-      "en-GB": "As Britain's only native squirrel species, red squirrels thrive in Scotland's Cairngorms National Park. An important refuge, the park offers ancient Caledonian pine forests and more recently planted conifer woodlands, providing valuable habitat and food for squirrels foraging for Scots pine seeds, nuts and other tasty morsels throughout the year. In today's image, a red squirrel is perched amid warm orange and yellow leaves, looking right at home as it ponders its next move in the Scottish Highlands.",
-      "en-CA": "As Britain's only native squirrel species, red squirrels thrive in Scotland's Cairngorms National Park. An important refuge, the park offers ancient Caledonian pine forests and newer conifer woodlands, with plentiful habitat and food for squirrels foraging for Scots pine seeds, nuts and other tasty morsels year-round. In today's image, a red squirrel is perched amid warm orange and yellow leaves, looking right at home as it ponders its next move in the Scottish Highlands.",
-      "de-DE": "Als einzige einheimische Eichhörnchenart Großbritanniens fühlen sich die eurasischen Eichhörnchen im schottischen Cairngorms-Nationalpark besonders wohl. Der Park ist ein wichtiger Rückzugsort und bietet sowohl uralte kaledonische Kiefernwälder als auch jüngere Nadelwälder, die den Eichhörnchen das ganze Jahr über reichlich Lebensraum und Nahrung bieten, darunter Pinienkerne, Nüsse und andere Leckerbissen. Das heutige Bild zeigt ein Eichhörnchen umgeben von buntem Herbstlaub, das sich in den schottischen Highlands ganz wie zu Hause fühlt, während es seine nächsten Sprünge plant.",
-      "fr-FR": "L'écureuil roux (Sciurus vulgaris) prospère dans le parc national des Cairngorms en Écosse. Véritable refuge, ce parc abrite d'anciennes forêts de pins calédoniens ainsi que des boisements de conifères plus récents, offrant ainsi un habitat et une nourriture abondante à cet animal tout au long de l'année. Seule espèce d'écureuil indigène de Grande-Bretagne, les écureuils roux sont toujours à la recherche des graines de pin sylvestre, des noisettes et d'autres mets savoureux.",
-      "es-ES": "En el Parque Nacional Cairngorms, en las Tierras Altas de Escocia, una ardilla roja se prepara para los meses fríos. Esta especie euroasiática dedica gran parte del otoño a reunir semillas, piñas y frutos secos, que esconde en numerosos lugares repartidos por su territorio.",
-      "ja-JP": "イギリスにもともとすむ唯一のリスであるキタリスは、スコットランドのケアンゴームズ国立公園で元気に暮らしています。公園には古くから残るカレドニアの松林や新しい針葉樹の森が広がり、ヨーロッパアカマツの種や木の実などの食べものが一年中豊富なため、リスたちにとって大切なすみかになっています。写真のキタリスは、オレンジや黄色に色づいた葉の中にちょこんと座り、次は何をしようかと考えているようです。",
-      "en-IN": "As Britain's only native squirrel species, red squirrels thrive in Scotland's Cairngorms National Park. An important refuge, the park offers ancient Caledonian pine forests and newer conifer woodlands, with plentiful habitat and food for squirrels foraging for Scots pine seeds, nuts and other tasty morsels year-round. In today's image, a red squirrel is perched amid warm orange and yellow leaves, looking right at home as it ponders its next move in the Scottish Highlands.",
-      "it-IT": "Lo scoiattolo rosso, l’unica specie di scoiattolo autoctona della Gran Bretagna, prospera in condizioni ottimali nel Parco Nazionale dei Cairngorms, in Scozia. Tra antiche pinete caledoniane e boschi di conifere, trova habitat ideali e cibo in abbondanza, dai semi di pino silvestre alle noci. Nell’immagine di oggi, uno scoiattolo rosso fa capolino tra le calde sfumature gialle e arancioni delle foglie. Perfettamente a suo agio nel paesaggio autunnale delle Highlands scozzesi, questo simpatico roditore sembra riflettere sulla sua prossima mossa.",
-      "pt-BR": "Como a única espécie de esquilo nativa da Grã-Bretanha, o esquilo-vermelho encontra um importante refúgio no Parque Nacional de Cairngorms, na Escócia. O parque abriga antigas florestas de pinheiro-da-escócia e bosques de coníferas mais recentes, oferecendo habitat e alimento em abundância para esses animais, que passam o ano em busca de sementes de pinheiro, nozes e outros alimentos. Na imagem de hoje, um esquilo-vermelho está pousado entre folhas em tons quentes de laranja e amarelo, perfeitamente à vontade enquanto parece decidir seu próximo passo nas Terras Altas da Escócia.",
-      "zh-CN": "红松鼠是英国唯一的本土松鼠物种，在苏格兰的凯恩戈姆斯国家公园繁衍生息。这座公园是它们的重要庇护地：古老的喀里多尼亚欧洲赤松林和较新形成的针叶林，为松鼠提供了充足的栖息空间和食物，让它们一年四季都能觅食欧洲赤松的种子、坚果和其他美味。今天的照片中，一只红松鼠栖身于橙黄相间的秋叶间，仿佛与苏格兰高地的景色融为一体，正盘算着下一步要去哪里。"
-    },
-    "quickFacts": {
-      "zh-CN": "英国约八成的现存红松鼠生活在苏格兰；它们用树枝交织成巢，内部铺上树叶。这种巢称为“松鼠巢”（drey）。"
-    },
-    "captions": {
-      "en-US": "Red squirrel in Cairngorms National Park, Scotland",
-      "en-GB": "Red squirrel in Cairngorms National Park, Scotland",
-      "en-CA": "Red squirrel in Cairngorms National Park, Scotland",
-      "de-DE": "Eichhörnchen im Cairngorms-Nationalpark",
-      "fr-FR": "Écureuil roux, parc des Cairngorms, Highlands, Écosse",
-      "it-IT": "",
-      "es-ES": "Ardilla roja en el Parque Nacional Cairngorms, Escocia",
-      "pt-BR": "",
-      "ja-JP": "キタリス、ケアンゴームズ国立公園、スコットランド",
-      "zh-CN": "",
-      "en-IN": "Red squirrel in Cairngorms National Park, Scotland"
-    },
-    "copyrightlinks": {
-      "en-US": "https://www.bing.com/search?q=Eurasian+red+squirrel&form=hpcapt&filters=HpDate%3a%2220261124_0800%22",
-      "en-GB": "https://www.bing.com/search?q=Eurasian+red+squirrel&form=hpcapt&filters=HpDate%3a%2220261124_0000%22",
-      "en-CA": "https://www.bing.com/search?q=Eurasian+red+squirrel&form=hpcapt&filters=HpDate%3a%2220261124_0500%22",
-      "de-DE": "https://www.bing.com/search?q=Eurasisches+Eichh%c3%b6rnchen&form=hpcapt&filters=HpDate%3a%2220261123_2300%22",
-      "fr-FR": "https://www.bing.com/search?q=%c3%a9cureuil+roux&form=hpcapt&filters=HpDate%3a%2220261123_2300%22",
-      "it-IT": "https://www.bing.com/search?q=scoiattolo+rosso+Eurasiatico&form=hpcapt",
-      "es-ES": "https://www.bing.com/search?q=Ardilla+roja+Euroasi%c3%a1tica&form=hpcapt&filters=HpDate%3a%2220261123_2300%22",
-      "pt-BR": "https://www.bing.com/search?q=Esquilo-vermelho-eurasi%c3%a1tico&form=hpcapt&mkt=pt-br",
-      "ja-JP": "https://www.bing.com/search?q=%e3%82%ad%e3%82%bf%e3%83%aa%e3%82%b9&form=hpcapt&filters=HpDate%3a%2220261123_1500%22",
-      "zh-CN": "https://www.bing.com/search?q=%e6%ac%a7%e4%ba%9a%e7%ba%a2%e6%9d%be%e9%bc%a0&form=hpcapt&mkt=zh-cn",
-      "en-IN": "https://www.bing.com/search?q=Eurasian+red+squirrel&form=hpcapt&filters=HpDate%3a%2220261123_1830%22"
-    },
-    "urlbases": {
-      "en-US": "/th?id=OHR.CairngormsSquirrel_EN-US7053432564",
-      "en-GB": "/th?id=OHR.CairngormsSquirrel_EN-GB7505295031",
-      "en-CA": "/th?id=OHR.CairngormsSquirrel_EN-CA7409521257",
-      "de-DE": "/th?id=OHR.CairngormsSquirrel_DE-DE7485834001",
-      "fr-FR": "/th?id=OHR.CairngormsSquirrel_FR-FR2394488770",
-      "it-IT": "/th?id=OHR.CairngormsSquirrel_IT-IT3679426218",
-      "es-ES": "/th?id=OHR.CairngormsSquirrel_ES-ES5472061849",
-      "pt-BR": "/th?id=OHR.CairngormsSquirrel_PT-BR6516004781",
-      "ja-JP": "/th?id=OHR.CairngormsSquirrel_JA-JP8531667327",
-      "zh-CN": "/th?id=OHR.CairngormsSquirrel_ZH-CN0941302869",
-      "en-IN": "/th?id=OHR.CairngormsSquirrel_EN-IN7928513964"
-    }
-  },
-  "FibonacciFern": {
-    "name": "FibonacciFern",
-    "urlbase": "/th?id=OHR.FibonacciFern_EN-US6307771770",
-    "date": "20261123",
-    "dateFormatted": "November 23, 2026",
-    "markets": [
-      {
-        "code": "en-US",
-        "name": "US",
-        "flag": "us"
-      }
-    ],
-    "titles": {
-      "en-US": "Geometry in nature. Fibonacci Day",
-      "en-GB": "Geometry in nature. Fibonacci Day",
-      "en-CA": "Geometry in nature. Fibonacci Day",
-      "de-DE": "Geometrie in der Natur. Fibonacci-Tag",
-      "fr-FR": "Géométrie au naturel. Journée de Fibonacci",
-      "it-IT": "Geometria in natura",
-      "es-ES": "Geometría en la naturaleza. Día de Fibonacci",
-      "pt-BR": "A natureza fez as contas",
-      "ja-JP": "自然が描く幾何学模様. 渦を巻くシダの若芽",
-      "zh-CN": "自然中的几何之美",
-      "en-IN": "Geometry in nature. Fibonacci Day"
-    },
-    "copyrights": {
-      "en-US": "Fiddlehead fern (© Reza Saputra/Getty Images)",
-      "en-GB": "Fiddlehead fern (© Reza Saputra/Getty Images)",
-      "en-CA": "Fiddlehead fern (© Reza Saputra/Getty Images)",
-      "de-DE": "Farnspitzen (© Reza Saputra/Getty Images)",
-      "fr-FR": "Pousse de fougère (© Reza Saputra/Getty Images)",
-      "it-IT": "Germoglio di felce (© Reza Saputra/Getty Images)",
-      "es-ES": "Brote de helecho (© Reza Saputra/Getty Images)",
-      "pt-BR": "Broto de samambaia (© Reza Saputra/Getty Images)",
-      "ja-JP": "シダの若芽 (© Reza Saputra/Getty Images)",
-      "zh-CN": "蕨类植物的卷曲嫩叶 (© Reza Saputra/Getty Images)",
-      "en-IN": "Fiddlehead fern (© Reza Saputra/Getty Images)"
-    },
-    "descs": {
-      "en-US": "Today's image shows the gradual coiling of a young fiddlehead's tip, echoing the geometric patterns seen throughout nature. In math, the Fibonacci sequence follows a similar progression, each number formed by adding the two before it: 0, 1, 1, 2, 3, 5, 8, and so on. Today is Fibonacci Day, chosen for the numbers of the date (11/23) to honor the sequence. Eventually the young fern frond shown here will unfurl as it grows, but elsewhere in the plant world, the sequence will continue to appear in the spiraling arrangements of sunflower heads, pinecones, succulents, and pineapples.",
-      "en-GB": "Today's image shows the gradual coiling of a young fiddlehead's tip, echoing the geometric patterns seen throughout nature. In maths, the Fibonacci sequence follows a similar progression, each number formed by adding the two before it: 0, 1, 1, 2, 3, 5, 8 and so on. Today is Fibonacci Day, chosen for the numbers of the date (11/23) to honour the sequence. Eventually the young fern frond shown here will unfurl as it grows, but elsewhere in the plant world, the sequence will continue to appear in the spiralling arrangements of sunflower heads, pinecones, succulents and pineapples.",
-      "en-CA": "Today's image shows the gradual coiling of a young fiddlehead's tip, echoing the geometric patterns seen throughout nature. In math, the Fibonacci sequence follows a similar progression, each number formed by adding the two before it: 0, 1, 1, 2, 3, 5, 8 and so on. Today is Fibonacci Day, celebrated on November 23 because the date's numbers (11, 23) reflect the sequence. Eventually the young fern frond shown here will unfurl as it grows, but elsewhere in the plant world, the sequence will continue to appear in the spiralling arrangements of sunflower heads, pinecones, succulents and pineapples.",
-      "de-DE": "Das heutige Bild zeigt die Windung der Spitze eines jungen Farnsprosses, die an die geometrischen Muster erinnert, die überall in der Natur zu finden sind. In der Mathematik folgt die Fibonacci-Folge (benannt nach dem italienischen Mathematiker Leonardo Fibonacci) einem ähnlichen Muster, wobei jede Zahl durch die Addition der beiden vorhergehenden Zahlen entsteht: 0, 1, 1, 2, 3, 5, 8 und so weiter. Heute ist der Fibonacci-Tag, der aufgrund der amerikanischen Schreibweise des Datums (11/23) zu Ehren dieser Folge gewählt wurde.",
-      "fr-FR": "Aujourd'hui, c'est la Journée Fibonacci, une date choisie en référence aux chiffres qui la composent, 23/11 ou 11/23 écrit en anglais américain, pour rendre hommage à la suite établie par ce mathématicien italien. En mathématiques, la suite de Fibonacci suit une progression similaire, où chaque nombre est obtenu en additionnant les deux qui le précèdent : 0, 1, 1, 2, 3, 5, 8, et ainsi de suite.",
-      "es-ES": "La imagen muestra el enrollamiento gradual del extremo de un brote de helecho, que recuerda los patrones geométricos presentes en la naturaleza. En matemáticas, la sucesión de Fibonacci sigue una progresión similar: cada número se obtiene sumando los dos anteriores: 0, 1, 1, 2, 3, 5, 8 y así sucesivamente.",
-      "ja-JP": "写真は、シダの若芽の先がくるくると渦を巻いている様子です。こうした渦巻き模様は、自然界のあちこちで見ることができます。数学の「フィボナッチ数列」も、前の2つの数を足して次の数をつくる「0、1、1、2、3、5、8……」という並びで、少しずつ大きくなっていく様子がよく似ています。この若芽はやがて伸びて葉を広げますが、ヒマワリの種の並びや松ぼっくり、多肉植物、パイナップルのらせん模様には、この数列がこれからも現れ続けます。",
-      "en-IN": "Today's image shows the gradual coiling of a young fiddlehead's tip, echoing the geometric patterns seen throughout nature. In maths, the Fibonacci sequence follows a similar progression, each number formed by adding the two before it: 0, 1, 1, 2, 3, 5, 8 and so on. Today is Fibonacci Day, chosen for the numbers of the date (11/23) to honour the sequence. Eventually the young fern frond shown here will unfurl as it grows, but elsewhere in the plant world, the sequence will continue to appear in the spiralling arrangements of sunflower heads, pinecones, succulents and pineapples.",
-      "it-IT": "L’immagine mostra la punta arrotolata di un germoglio di felce, la cui forma richiama motivi geometrici ricorrenti in natura. In matematica, la successione di Fibonacci segue una progressione simile, dove ogni numero è la somma dei due precedenti, come nella sequenza 0, 1, 1, 2, 3, 5, 8 e così via. E proprio oggi si celebra il Fibonacci Day, ricorrenza scelta per la data 11/23 (23 novembre nel formato americano) che richiama i primi numeri della successione. Crescendo, la felce si dispiegherà, ma forme simili continueranno a comparire nelle spirali di girasoli, pigne, piante succulente e ananas.",
-      "pt-BR": "A imagem de hoje mostra a ponta de uma jovem folha de samambaia se enrolando aos poucos, lembrando os padrões geométricos encontrados por toda a natureza. Na matemática, a sequência de Fibonacci segue uma progressão semelhante: cada número é a soma dos dois anteriores — 0, 1, 1, 2, 3, 5, 8 e assim por diante. Hoje é o Dia de Fibonacci, celebrado nesta data porque, no formato americano, 11/23 faz referência aos primeiros números da sequência. À medida que cresce, a jovem folha de samambaia mostrada aqui vai se desenrolar. Em outras partes do mundo vegetal, porém, a sequência continuará aparecendo nos padrões em espiral dos girassóis, das pinhas, das suculentas e dos abacaxis.",
-      "zh-CN": "今天的图片展示了一片蕨类嫩叶的顶端逐渐卷曲的样子，呼应着自然界随处可见的几何图案。在数学中，斐波那契数列也遵循类似的递进规律：每个数都是前两个数之和，即0、1、1、2、3、5、8，依此类推。今天是斐波那契日；选定这一天，是因为日期11/23中的数字与这一数列相呼应，以此向它致敬。图中的蕨类嫩叶终将随着生长而舒展开来，而在植物世界的其他地方，这一数列还会不断出现在向日葵花盘、松果、多肉植物和菠萝的螺旋排列中。"
-    },
-    "quickFacts": {
-      "en-US": "The Fibonacci sequence was popularized through a 13th-century math problem about multiplying rabbits.",
-      "en-GB": "The Fibonacci sequence was popularised through a 13th-century maths problem about multiplying rabbits.",
-      "en-CA": "The Fibonacci sequence was popularized through a 13th-century math problem about multiplying rabbits.",
-      "de-DE": "Die Fibonacci-Folge verbreitete sich durch ein mathematisches Problem aus dem 13. Jahrhundert, bei dem es um die Vermehrung von Kaninchen ging.",
-      "fr-FR": "La suite de Fibonacci a été popularisée grâce à un problème mathématique du XIIIe siècle portant sur la multiplication des lapins.",
-      "it-IT": "La successione di Fibonacci divenne famosa grazie a un problema matematico del XIII secolo sulla riproduzione dei conigli.",
-      "es-ES": "La sucesión de Fibonacci se popularizó mediante un problema matemático del siglo XIII sobre la reproducción de conejos.",
-      "pt-BR": "A sequência de Fibonacci foi popularizada a partir de um problema matemático do século XIII sobre a reprodução de coelhos.",
-      "ja-JP": "フィボナッチ数列が広く知られるようになったきっかけは、13世紀のウサギの増え方をめぐる数学の問題でした。",
-      "zh-CN": "斐波那契数列因一道关于兔子繁殖的13世纪数学题而广为人知。",
-      "en-IN": "The Fibonacci sequence was popularised through a 13th-century maths problem about multiplying rabbits."
-    },
-    "captions": {
-      "en-US": "Fibonacci Day"
-    },
-    "copyrightlinks": {
-      "en-US": "https://www.bing.com/search?q=fibonacci+day&form=hpcapt&filters=HpDate%3a%2220261123_0800%22"
-    },
-    "urlbases": {
-      "en-US": "/th?id=OHR.FibonacciFern_EN-US6307771770"
-    }
-  },
   "BNPsunrise": {
     "name": "BNPsunrise",
     "urlbase": "/th?id=OHR.BNPsunrise_EN-GB4709270627",
@@ -2120,6 +2078,224 @@
     },
     "urlbases": {
       "zh-CN": "/th?id=OHR.DaxueY26_ZH-CN4028726564"
+    }
+  },
+  "CairngormsSquirrel": {
+    "name": "CairngormsSquirrel",
+    "urlbase": "/th?id=OHR.CairngormsSquirrel_EN-US7053432564",
+    "date": "20261124",
+    "dateFormatted": "November 24, 2026",
+    "markets": [
+      {
+        "code": "en-US",
+        "name": "US",
+        "flag": "us"
+      },
+      {
+        "code": "en-GB",
+        "name": "UK",
+        "flag": "gb"
+      },
+      {
+        "code": "en-CA",
+        "name": "CA",
+        "flag": "ca"
+      },
+      {
+        "code": "de-DE",
+        "name": "DE",
+        "flag": "de"
+      },
+      {
+        "code": "fr-FR",
+        "name": "FR",
+        "flag": "fr"
+      },
+      {
+        "code": "it-IT",
+        "name": "IT",
+        "flag": "it"
+      },
+      {
+        "code": "es-ES",
+        "name": "ES",
+        "flag": "es"
+      },
+      {
+        "code": "pt-BR",
+        "name": "BR",
+        "flag": "br"
+      },
+      {
+        "code": "ja-JP",
+        "name": "JP",
+        "flag": "jp"
+      },
+      {
+        "code": "zh-CN",
+        "name": "CN",
+        "flag": "cn"
+      },
+      {
+        "code": "en-IN",
+        "name": "IN",
+        "flag": "in"
+      }
+    ],
+    "titles": {
+      "en-US": "Autumnal camouflage. Red squirrel in Cairngorms National Park, Scotland",
+      "en-GB": "Autumnal camouflage. Red squirrel in Cairngorms National Park, Scotland",
+      "en-CA": "Fall camouflage. Red squirrel in Cairngorms National Park, Scotland",
+      "de-DE": "Herbstliche Tarnung. Eichhörnchen im Cairngorms-Nationalpark",
+      "fr-FR": "Camouflage d’automne. Écureuil roux, parc des Cairngorms, Highlands, Écosse",
+      "it-IT": "Mimetismo d’autunno",
+      "es-ES": "Preparativos para el invierno. Ardilla roja en el Parque Nacional Cairngorms, Escocia",
+      "pt-BR": "Disfarce nível outono",
+      "ja-JP": "紅葉にまぎれて. キタリス、ケアンゴームズ国立公園、スコットランド",
+      "zh-CN": "秋日的保护色",
+      "en-IN": "Autumnal camouflage. Red squirrel in Cairngorms National Park, Scotland"
+    },
+    "copyrights": {
+      "en-US": "Red squirrel in Cairngorms National Park, Highlands, Scotland (© Scotland: The Big Picture/Minden Pictures)",
+      "en-GB": "Red squirrel in Cairngorms National Park, Highlands, Scotland (© Scotland: The Big Picture/Minden Pictures)",
+      "en-CA": "Red squirrel in Cairngorms National Park, Highlands, Scotland (© Scotland: The Big Picture/Minden Pictures)",
+      "de-DE": "Eichhörnchen (Sciurus vulgaris) im Cairngorms-Nationalpark, Highlands, Schottland (© Scotland: The Big Picture/Minden Pictures)",
+      "fr-FR": "Écureuil roux dans le parc national des Cairngorms, Highlands, Écosse (© Scotland: The Big Picture/Minden Pictures)",
+      "it-IT": "Scoiattolo rosso (Sciurus vulgaris), Parco Nazionale Cairngorms, Highlands, Scozia (© Scotland: The Big Picture/Minden Pictures)",
+      "es-ES": "Ardilla roja (Sciurus vulgaris) en el Parque Nacional Cairngorms, Tierras Altas de Escocia (© Scotland: The Big Picture/Minden Pictures)",
+      "pt-BR": "Esquilo-vermelho (Sciurus vulgaris) no Parque Nacional de Cairngorms, Highlands, Escócia (© Scotland: The Big Picture/Minden Pictures)",
+      "ja-JP": "キタリス、ケアンゴームズ国立公園、ハイランド地方、スコットランド (© Scotland: The Big Picture/Minden Pictures)",
+      "zh-CN": "红松鼠，凯恩戈姆斯国家公园，苏格兰高地 (© Scotland: The Big Picture/Minden Pictures)",
+      "en-IN": "Red squirrel in Cairngorms National Park, Highlands, Scotland (© Scotland: The Big Picture/Minden Pictures)"
+    },
+    "descs": {
+      "en-US": "As Britain's only native squirrel species, red squirrels thrive in Scotland's Cairngorms National Park. An important refuge, the park offers ancient Caledonian pine forests and newer conifer woodlands, with plentiful habitat and food for squirrels foraging for Scots pine seeds, nuts, and other tasty morsels year-round. In today's image, a red squirrel is perched amid warm orange and yellow leaves, looking right at home as it ponders its next move in the Scottish Highlands.",
+      "en-GB": "As Britain's only native squirrel species, red squirrels thrive in Scotland's Cairngorms National Park. An important refuge, the park offers ancient Caledonian pine forests and more recently planted conifer woodlands, providing valuable habitat and food for squirrels foraging for Scots pine seeds, nuts and other tasty morsels throughout the year. In today's image, a red squirrel is perched amid warm orange and yellow leaves, looking right at home as it ponders its next move in the Scottish Highlands.",
+      "en-CA": "As Britain's only native squirrel species, red squirrels thrive in Scotland's Cairngorms National Park. An important refuge, the park offers ancient Caledonian pine forests and newer conifer woodlands, with plentiful habitat and food for squirrels foraging for Scots pine seeds, nuts and other tasty morsels year-round. In today's image, a red squirrel is perched amid warm orange and yellow leaves, looking right at home as it ponders its next move in the Scottish Highlands.",
+      "de-DE": "Als einzige einheimische Eichhörnchenart Großbritanniens fühlen sich die eurasischen Eichhörnchen im schottischen Cairngorms-Nationalpark besonders wohl. Der Park ist ein wichtiger Rückzugsort und bietet sowohl uralte kaledonische Kiefernwälder als auch jüngere Nadelwälder, die den Eichhörnchen das ganze Jahr über reichlich Lebensraum und Nahrung bieten, darunter Pinienkerne, Nüsse und andere Leckerbissen. Das heutige Bild zeigt ein Eichhörnchen umgeben von buntem Herbstlaub, das sich in den schottischen Highlands ganz wie zu Hause fühlt, während es seine nächsten Sprünge plant.",
+      "fr-FR": "L'écureuil roux (Sciurus vulgaris) prospère dans le parc national des Cairngorms en Écosse. Véritable refuge, ce parc abrite d'anciennes forêts de pins calédoniens ainsi que des boisements de conifères plus récents, offrant ainsi un habitat et une nourriture abondante à cet animal tout au long de l'année. Seule espèce d'écureuil indigène de Grande-Bretagne, les écureuils roux sont toujours à la recherche des graines de pin sylvestre, des noisettes et d'autres mets savoureux.",
+      "es-ES": "En el Parque Nacional Cairngorms, en las Tierras Altas de Escocia, una ardilla roja se prepara para los meses fríos. Esta especie euroasiática dedica gran parte del otoño a reunir semillas, piñas y frutos secos, que esconde en numerosos lugares repartidos por su territorio.",
+      "ja-JP": "イギリスにもともとすむ唯一のリスであるキタリスは、スコットランドのケアンゴームズ国立公園で元気に暮らしています。公園には古くから残るカレドニアの松林や新しい針葉樹の森が広がり、ヨーロッパアカマツの種や木の実などの食べものが一年中豊富なため、リスたちにとって大切なすみかになっています。写真のキタリスは、オレンジや黄色に色づいた葉の中にちょこんと座り、次は何をしようかと考えているようです。",
+      "en-IN": "As Britain's only native squirrel species, red squirrels thrive in Scotland's Cairngorms National Park. An important refuge, the park offers ancient Caledonian pine forests and newer conifer woodlands, with plentiful habitat and food for squirrels foraging for Scots pine seeds, nuts and other tasty morsels year-round. In today's image, a red squirrel is perched amid warm orange and yellow leaves, looking right at home as it ponders its next move in the Scottish Highlands.",
+      "it-IT": "Lo scoiattolo rosso, l’unica specie di scoiattolo autoctona della Gran Bretagna, prospera in condizioni ottimali nel Parco Nazionale dei Cairngorms, in Scozia. Tra antiche pinete caledoniane e boschi di conifere, trova habitat ideali e cibo in abbondanza, dai semi di pino silvestre alle noci. Nell’immagine di oggi, uno scoiattolo rosso fa capolino tra le calde sfumature gialle e arancioni delle foglie. Perfettamente a suo agio nel paesaggio autunnale delle Highlands scozzesi, questo simpatico roditore sembra riflettere sulla sua prossima mossa.",
+      "pt-BR": "Como a única espécie de esquilo nativa da Grã-Bretanha, o esquilo-vermelho encontra um importante refúgio no Parque Nacional de Cairngorms, na Escócia. O parque abriga antigas florestas de pinheiro-da-escócia e bosques de coníferas mais recentes, oferecendo habitat e alimento em abundância para esses animais, que passam o ano em busca de sementes de pinheiro, nozes e outros alimentos. Na imagem de hoje, um esquilo-vermelho está pousado entre folhas em tons quentes de laranja e amarelo, perfeitamente à vontade enquanto parece decidir seu próximo passo nas Terras Altas da Escócia.",
+      "zh-CN": "红松鼠是英国唯一的本土松鼠物种，在苏格兰的凯恩戈姆斯国家公园繁衍生息。这座公园是它们的重要庇护地：古老的喀里多尼亚欧洲赤松林和较新形成的针叶林，为松鼠提供了充足的栖息空间和食物，让它们一年四季都能觅食欧洲赤松的种子、坚果和其他美味。今天的照片中，一只红松鼠栖身于橙黄相间的秋叶间，仿佛与苏格兰高地的景色融为一体，正盘算着下一步要去哪里。"
+    },
+    "quickFacts": {
+      "zh-CN": "英国约八成的现存红松鼠生活在苏格兰；它们用树枝交织成巢，内部铺上树叶。这种巢称为“松鼠巢”（drey）。"
+    },
+    "captions": {
+      "en-US": "Red squirrel in Cairngorms National Park, Scotland",
+      "en-GB": "Red squirrel in Cairngorms National Park, Scotland",
+      "en-CA": "Red squirrel in Cairngorms National Park, Scotland",
+      "de-DE": "Eichhörnchen im Cairngorms-Nationalpark",
+      "fr-FR": "Écureuil roux, parc des Cairngorms, Highlands, Écosse",
+      "it-IT": "",
+      "es-ES": "Ardilla roja en el Parque Nacional Cairngorms, Escocia",
+      "pt-BR": "",
+      "ja-JP": "キタリス、ケアンゴームズ国立公園、スコットランド",
+      "zh-CN": "",
+      "en-IN": "Red squirrel in Cairngorms National Park, Scotland"
+    },
+    "copyrightlinks": {
+      "en-US": "https://www.bing.com/search?q=Eurasian+red+squirrel&form=hpcapt&filters=HpDate%3a%2220261124_0800%22",
+      "en-GB": "https://www.bing.com/search?q=Eurasian+red+squirrel&form=hpcapt&filters=HpDate%3a%2220261124_0000%22",
+      "en-CA": "https://www.bing.com/search?q=Eurasian+red+squirrel&form=hpcapt&filters=HpDate%3a%2220261124_0500%22",
+      "de-DE": "https://www.bing.com/search?q=Eurasisches+Eichh%c3%b6rnchen&form=hpcapt&filters=HpDate%3a%2220261123_2300%22",
+      "fr-FR": "https://www.bing.com/search?q=%c3%a9cureuil+roux&form=hpcapt&filters=HpDate%3a%2220261123_2300%22",
+      "it-IT": "https://www.bing.com/search?q=scoiattolo+rosso+Eurasiatico&form=hpcapt",
+      "es-ES": "https://www.bing.com/search?q=Ardilla+roja+Euroasi%c3%a1tica&form=hpcapt&filters=HpDate%3a%2220261123_2300%22",
+      "pt-BR": "https://www.bing.com/search?q=Esquilo-vermelho-eurasi%c3%a1tico&form=hpcapt&mkt=pt-br",
+      "ja-JP": "https://www.bing.com/search?q=%e3%82%ad%e3%82%bf%e3%83%aa%e3%82%b9&form=hpcapt&filters=HpDate%3a%2220261123_1500%22",
+      "zh-CN": "https://www.bing.com/search?q=%e6%ac%a7%e4%ba%9a%e7%ba%a2%e6%9d%be%e9%bc%a0&form=hpcapt&mkt=zh-cn",
+      "en-IN": "https://www.bing.com/search?q=Eurasian+red+squirrel&form=hpcapt&filters=HpDate%3a%2220261123_1830%22"
+    },
+    "urlbases": {
+      "en-US": "/th?id=OHR.CairngormsSquirrel_EN-US7053432564",
+      "en-GB": "/th?id=OHR.CairngormsSquirrel_EN-GB7505295031",
+      "en-CA": "/th?id=OHR.CairngormsSquirrel_EN-CA7409521257",
+      "de-DE": "/th?id=OHR.CairngormsSquirrel_DE-DE7485834001",
+      "fr-FR": "/th?id=OHR.CairngormsSquirrel_FR-FR2394488770",
+      "it-IT": "/th?id=OHR.CairngormsSquirrel_IT-IT3679426218",
+      "es-ES": "/th?id=OHR.CairngormsSquirrel_ES-ES5472061849",
+      "pt-BR": "/th?id=OHR.CairngormsSquirrel_PT-BR6516004781",
+      "ja-JP": "/th?id=OHR.CairngormsSquirrel_JA-JP8531667327",
+      "zh-CN": "/th?id=OHR.CairngormsSquirrel_ZH-CN0941302869",
+      "en-IN": "/th?id=OHR.CairngormsSquirrel_EN-IN7928513964"
+    }
+  },
+  "FibonacciFern": {
+    "name": "FibonacciFern",
+    "urlbase": "/th?id=OHR.FibonacciFern_EN-US6307771770",
+    "date": "20261123",
+    "dateFormatted": "November 23, 2026",
+    "markets": [
+      {
+        "code": "en-US",
+        "name": "US",
+        "flag": "us"
+      }
+    ],
+    "titles": {
+      "en-US": "Geometry in nature. Fibonacci Day",
+      "en-GB": "Geometry in nature. Fibonacci Day",
+      "en-CA": "Geometry in nature. Fibonacci Day",
+      "de-DE": "Geometrie in der Natur. Fibonacci-Tag",
+      "fr-FR": "Géométrie au naturel. Journée de Fibonacci",
+      "it-IT": "Geometria in natura",
+      "es-ES": "Geometría en la naturaleza. Día de Fibonacci",
+      "pt-BR": "A natureza fez as contas",
+      "ja-JP": "自然が描く幾何学模様. 渦を巻くシダの若芽",
+      "zh-CN": "自然中的几何之美",
+      "en-IN": "Geometry in nature. Fibonacci Day"
+    },
+    "copyrights": {
+      "en-US": "Fiddlehead fern (© Reza Saputra/Getty Images)",
+      "en-GB": "Fiddlehead fern (© Reza Saputra/Getty Images)",
+      "en-CA": "Fiddlehead fern (© Reza Saputra/Getty Images)",
+      "de-DE": "Farnspitzen (© Reza Saputra/Getty Images)",
+      "fr-FR": "Pousse de fougère (© Reza Saputra/Getty Images)",
+      "it-IT": "Germoglio di felce (© Reza Saputra/Getty Images)",
+      "es-ES": "Brote de helecho (© Reza Saputra/Getty Images)",
+      "pt-BR": "Broto de samambaia (© Reza Saputra/Getty Images)",
+      "ja-JP": "シダの若芽 (© Reza Saputra/Getty Images)",
+      "zh-CN": "蕨类植物的卷曲嫩叶 (© Reza Saputra/Getty Images)",
+      "en-IN": "Fiddlehead fern (© Reza Saputra/Getty Images)"
+    },
+    "descs": {
+      "en-US": "Today's image shows the gradual coiling of a young fiddlehead's tip, echoing the geometric patterns seen throughout nature. In math, the Fibonacci sequence follows a similar progression, each number formed by adding the two before it: 0, 1, 1, 2, 3, 5, 8, and so on. Today is Fibonacci Day, chosen for the numbers of the date (11/23) to honor the sequence. Eventually the young fern frond shown here will unfurl as it grows, but elsewhere in the plant world, the sequence will continue to appear in the spiraling arrangements of sunflower heads, pinecones, succulents, and pineapples.",
+      "en-GB": "Today's image shows the gradual coiling of a young fiddlehead's tip, echoing the geometric patterns seen throughout nature. In maths, the Fibonacci sequence follows a similar progression, each number formed by adding the two before it: 0, 1, 1, 2, 3, 5, 8 and so on. Today is Fibonacci Day, chosen for the numbers of the date (11/23) to honour the sequence. Eventually the young fern frond shown here will unfurl as it grows, but elsewhere in the plant world, the sequence will continue to appear in the spiralling arrangements of sunflower heads, pinecones, succulents and pineapples.",
+      "en-CA": "Today's image shows the gradual coiling of a young fiddlehead's tip, echoing the geometric patterns seen throughout nature. In math, the Fibonacci sequence follows a similar progression, each number formed by adding the two before it: 0, 1, 1, 2, 3, 5, 8 and so on. Today is Fibonacci Day, celebrated on November 23 because the date's numbers (11, 23) reflect the sequence. Eventually the young fern frond shown here will unfurl as it grows, but elsewhere in the plant world, the sequence will continue to appear in the spiralling arrangements of sunflower heads, pinecones, succulents and pineapples.",
+      "de-DE": "Das heutige Bild zeigt die Windung der Spitze eines jungen Farnsprosses, die an die geometrischen Muster erinnert, die überall in der Natur zu finden sind. In der Mathematik folgt die Fibonacci-Folge (benannt nach dem italienischen Mathematiker Leonardo Fibonacci) einem ähnlichen Muster, wobei jede Zahl durch die Addition der beiden vorhergehenden Zahlen entsteht: 0, 1, 1, 2, 3, 5, 8 und so weiter. Heute ist der Fibonacci-Tag, der aufgrund der amerikanischen Schreibweise des Datums (11/23) zu Ehren dieser Folge gewählt wurde.",
+      "fr-FR": "Aujourd'hui, c'est la Journée Fibonacci, une date choisie en référence aux chiffres qui la composent, 23/11 ou 11/23 écrit en anglais américain, pour rendre hommage à la suite établie par ce mathématicien italien. En mathématiques, la suite de Fibonacci suit une progression similaire, où chaque nombre est obtenu en additionnant les deux qui le précèdent : 0, 1, 1, 2, 3, 5, 8, et ainsi de suite.",
+      "es-ES": "La imagen muestra el enrollamiento gradual del extremo de un brote de helecho, que recuerda los patrones geométricos presentes en la naturaleza. En matemáticas, la sucesión de Fibonacci sigue una progresión similar: cada número se obtiene sumando los dos anteriores: 0, 1, 1, 2, 3, 5, 8 y así sucesivamente.",
+      "ja-JP": "写真は、シダの若芽の先がくるくると渦を巻いている様子です。こうした渦巻き模様は、自然界のあちこちで見ることができます。数学の「フィボナッチ数列」も、前の2つの数を足して次の数をつくる「0、1、1、2、3、5、8……」という並びで、少しずつ大きくなっていく様子がよく似ています。この若芽はやがて伸びて葉を広げますが、ヒマワリの種の並びや松ぼっくり、多肉植物、パイナップルのらせん模様には、この数列がこれからも現れ続けます。",
+      "en-IN": "Today's image shows the gradual coiling of a young fiddlehead's tip, echoing the geometric patterns seen throughout nature. In maths, the Fibonacci sequence follows a similar progression, each number formed by adding the two before it: 0, 1, 1, 2, 3, 5, 8 and so on. Today is Fibonacci Day, chosen for the numbers of the date (11/23) to honour the sequence. Eventually the young fern frond shown here will unfurl as it grows, but elsewhere in the plant world, the sequence will continue to appear in the spiralling arrangements of sunflower heads, pinecones, succulents and pineapples.",
+      "it-IT": "L’immagine mostra la punta arrotolata di un germoglio di felce, la cui forma richiama motivi geometrici ricorrenti in natura. In matematica, la successione di Fibonacci segue una progressione simile, dove ogni numero è la somma dei due precedenti, come nella sequenza 0, 1, 1, 2, 3, 5, 8 e così via. E proprio oggi si celebra il Fibonacci Day, ricorrenza scelta per la data 11/23 (23 novembre nel formato americano) che richiama i primi numeri della successione. Crescendo, la felce si dispiegherà, ma forme simili continueranno a comparire nelle spirali di girasoli, pigne, piante succulente e ananas.",
+      "pt-BR": "A imagem de hoje mostra a ponta de uma jovem folha de samambaia se enrolando aos poucos, lembrando os padrões geométricos encontrados por toda a natureza. Na matemática, a sequência de Fibonacci segue uma progressão semelhante: cada número é a soma dos dois anteriores — 0, 1, 1, 2, 3, 5, 8 e assim por diante. Hoje é o Dia de Fibonacci, celebrado nesta data porque, no formato americano, 11/23 faz referência aos primeiros números da sequência. À medida que cresce, a jovem folha de samambaia mostrada aqui vai se desenrolar. Em outras partes do mundo vegetal, porém, a sequência continuará aparecendo nos padrões em espiral dos girassóis, das pinhas, das suculentas e dos abacaxis.",
+      "zh-CN": "今天的图片展示了一片蕨类嫩叶的顶端逐渐卷曲的样子，呼应着自然界随处可见的几何图案。在数学中，斐波那契数列也遵循类似的递进规律：每个数都是前两个数之和，即0、1、1、2、3、5、8，依此类推。今天是斐波那契日；选定这一天，是因为日期11/23中的数字与这一数列相呼应，以此向它致敬。图中的蕨类嫩叶终将随着生长而舒展开来，而在植物世界的其他地方，这一数列还会不断出现在向日葵花盘、松果、多肉植物和菠萝的螺旋排列中。"
+    },
+    "quickFacts": {
+      "en-US": "The Fibonacci sequence was popularized through a 13th-century math problem about multiplying rabbits.",
+      "en-GB": "The Fibonacci sequence was popularised through a 13th-century maths problem about multiplying rabbits.",
+      "en-CA": "The Fibonacci sequence was popularized through a 13th-century math problem about multiplying rabbits.",
+      "de-DE": "Die Fibonacci-Folge verbreitete sich durch ein mathematisches Problem aus dem 13. Jahrhundert, bei dem es um die Vermehrung von Kaninchen ging.",
+      "fr-FR": "La suite de Fibonacci a été popularisée grâce à un problème mathématique du XIIIe siècle portant sur la multiplication des lapins.",
+      "it-IT": "La successione di Fibonacci divenne famosa grazie a un problema matematico del XIII secolo sulla riproduzione dei conigli.",
+      "es-ES": "La sucesión de Fibonacci se popularizó mediante un problema matemático del siglo XIII sobre la reproducción de conejos.",
+      "pt-BR": "A sequência de Fibonacci foi popularizada a partir de um problema matemático do século XIII sobre a reprodução de coelhos.",
+      "ja-JP": "フィボナッチ数列が広く知られるようになったきっかけは、13世紀のウサギの増え方をめぐる数学の問題でした。",
+      "zh-CN": "斐波那契数列因一道关于兔子繁殖的13世纪数学题而广为人知。",
+      "en-IN": "The Fibonacci sequence was popularised through a 13th-century maths problem about multiplying rabbits."
+    },
+    "captions": {
+      "en-US": "Fibonacci Day"
+    },
+    "copyrightlinks": {
+      "en-US": "https://www.bing.com/search?q=fibonacci+day&form=hpcapt&filters=HpDate%3a%2220261123_0800%22"
+    },
+    "urlbases": {
+      "en-US": "/th?id=OHR.FibonacciFern_EN-US6307771770"
     }
   },
   "JustaHermitage": {
