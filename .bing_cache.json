@@ -1,4 +1,158 @@
 {
+  "FourGait": {
+    "name": "FourGait",
+    "urlbase": "/th?id=OHR.FourGait_EN-US3037551528",
+    "date": "20261213",
+    "dateFormatted": "December 13, 2026",
+    "markets": [
+      {
+        "code": "en-US",
+        "name": "US",
+        "flag": "us"
+      },
+      {
+        "code": "en-GB",
+        "name": "UK",
+        "flag": "gb"
+      },
+      {
+        "code": "en-CA",
+        "name": "CA",
+        "flag": "ca"
+      },
+      {
+        "code": "de-DE",
+        "name": "DE",
+        "flag": "de"
+      },
+      {
+        "code": "fr-FR",
+        "name": "FR",
+        "flag": "fr"
+      },
+      {
+        "code": "it-IT",
+        "name": "IT",
+        "flag": "it"
+      },
+      {
+        "code": "es-ES",
+        "name": "ES",
+        "flag": "es"
+      },
+      {
+        "code": "pt-BR",
+        "name": "BR",
+        "flag": "br"
+      },
+      {
+        "code": "ja-JP",
+        "name": "JP",
+        "flag": "jp"
+      },
+      {
+        "code": "zh-CN",
+        "name": "CN",
+        "flag": "cn"
+      },
+      {
+        "code": "en-IN",
+        "name": "IN",
+        "flag": "in"
+      }
+    ],
+    "titles": {
+      "en-US": "Small but sturdy. Icelandic horses at sunset",
+      "en-GB": "Small but sturdy. Icelandic horses at sunset",
+      "en-CA": "Small but sturdy. Icelandic horses at sunset",
+      "de-DE": "Klein, aber oho! Islandpferde bei Sonnenuntergang",
+      "fr-FR": "Petit mais robuste. Chevaux islandais au coucher du soleil",
+      "it-IT": "Piccoli ma instancabili",
+      "es-ES": "Pequeños pero robustos. Caballos islandeses al atardecer",
+      "pt-BR": "Baixinhos, mas valentes",
+      "ja-JP": "小さくてもたくましい. 夕暮れのアイスランドホース",
+      "zh-CN": "夕阳下的冰岛马",
+      "en-IN": "Small but sturdy. Icelandic horses at sunset"
+    },
+    "copyrights": {
+      "en-US": "Icelandic horses at sunset (© Jude Limage/Getty Images)",
+      "en-GB": "Icelandic horses at sunset (© Jude Limage/Getty Images)",
+      "en-CA": "Icelandic horses at sunset (© Jude Limage/Getty Images)",
+      "de-DE": "Islandpferde bei Sonnenuntergang (© Jude Limage/Getty Images)",
+      "fr-FR": "Chevaux islandais au coucher de soleil (© Jude Limage/Getty Images)",
+      "it-IT": "Cavalli islandesi al tramonto (© Jude Limage/Getty Images)",
+      "es-ES": "Caballos islandeses al atardecer (© Jude Limage/Getty Images)",
+      "pt-BR": "Cavalos islandeses ao pôr do sol (© Jude Limage/Getty Images)",
+      "ja-JP": "夕暮れのアイスランドホース (© Jude Limage/Getty Images)",
+      "zh-CN": "夕阳下的冰岛马 (© Jude Limage/Getty Images)",
+      "en-IN": "Icelandic horses at sunset (© Jude Limage/Getty Images)"
+    },
+    "descs": {
+      "en-US": "As winter rolls in, these Icelandic horses take the chill in their short stride. Their thick coats and compact build have helped them to shrug off centuries of high winds and snowstorms in their homeland. Their sure-footedness allows them to navigate tricky terrain, from wading through glacial rivers to carrying riders across Iceland's lava fields and highland valleys.",
+      "en-GB": "As winter rolls in, these Icelandic horses take the chill in their short stride. Their thick coats and compact build have helped them shrug off centuries of high winds and snowstorms in their homeland. Their sure-footedness allows them to navigate tricky terrain, from wading through glacial rivers to carrying riders across Iceland's lava fields and highland valleys.",
+      "en-CA": "With their thick winter coats and sturdy build, Icelandic horses are perfectly adapted to life in one of the world's harshest climates. For more than a thousand years, they have weathered Iceland's fierce winds, snowstorms and rugged landscapes, earning a reputation for resilience and sure-footedness. Descended from horses brought by Viking settlers, the breed has remained remarkably pure thanks to strict breeding protections that prevent exported horses from ever returning to Iceland. Friendly, intelligent and versatile, Icelandic horses are now found around the world, from northern regions such as Greenland and Alaska to far warmer destinations, where they continue to win admirers with their distinctive gait and gentle temperament.",
+      "de-DE": "Der Winter hält Einzug, doch diese Islandpferde nehmen die Kälte gelassen hin. Mit ihrem dichten Fell und ihrem kräftigen Körperbau haben sie in ihrer Heimat jahrhundertelang starken Winden und Schneestürmen getrotzt. Dank ihrer Trittsicherheit meistern sie auch schwieriges Gelände – vom Durchwaten eisiger Flüsse bis hin zum Transport von Reitern über Islands Lavafelder und Hochebenen.",
+      "fr-FR": "Ces chevaux islandais affrontent le froid avec aisance. Leur pelage épais et leur constitution robuste leur permettent de résister aux vents violents et aux tempêtes de neige de l’Islande. Grâce à leur pied sûr, ils se frayent un chemin sur des terrains difficiles pour transporter leurs cavaliers à travers les champs de lave et les vallées des hautes terres islandaises.",
+      "es-ES": "Con la llegada del invierno, estos caballos islandeses afrontan el frío con su paso corto. Su pelaje espeso y su complexión compacta les han permitido resistir durante siglos los fuertes vientos y las tormentas de nieve de su tierra natal. Su paso seguro les permite desenvolverse en terrenos difíciles, desde vadear ríos glaciares hasta llevar a jinetes por los campos de lava y los valles de las tierras altas de Islandia.",
+      "ja-JP": "冬が近づいても、アイスランドホースたちは寒さをものともしません。厚い毛とがっしりした体つきのおかげで、何世紀ものあいだ強風や吹雪に耐えてきました。足取りが確かなので、氷河の川を渡ったり、溶岩原や高地の谷で人を乗せたりと、険しい道も得意です。ヴァイキングの船で渡ってきた馬の子孫で、1000年以上ほかの品種と交わらずに受け継がれています。純血を守るため、一度アイスランドを出た馬は二度と戻れませんが、穏やかで賢い性格から世界各地で愛されています。",
+      "en-IN": "As winter rolls in, these Icelandic horses take the chill in their short stride. Their thick coats and compact build have helped them to shrug off centuries of high winds and snowstorms in their homeland. Their sure-footedness allows them to navigate tricky terrain, from wading through glacial rivers to carrying riders across Iceland's lava fields and highland valleys.",
+      "it-IT": "Da secoli, i cavalli islandesi sfidano il gelido inverno senza alcun timore, grazie al folto mantello e alla corporatura robusta. Agili e sicuri nei movimenti, sono in grado di attraversare fiumi glaciali, distese laviche e impervie valli montane. Portati in Islanda dai Vichinghi oltre mille anni fa, questi piccoli ma instancabili animali aiutarono i primi coloni ad affrontare la natura inospitale del luogo. Per preservarne la purezza e le peculiarità, gli esemplari che lasciano l’isola non possono più farvi ritorno. Grazie all'indole docile e alla grande intelligenza, i cavalli islandesi hanno conquistato il cuore degli appassionati di tutto il mondo.",
+      "pt-BR": "Com a chegada do inverno, estes cavalos islandeses enfrentam o frio com naturalidade. Sua pelagem espessa e o corpo compacto os ajudaram, ao longo dos séculos, a resistir aos ventos fortes e às tempestades de neve de sua terra natal. Graças à sua passada firme e segura, conseguem atravessar terrenos difíceis, desde rios glaciais até campos de lava e vales das terras altas da Islândia, transportando cavaleiros pelo caminho. Considerados uma das raças de cavalos mais puras do mundo, permanecem isolados de outras raças há mais de mil anos.",
+      "zh-CN": "冬天来临，这些冰岛马凭借短小却有力的步伐从容应对寒意。厚实的被毛和紧凑的体型，让它们在故乡经受住了数百年的强风与暴风雪。它们步履稳健，能穿越险峻地形：既能涉过冰川河流，也能驮着骑手走过冰岛的熔岩原和高地山谷。"
+    },
+    "quickFacts": {
+      "en-US": "Iceland banned the importation of other horse breeds in 982 CE.",
+      "en-GB": "Iceland banned the importation of other horse breeds in 982 CE.",
+      "en-CA": "Iceland banned the importation of other horse breeds in 982 CE.",
+      "de-DE": "Island hat bereits im Jahr 982 die Einfuhr anderer Pferderassen verboten.",
+      "fr-FR": "Pour préserver la race, l'Islande a interdit l'importation d'autres chevaux en 982.",
+      "it-IT": "Dal 982 d.C., in Islanda è vietato importare cavalli di altre razze.",
+      "es-ES": "Islandia prohibió en el año 982 d. C. la importación de otras razas de caballos.",
+      "pt-BR": "A Islândia proibiu a importação de outras raças de cavalos no ano 982 d.C.",
+      "ja-JP": "アイスランドでは982年に、ほかの品種の馬を持ち込むことが禁止されました。",
+      "zh-CN": "公元982年，冰岛禁止进口其他品种的马。",
+      "en-IN": "Iceland banned the importation of other horse breeds in 982 CE."
+    },
+    "captions": {
+      "en-US": "Icelandic horses at sunset",
+      "en-GB": "Icelandic horses at sunset",
+      "en-CA": "Icelandic horses at sunset",
+      "de-DE": "Islandpferde bei Sonnenuntergang",
+      "fr-FR": "Chevaux islandais au coucher du soleil",
+      "it-IT": "",
+      "es-ES": "Caballos islandeses al atardecer",
+      "pt-BR": "",
+      "ja-JP": "夕暮れのアイスランドホース",
+      "zh-CN": "",
+      "en-IN": "Icelandic horses at sunset"
+    },
+    "copyrightlinks": {
+      "en-US": "https://www.bing.com/search?q=Icelandic+horses&form=hpcapt&filters=HpDate%3a%2220261213_0800%22",
+      "en-GB": "https://www.bing.com/search?q=Icelandic+horses&form=hpcapt&filters=HpDate%3a%2220261213_0000%22",
+      "en-CA": "https://www.bing.com/search?q=Icelandic+horses&form=hpcapt&filters=HpDate%3a%2220261213_0500%22",
+      "de-DE": "https://www.bing.com/search?q=Islandpferde&form=hpcapt&filters=HpDate%3a%2220261212_2300%22",
+      "fr-FR": "https://www.bing.com/search?q=cheval+islandais&form=hpcapt&filters=HpDate%3a%2220261212_2300%22",
+      "it-IT": "https://www.bing.com/search?q=Cavalli+Islandesi&form=hpcapt",
+      "es-ES": "https://www.bing.com/search?q=caballos+islandeses&form=hpcapt&filters=HpDate%3a%2220261212_2300%22",
+      "pt-BR": "https://www.bing.com/search?q=Cavalos+islandeses&form=hpcapt&mkt=pt-br",
+      "ja-JP": "https://www.bing.com/search?q=%e3%82%a2%e3%82%a4%e3%82%b9%e3%83%a9%e3%83%b3%e3%83%89%e3%83%9b%e3%83%bc%e3%82%b9&form=hpcapt&filters=HpDate%3a%2220261212_1500%22",
+      "zh-CN": "https://www.bing.com/search?q=%e5%86%b0%e5%b2%9b%e9%a9%ac&form=hpcapt&mkt=zh-cn",
+      "en-IN": "https://www.bing.com/search?q=Icelandic+horses&form=hpcapt&filters=HpDate%3a%2220261212_1830%22"
+    },
+    "urlbases": {
+      "en-US": "/th?id=OHR.FourGait_EN-US3037551528",
+      "en-GB": "/th?id=OHR.FourGait_EN-GB6155029168",
+      "en-CA": "/th?id=OHR.FourGait_EN-CA3451376310",
+      "de-DE": "/th?id=OHR.FourGait_DE-DE2565840557",
+      "fr-FR": "/th?id=OHR.FourGait_FR-FR2546458116",
+      "it-IT": "/th?id=OHR.FourGait_IT-IT8088593101",
+      "es-ES": "/th?id=OHR.FourGait_ES-ES8116217034",
+      "pt-BR": "/th?id=OHR.FourGait_PT-BR7127236673",
+      "ja-JP": "/th?id=OHR.FourGait_JA-JP4928603182",
+      "zh-CN": "/th?id=OHR.FourGait_ZH-CN9285391293",
+      "en-IN": "/th?id=OHR.FourGait_EN-IN8318467270"
+    }
+  },
   "PoinsettiaSparkle": {
     "name": "PoinsettiaSparkle",
     "urlbase": "/th?id=OHR.PoinsettiaSparkle_EN-US2807284454",
@@ -833,7 +987,7 @@
       "es-ES": "Panorama de cuento. Bastión de los Pescadores con vistas al Danubio, Hungría",
       "pt-BR": "Cadê o príncipe dessa vista?",
       "ja-JP": "おとぎ話のような絶景. ドナウ川を見下ろす漁夫の砦、ハンガリー",
-      "zh-CN": "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利",
+      "zh-CN": "童话般的全景",
       "en-IN": "Storybook panorama. Fisherman's Bastion overlooking the River Danube, Hungary"
     },
     "copyrights": {
@@ -1769,150 +1923,6 @@
       "en-IN": "/th?id=OHR.QuiraingSkye_EN-IN7608776732"
     }
   },
-  "SommaroyBridge": {
-    "name": "SommaroyBridge",
-    "urlbase": "/th?id=OHR.SommaroyBridge_EN-US6643887924",
-    "date": "20261129",
-    "dateFormatted": "November 29, 2026",
-    "markets": [
-      {
-        "code": "en-US",
-        "name": "US",
-        "flag": "us"
-      },
-      {
-        "code": "en-GB",
-        "name": "UK",
-        "flag": "gb"
-      },
-      {
-        "code": "en-CA",
-        "name": "CA",
-        "flag": "ca"
-      },
-      {
-        "code": "de-DE",
-        "name": "DE",
-        "flag": "de"
-      },
-      {
-        "code": "fr-FR",
-        "name": "FR",
-        "flag": "fr"
-      },
-      {
-        "code": "it-IT",
-        "name": "IT",
-        "flag": "it"
-      },
-      {
-        "code": "es-ES",
-        "name": "ES",
-        "flag": "es"
-      },
-      {
-        "code": "pt-BR",
-        "name": "BR",
-        "flag": "br"
-      },
-      {
-        "code": "ja-JP",
-        "name": "JP",
-        "flag": "jp"
-      },
-      {
-        "code": "zh-CN",
-        "name": "CN",
-        "flag": "cn"
-      },
-      {
-        "code": "en-IN",
-        "name": "IN",
-        "flag": "in"
-      }
-    ],
-    "titles": {
-      "en-US": "Skimming the sea. Sommarøy Bridge at dusk, Norway",
-      "en-GB": "Skimming the sea. Sommarøy Bridge at dusk, Norway",
-      "en-CA": "Skimming the sea. Sommarøy Bridge at dusk, Norway",
-      "de-DE": "Brücken schlagen. Die Sommarøy-Brücke in der Abenddämmerung, Norwegen",
-      "fr-FR": "Effleurant la mer. Pont de Sommarøy au crépuscule, Norvège",
-      "it-IT": "A un soffio dal mare",
-      "es-ES": "Rozando el mar. Puente de Sommarøy al anochecer, Noruega",
-      "pt-BR": "Quase flutuando no mar",
-      "ja-JP": "海を渡る一本の橋. 夕暮れのソマロイ橋、ノルウェー",
-      "zh-CN": "掠过海面",
-      "en-IN": "Skimming the sea. Sommarøy Bridge at dusk, Norway"
-    },
-    "copyrights": {
-      "en-US": "Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)",
-      "en-GB": "Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)",
-      "en-CA": "Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)",
-      "de-DE": "Die Sommarøy-Brücke aus der Vogelperspektive, Tromsø, Norwegen (© Roberto Moiola/Sysaworld/Getty Images)",
-      "fr-FR": "Pont de Sommarøy vue du ciel, Tromso, Norvège (© Roberto Moiola/Sysaworld/Getty Images)",
-      "it-IT": "Ponte di Sommarøy visto dall’alto, Tromsø, Norvegia (© Roberto Moiola/Sysaworld/Getty Images)",
-      "es-ES": "Puente de Sommarøy visto desde arriba, Tromsø, Noruega (© Roberto Moiola/Sysaworld/Getty Images)",
-      "pt-BR": "Ponte Sommarøy vista de cima, Tromso, Noruega (© Roberto Moiola/Sysaworld/Getty Images)",
-      "ja-JP": "上空から見たソマロイ橋、トロムソ、ノルウェー (© Roberto Moiola/Sysaworld/Getty Images)",
-      "zh-CN": "俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images)",
-      "en-IN": "Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)"
-    },
-    "descs": {
-      "en-US": "Lit by streetlights as it crosses this narrow stretch of the Norwegian Sea, Sommarøy Bridge is the only road onto the small fishing island that shares its name. From a distance, with its white sand beaches and turquoise waters, you might think you were somewhere tropical. But Sommarøy sits north of the Arctic Circle, and those are icy waters you're crossing.",
-      "en-GB": "Lit by streetlights as it crosses this narrow stretch of the Norwegian Sea, Sommarøy Bridge is the only road onto the small fishing island that shares its name. From a distance, with its white sand beaches and turquoise waters, you might think you were somewhere tropical. But Sommarøy lies north of the Arctic Circle, and those are icy waters you're crossing.",
-      "en-CA": "Connected to the mainland by the narrow Sommarøy Bridge, the small island of Sommarøy offers a landscape that seems almost tropical at first glance, with white-sand beaches and remarkably clear turquoise waters. Yet this remote community lies well above the Arctic Circle on Norway’s northern coast, where nature shapes daily life through dramatic seasonal contrasts. During summer, the midnight sun bathes the region in continuous daylight for weeks, while winter brings long periods of darkness and ideal conditions for viewing the Northern Lights. Whether exploring nearby fjords, spotting Arctic wildlife or simply taking in the coastal scenery, visitors are rewarded with an unforgettable glimpse of Norway’s far north.",
-      "de-DE": "Beleuchtet von Straßenlaternen überspannt die Sommarøy-Brücke diesen schmalen Abschnitt des Europäischen Nordmeeres als einzige Verbindung zu der gleichnamigen kleinen Fischerinsel. Aus der Ferne könnte man meinen, die weißen Sandstränden und das türkisfarbene Meer befinden sich in den Tropen, doch Sommarøy liegt nördlich des Polarkreises und die Gewässer hier sind eisig kalt.",
-      "fr-FR": "Éclairé par des lampadaires, le pont de Sommarøy enjambe ce bras étroit de la mer de Norvège et est la seule voie d’accès à la petite île de pêcheurs du même nom. Avec ses plages de sable blanc et ses eaux turquoise, on se croirait sous les tropiques. Mais Sommarøy se trouve au nord du cercle polaire arctique. Des eaux glacées l’entourent.",
-      "es-ES": "Iluminado por farolas al cruzar este estrecho tramo del mar de Noruega, el puente de Sommarøy es la única carretera que conduce a la pequeña isla pesquera que comparte su nombre. Desde lejos, con sus playas de arena blanca y sus aguas turquesa, podrías pensar que estás en algún lugar tropical. Pero Sommarøy se encuentra al norte del círculo polar ártico, y las aguas que cruzas son gélidas.",
-      "ja-JP": "ノルウェー北部にあるソマロイ島には、小さな漁村があります。島へはソマロイ橋を渡って行くことができます。白い砂浜とターコイズブルーの海が広がり、まるで南国のリゾートのようですが、実は北極圏にあります。夏には太陽が沈まない白夜が約69日間続き、冬には太陽が昇らない極夜が訪れます。冬はオーロラ、夏はフィヨルドの美しい景色など、季節ごとに違った自然の魅力を楽しめます。",
-      "en-IN": "Lit by streetlights as it crosses this narrow stretch of the Norwegian Sea, Sommarøy Bridge is the only road onto the small fishing island that shares its name. From a distance, with its white sand beaches and turquoise waters, you might think you were somewhere tropical. But Sommarøy sits north of the Arctic Circle and those are icy waters you're crossing.",
-      "it-IT": "Al calar della sera, i lampioni disegnano una scia luminosa sul ponte di Sommarøy, che collega l’omonima isola di pescatori alla più grande Kvaløya, sfiorando le acque gelide del Mare di Norvegia. Le spiagge bianche e il mare turchese ricordano sorprendentemente i colori dei tropici, nonostante si trovino al Circolo Polare Artico. Qui, tra maggio e luglio il sole non tramonta per 69 interminabili giorni, mentre da novembre a gennaio regna incontrastata la notte polare. Ogni stagione offre ai visitatori esperienze indimenticabili tra fiordi, aurore boreali e suggestivi paesaggi artici.",
-      "pt-BR": "Iluminada por postes de luz ao cruzar este trecho estreito do Mar da Noruega, a Ponte de Sommarøy é o único acesso rodoviário à pequena ilha pesqueira. Vista de longe, com suas praias de areia branca e águas azul-turquesa, é fácil imaginar que o cenário seja tropical. Sommarøy fica ao norte do Círculo Polar Ártico, e essas águas são geladas. É uma terra de extremos, onde o sol da meia-noite proporciona 69 dias de luz contínua entre maio e julho, enquanto a noite polar mergulha a região na escuridão de novembro a janeiro.",
-      "zh-CN": "索马若伊大桥在路灯照耀下横跨狭窄的挪威海海峡，是通往同名渔岛的唯一公路。远远望去，白沙滩和碧绿海水或许会让你以为身处热带。但索马若伊岛位于北极圈以北，桥下流淌的是冰冷的海水。"
-    },
-    "quickFacts": {
-      "zh-CN": "极光的淡绿色光芒来自受激的氧原子；氧原子发出的红光通常出现在大气层更高处。"
-    },
-    "captions": {
-      "en-US": "Sommarøy Bridge at dusk, Norway",
-      "en-GB": "Sommarøy Bridge at dusk, Norway",
-      "en-CA": "Sommarøy Bridge at dusk, Norway",
-      "de-DE": "Die Sommarøy-Brücke in der Abenddämmerung, Norwegen",
-      "fr-FR": "Pont de Sommarøy au crépuscule, Norvège",
-      "it-IT": "",
-      "es-ES": "Puente de Sommarøy al anochecer, Noruega",
-      "pt-BR": "",
-      "ja-JP": "夕暮れのソマロイ橋、ノルウェー",
-      "zh-CN": "",
-      "en-IN": "Sommarøy Bridge at dusk, Norway"
-    },
-    "copyrightlinks": {
-      "en-US": "https://www.bing.com/search?q=Sommar%c3%b8y+Norway&form=hpcapt&filters=HpDate%3a%2220261129_0800%22",
-      "en-GB": "https://www.bing.com/search?q=Sommar%c3%b8y+Norway&form=hpcapt&filters=HpDate%3a%2220261129_0000%22",
-      "en-CA": "https://www.bing.com/search?q=Sommaroy+Norway&form=hpcapt&filters=HpDate%3a%2220261129_0500%22",
-      "de-DE": "https://www.bing.com/search?q=Sommar%c3%b8y+Norwegen&form=hpcapt&filters=HpDate%3a%2220261128_2300%22",
-      "fr-FR": "https://www.bing.com/search?q=Sommar%c3%b8y+Norv%c3%a8ge&form=hpcapt&filters=HpDate%3a%2220261128_2300%22",
-      "it-IT": "https://www.bing.com/search?q=Sommar%c3%b8y+Norvegia&form=hpcapt",
-      "es-ES": "https://www.bing.com/search?q=Sommar%c3%b8y+Noruega&form=hpcapt&filters=HpDate%3a%2220261128_2300%22",
-      "pt-BR": "https://www.bing.com/search?q=Sommar%c3%b8y+Noruega&form=hpcapt&mkt=pt-br",
-      "ja-JP": "https://www.bing.com/search?q=%e3%82%bd%e3%83%9e%e3%83%ad%e3%82%a4+%e3%83%8e%e3%83%ab%e3%82%a6%e3%82%a7%e3%83%bc&form=hpcapt&filters=HpDate%3a%2220261128_1500%22",
-      "zh-CN": "https://www.bing.com/search?q=%e7%b4%a2%e9%a9%ac%e8%8b%a5%e4%bc%8a%e5%b2%9b+%e6%8c%aa%e5%a8%81&form=hpcapt&mkt=zh-cn",
-      "en-IN": "https://www.bing.com/search?q=Sommar%c3%b8y+Norway&form=hpcapt&filters=HpDate%3a%2220261128_1830%22"
-    },
-    "urlbases": {
-      "en-US": "/th?id=OHR.SommaroyBridge_EN-US6643887924",
-      "en-GB": "/th?id=OHR.SommaroyBridge_EN-GB9867775795",
-      "en-CA": "/th?id=OHR.SommaroyBridge_EN-CA3933515001",
-      "de-DE": "/th?id=OHR.SommaroyBridge_DE-DE0389158683",
-      "fr-FR": "/th?id=OHR.SommaroyBridge_FR-FR5240113681",
-      "it-IT": "/th?id=OHR.SommaroyBridge_IT-IT5156841920",
-      "es-ES": "/th?id=OHR.SommaroyBridge_ES-ES6268442520",
-      "pt-BR": "/th?id=OHR.SommaroyBridge_PT-BR9968401323",
-      "ja-JP": "/th?id=OHR.SommaroyBridge_JA-JP5698715932",
-      "zh-CN": "/th?id=OHR.SommaroyBridge_ZH-CN0060105443",
-      "en-IN": "/th?id=OHR.SommaroyBridge_EN-IN7715485918"
-    }
-  },
   "BNPsunrise": {
     "name": "BNPsunrise",
     "urlbase": "/th?id=OHR.BNPsunrise_EN-GB4709270627",
@@ -2065,6 +2075,150 @@
     },
     "urlbases": {
       "zh-CN": "/th?id=OHR.DaxueY26_ZH-CN4028726564"
+    }
+  },
+  "SommaroyBridge": {
+    "name": "SommaroyBridge",
+    "urlbase": "/th?id=OHR.SommaroyBridge_EN-US6643887924",
+    "date": "20261129",
+    "dateFormatted": "November 29, 2026",
+    "markets": [
+      {
+        "code": "en-US",
+        "name": "US",
+        "flag": "us"
+      },
+      {
+        "code": "en-GB",
+        "name": "UK",
+        "flag": "gb"
+      },
+      {
+        "code": "en-CA",
+        "name": "CA",
+        "flag": "ca"
+      },
+      {
+        "code": "de-DE",
+        "name": "DE",
+        "flag": "de"
+      },
+      {
+        "code": "fr-FR",
+        "name": "FR",
+        "flag": "fr"
+      },
+      {
+        "code": "it-IT",
+        "name": "IT",
+        "flag": "it"
+      },
+      {
+        "code": "es-ES",
+        "name": "ES",
+        "flag": "es"
+      },
+      {
+        "code": "pt-BR",
+        "name": "BR",
+        "flag": "br"
+      },
+      {
+        "code": "ja-JP",
+        "name": "JP",
+        "flag": "jp"
+      },
+      {
+        "code": "zh-CN",
+        "name": "CN",
+        "flag": "cn"
+      },
+      {
+        "code": "en-IN",
+        "name": "IN",
+        "flag": "in"
+      }
+    ],
+    "titles": {
+      "en-US": "Skimming the sea. Sommarøy Bridge at dusk, Norway",
+      "en-GB": "Skimming the sea. Sommarøy Bridge at dusk, Norway",
+      "en-CA": "Skimming the sea. Sommarøy Bridge at dusk, Norway",
+      "de-DE": "Brücken schlagen. Die Sommarøy-Brücke in der Abenddämmerung, Norwegen",
+      "fr-FR": "Effleurant la mer. Pont de Sommarøy au crépuscule, Norvège",
+      "it-IT": "A un soffio dal mare",
+      "es-ES": "Rozando el mar. Puente de Sommarøy al anochecer, Noruega",
+      "pt-BR": "Quase flutuando no mar",
+      "ja-JP": "海を渡る一本の橋. 夕暮れのソマロイ橋、ノルウェー",
+      "zh-CN": "掠过海面",
+      "en-IN": "Skimming the sea. Sommarøy Bridge at dusk, Norway"
+    },
+    "copyrights": {
+      "en-US": "Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)",
+      "en-GB": "Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)",
+      "en-CA": "Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)",
+      "de-DE": "Die Sommarøy-Brücke aus der Vogelperspektive, Tromsø, Norwegen (© Roberto Moiola/Sysaworld/Getty Images)",
+      "fr-FR": "Pont de Sommarøy vue du ciel, Tromso, Norvège (© Roberto Moiola/Sysaworld/Getty Images)",
+      "it-IT": "Ponte di Sommarøy visto dall’alto, Tromsø, Norvegia (© Roberto Moiola/Sysaworld/Getty Images)",
+      "es-ES": "Puente de Sommarøy visto desde arriba, Tromsø, Noruega (© Roberto Moiola/Sysaworld/Getty Images)",
+      "pt-BR": "Ponte Sommarøy vista de cima, Tromso, Noruega (© Roberto Moiola/Sysaworld/Getty Images)",
+      "ja-JP": "上空から見たソマロイ橋、トロムソ、ノルウェー (© Roberto Moiola/Sysaworld/Getty Images)",
+      "zh-CN": "俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images)",
+      "en-IN": "Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)"
+    },
+    "descs": {
+      "en-US": "Lit by streetlights as it crosses this narrow stretch of the Norwegian Sea, Sommarøy Bridge is the only road onto the small fishing island that shares its name. From a distance, with its white sand beaches and turquoise waters, you might think you were somewhere tropical. But Sommarøy sits north of the Arctic Circle, and those are icy waters you're crossing.",
+      "en-GB": "Lit by streetlights as it crosses this narrow stretch of the Norwegian Sea, Sommarøy Bridge is the only road onto the small fishing island that shares its name. From a distance, with its white sand beaches and turquoise waters, you might think you were somewhere tropical. But Sommarøy lies north of the Arctic Circle, and those are icy waters you're crossing.",
+      "en-CA": "Connected to the mainland by the narrow Sommarøy Bridge, the small island of Sommarøy offers a landscape that seems almost tropical at first glance, with white-sand beaches and remarkably clear turquoise waters. Yet this remote community lies well above the Arctic Circle on Norway’s northern coast, where nature shapes daily life through dramatic seasonal contrasts. During summer, the midnight sun bathes the region in continuous daylight for weeks, while winter brings long periods of darkness and ideal conditions for viewing the Northern Lights. Whether exploring nearby fjords, spotting Arctic wildlife or simply taking in the coastal scenery, visitors are rewarded with an unforgettable glimpse of Norway’s far north.",
+      "de-DE": "Beleuchtet von Straßenlaternen überspannt die Sommarøy-Brücke diesen schmalen Abschnitt des Europäischen Nordmeeres als einzige Verbindung zu der gleichnamigen kleinen Fischerinsel. Aus der Ferne könnte man meinen, die weißen Sandstränden und das türkisfarbene Meer befinden sich in den Tropen, doch Sommarøy liegt nördlich des Polarkreises und die Gewässer hier sind eisig kalt.",
+      "fr-FR": "Éclairé par des lampadaires, le pont de Sommarøy enjambe ce bras étroit de la mer de Norvège et est la seule voie d’accès à la petite île de pêcheurs du même nom. Avec ses plages de sable blanc et ses eaux turquoise, on se croirait sous les tropiques. Mais Sommarøy se trouve au nord du cercle polaire arctique. Des eaux glacées l’entourent.",
+      "es-ES": "Iluminado por farolas al cruzar este estrecho tramo del mar de Noruega, el puente de Sommarøy es la única carretera que conduce a la pequeña isla pesquera que comparte su nombre. Desde lejos, con sus playas de arena blanca y sus aguas turquesa, podrías pensar que estás en algún lugar tropical. Pero Sommarøy se encuentra al norte del círculo polar ártico, y las aguas que cruzas son gélidas.",
+      "ja-JP": "ノルウェー北部にあるソマロイ島には、小さな漁村があります。島へはソマロイ橋を渡って行くことができます。白い砂浜とターコイズブルーの海が広がり、まるで南国のリゾートのようですが、実は北極圏にあります。夏には太陽が沈まない白夜が約69日間続き、冬には太陽が昇らない極夜が訪れます。冬はオーロラ、夏はフィヨルドの美しい景色など、季節ごとに違った自然の魅力を楽しめます。",
+      "en-IN": "Lit by streetlights as it crosses this narrow stretch of the Norwegian Sea, Sommarøy Bridge is the only road onto the small fishing island that shares its name. From a distance, with its white sand beaches and turquoise waters, you might think you were somewhere tropical. But Sommarøy sits north of the Arctic Circle and those are icy waters you're crossing.",
+      "it-IT": "Al calar della sera, i lampioni disegnano una scia luminosa sul ponte di Sommarøy, che collega l’omonima isola di pescatori alla più grande Kvaløya, sfiorando le acque gelide del Mare di Norvegia. Le spiagge bianche e il mare turchese ricordano sorprendentemente i colori dei tropici, nonostante si trovino al Circolo Polare Artico. Qui, tra maggio e luglio il sole non tramonta per 69 interminabili giorni, mentre da novembre a gennaio regna incontrastata la notte polare. Ogni stagione offre ai visitatori esperienze indimenticabili tra fiordi, aurore boreali e suggestivi paesaggi artici.",
+      "pt-BR": "Iluminada por postes de luz ao cruzar este trecho estreito do Mar da Noruega, a Ponte de Sommarøy é o único acesso rodoviário à pequena ilha pesqueira. Vista de longe, com suas praias de areia branca e águas azul-turquesa, é fácil imaginar que o cenário seja tropical. Sommarøy fica ao norte do Círculo Polar Ártico, e essas águas são geladas. É uma terra de extremos, onde o sol da meia-noite proporciona 69 dias de luz contínua entre maio e julho, enquanto a noite polar mergulha a região na escuridão de novembro a janeiro.",
+      "zh-CN": "索马若伊大桥在路灯照耀下横跨狭窄的挪威海海峡，是通往同名渔岛的唯一公路。远远望去，白沙滩和碧绿海水或许会让你以为身处热带。但索马若伊岛位于北极圈以北，桥下流淌的是冰冷的海水。"
+    },
+    "quickFacts": {
+      "zh-CN": "极光的淡绿色光芒来自受激的氧原子；氧原子发出的红光通常出现在大气层更高处。"
+    },
+    "captions": {
+      "en-US": "Sommarøy Bridge at dusk, Norway",
+      "en-GB": "Sommarøy Bridge at dusk, Norway",
+      "en-CA": "Sommarøy Bridge at dusk, Norway",
+      "de-DE": "Die Sommarøy-Brücke in der Abenddämmerung, Norwegen",
+      "fr-FR": "Pont de Sommarøy au crépuscule, Norvège",
+      "it-IT": "",
+      "es-ES": "Puente de Sommarøy al anochecer, Noruega",
+      "pt-BR": "",
+      "ja-JP": "夕暮れのソマロイ橋、ノルウェー",
+      "zh-CN": "",
+      "en-IN": "Sommarøy Bridge at dusk, Norway"
+    },
+    "copyrightlinks": {
+      "en-US": "https://www.bing.com/search?q=Sommar%c3%b8y+Norway&form=hpcapt&filters=HpDate%3a%2220261129_0800%22",
+      "en-GB": "https://www.bing.com/search?q=Sommar%c3%b8y+Norway&form=hpcapt&filters=HpDate%3a%2220261129_0000%22",
+      "en-CA": "https://www.bing.com/search?q=Sommaroy+Norway&form=hpcapt&filters=HpDate%3a%2220261129_0500%22",
+      "de-DE": "https://www.bing.com/search?q=Sommar%c3%b8y+Norwegen&form=hpcapt&filters=HpDate%3a%2220261128_2300%22",
+      "fr-FR": "https://www.bing.com/search?q=Sommar%c3%b8y+Norv%c3%a8ge&form=hpcapt&filters=HpDate%3a%2220261128_2300%22",
+      "it-IT": "https://www.bing.com/search?q=Sommar%c3%b8y+Norvegia&form=hpcapt",
+      "es-ES": "https://www.bing.com/search?q=Sommar%c3%b8y+Noruega&form=hpcapt&filters=HpDate%3a%2220261128_2300%22",
+      "pt-BR": "https://www.bing.com/search?q=Sommar%c3%b8y+Noruega&form=hpcapt&mkt=pt-br",
+      "ja-JP": "https://www.bing.com/search?q=%e3%82%bd%e3%83%9e%e3%83%ad%e3%82%a4+%e3%83%8e%e3%83%ab%e3%82%a6%e3%82%a7%e3%83%bc&form=hpcapt&filters=HpDate%3a%2220261128_1500%22",
+      "zh-CN": "https://www.bing.com/search?q=%e7%b4%a2%e9%a9%ac%e8%8b%a5%e4%bc%8a%e5%b2%9b+%e6%8c%aa%e5%a8%81&form=hpcapt&mkt=zh-cn",
+      "en-IN": "https://www.bing.com/search?q=Sommar%c3%b8y+Norway&form=hpcapt&filters=HpDate%3a%2220261128_1830%22"
+    },
+    "urlbases": {
+      "en-US": "/th?id=OHR.SommaroyBridge_EN-US6643887924",
+      "en-GB": "/th?id=OHR.SommaroyBridge_EN-GB9867775795",
+      "en-CA": "/th?id=OHR.SommaroyBridge_EN-CA3933515001",
+      "de-DE": "/th?id=OHR.SommaroyBridge_DE-DE0389158683",
+      "fr-FR": "/th?id=OHR.SommaroyBridge_FR-FR5240113681",
+      "it-IT": "/th?id=OHR.SommaroyBridge_IT-IT5156841920",
+      "es-ES": "/th?id=OHR.SommaroyBridge_ES-ES6268442520",
+      "pt-BR": "/th?id=OHR.SommaroyBridge_PT-BR9968401323",
+      "ja-JP": "/th?id=OHR.SommaroyBridge_JA-JP5698715932",
+      "zh-CN": "/th?id=OHR.SommaroyBridge_ZH-CN0060105443",
+      "en-IN": "/th?id=OHR.SommaroyBridge_EN-IN7715485918"
     }
   },
   "VltavaPrague": {
