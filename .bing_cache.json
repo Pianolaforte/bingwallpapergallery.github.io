@@ -965,7 +965,7 @@
       "es-ES": "El aliento de lo salvaje. Gamo al amanecer, Cheshire, Inglaterra",
       "pt-BR": "A natureza deu bom dia",
       "ja-JP": "森に漂う白い息. 夜明けのダマジカ、チェシャー州、イングランド",
-      "zh-CN": "黎明时分的黇鹿，柴郡，英格兰",
+      "zh-CN": "荒野的呼吸",
       "en-IN": "Breath of the wild. Fallow deer at dawn, Cheshire, England"
     },
     "copyrights": {
@@ -988,7 +988,7 @@
       "de-DE": "Versteckt in den Wäldern im Nordwesten Englands taucht auf dem heutigen Bild ein Damhirsch auf; sein Atem ist sichtbar, während goldenes Sonnenlicht zwischen den Bäumen hindurchströmt und seinen morgendlichen Spaziergang in eine märchenhafte Szene verwandelt. Damhirsche sind leicht an ihrem anmutigen Körperbau und ihrem charakteristischen Geweih zu erkennen, das bei ausgewachsenen Männchen eine breite und abgeflachte Form annimmt. Die Farbe ihres Fellkleids kann variieren, vom bekannten fleckigen Kastanienbraun bis hin zu deutlich dunkleren oder fast weißen Farbtönen. Seit Jahrhunderten streifen Damhirsche frei durch die Landschaft und sind ein vertrauter Anblick in britischen Wäldern, Wiesen und Parks.",
       "fr-FR": "Niché au cœur des forêts du nord-ouest de l'Angleterre, ce daim apparaît sous les rayons dorés du soleil, transformant sa promenade matinale en une scène enchanteresse. Les daims se reconnaissent facilement à leur silhouette gracieuse et à leurs bois larges et plus aplatis chez les mâles adultes.",
       "es-ES": "Entre los bosques del noroeste de Inglaterra, un gamo aparece en la imagen de hoy con el aliento visible mientras la luz dorada del sol se cuela entre los árboles y convierte su paseo matutino en una escena encantadora. Los gamos se reconocen fácilmente por su porte elegante y sus características astas, que en los machos adultos crecen hasta adoptar una forma ancha y aplanada. El color de su pelaje puede variar, desde el familiar castaño moteado hasta tonos mucho más oscuros o casi blancos. Vistos desde hace siglos recorriendo libremente bosques y campos, los gamos son una imagen habitual en los bosques, pastizales y parques británicos.",
-      "ja-JP": "森に漂う白い息. 夜明けのダマジカ、チェシャー州、イングランド. イングランド北西部の森では、朝日を浴びながら歩くダマジカが姿を現します。冷たい朝の空気の中、白い息がふわりと浮かび上がり、幻想的な景色をつくり出しています。ダマジカは、オスの角が手のひらのように平たく広がるのが特徴です。毛の色もさまざまで、白い斑点のある茶色から、黒に近い色や白っぽいものまで見られます。イギリスの森や草原、公園などで長く親しまれてきたシカです。",
+      "ja-JP": "イングランド北西部の森では、朝日を浴びながら歩くダマジカが姿を現します。冷たい朝の空気の中、白い息がふわりと浮かび上がり、幻想的な景色をつくり出しています。ダマジカは、オスの角が手のひらのように平たく広がるのが特徴です。毛の色もさまざまで、白い斑点のある茶色から、黒に近い色や白っぽいものまで見られます。イギリスの森や草原、公園などで長く親しまれてきたシカです。",
       "en-IN": "Tucked among the woodlands of north-west England, a fallow deer emerges in today's image, its breath visible as golden sunlight streams between the trees, transforming its morning stroll into an enchanting scene. Fallow deer are easily recognised by their graceful build and distinctive antlers, which grow into a broad and flattened shape in mature bucks. Their coats can vary in colour, from the familiar speckled chestnut to much darker or nearly white shades. Seen roaming freely across forests and countrysides for centuries, fallow deer are a familiar sight in British woodlands, grasslands and parks.",
       "it-IT": "Tra i boschi del Cheshire, nel nord-ovest dell’Inghilterra, un daino fa capolino nella luce dell’alba. I raggi dorati del sole filtrano tra gli alberi, illuminando il suo respiro a forma di nuvola, nell’aria fresca dell’autunno. Le caratteristiche corna, nei maschi adulti, si trasformano in palchi larghi e appiattiti mentre il colore del mantello può variare da castano a maculato, con tonalità scure o sorprendentemente chiare. Vivendo liberamente nei boschi, prati e parchi della Gran Bretagna, i daini sono diventanti nei secoli una presenza familiare per gli abitanti del luogo.",
       "pt-BR": "Entre as matas do noroeste da Inglaterra, um gamo surge na imagem de hoje, com a respiração visível enquanto a luz dourada do sol se filtra por entre as árvores, transformando seu passeio matinal em uma cena encantadora. Os gamos são facilmente reconhecidos pelo porte elegante e pelas galhadas características, que, nos machos adultos, assumem uma forma larga e achatada. Sua pelagem pode variar de cor, desde o conhecido tom castanho com manchas claras até tonalidades muito mais escuras ou quase brancas. Há séculos circulando livremente por florestas e áreas rurais, os gamos são uma presença comum em matas, campos e parques britânicos.",
@@ -1801,14 +1801,76 @@
         "flag": "us"
       },
       {
-        "code": "en-GB",
-        "name": "UK",
-        "flag": "gb"
-      },
-      {
         "code": "en-CA",
         "name": "CA",
         "flag": "ca"
+      }
+    ],
+    "titles": {
+      "en-US": "Rooted in history. Indian banyan tree on ruin, Rajasthan, India",
+      "en-CA": "Rooted in history. Indian banyan tree on ruin, Rajasthan, India",
+      "en-GB": "Rooted in history. Indian banyan tree on ruin, Rajasthan, India",
+      "de-DE": "In der Geschichte verwurzelt. Banyanbaum auf einer Ruine, Rajasthan, Indien",
+      "fr-FR": "Les racines de l’Histoire. Banyan enveloppant une ruine, Rajasthan, Inde",
+      "it-IT": "Radici nel passato",
+      "es-ES": "Raíces en la historia. Baniano indio sobre unas ruinas, Rajastán, India",
+      "pt-BR": "História pela raiz",
+      "ja-JP": "歴史に根を張る木. 遺跡に根を張るベンガルボダイジュ、ラジャスタン州、インド",
+      "zh-CN": "扎根历史",
+      "en-IN": "Rooted in history. Indian banyan tree on ruin, Rajasthan"
+    },
+    "copyrights": {
+      "en-US": "Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)",
+      "en-CA": "Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)",
+      "en-GB": "Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)",
+      "de-DE": "Indischer Banyanbaum auf einer alten Ruine, Ranthambore-Nationalpark, Indien (© Vincent Grafhorst/Minden Pictures)",
+      "fr-FR": "Banyan indien sur une arche en ruines, Parc national de Ranthambore, Inde (© Vincent Grafhorst/Minden Pictures)",
+      "it-IT": "Baniano sulle rovine di un arco, Parco Nazionale di Ranthambore, India (© Vincent Grafhorst/Minden Pictures)",
+      "es-ES": "Baniano indio sobre un arco en ruinas, Parque Nacional de Ranthambore, India (© Vincent Grafhorst/Minden Pictures)",
+      "pt-BR": "Figueira-de-bengala sobre ruína em arco, Parque Nacional de Ranthambore, Índia (© Vincent Grafhorst/Minden Pictures)",
+      "ja-JP": "アーチ状の遺跡に根を張るベンガルボダイジュ、ランタンボール国立公園、インド (© Vincent Grafhorst/Minden Pictures)",
+      "zh-CN": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)",
+      "en-IN": "Indian banyan tree on arch ruin, Ranthambore National Park (© Vincent Grafhorst/Minden Pictures)"
+    },
+    "descs": {
+      "en-US": "Deep within Ranthambore National Park, Indian banyan trees take root. Let the other trees grow from the ground up; banyan seeds sprout on branches, buildings, or ruins, dropped by passing birds. Once there, their aerial roots descend to the ground, slowly thickening into branch-supporting trunks. This allows the fig trees to spread over huge areas, providing fruit and shelter for wildlife, and welcome shade for people.",
+      "en-CA": "Deep within Rajasthan's Ranthambore National Park, banyan trees demonstrate nature's remarkable ability to reclaim and transform the landscape. Unlike most trees, banyans often begin life high above the ground, taking root on existing structures before sending aerial roots downward. Over time, these roots thicken into sturdy trunks, allowing the tree to spread across vast areas and create shelter for countless species. In today's scene, a sprawling banyan envelops a centuries-old stone arch, blending history and nature into a single striking image. Surrounded by the park's ancient ruins and rich wildlife, the tree stands as a powerful reminder that even the most enduring human-made structures eventually become part of the natural world once again.",
+      "en-GB": "Deep within Ranthambore National Park, Indian banyan trees take root. Let other trees grow from the ground up; banyan seeds sprout on branches, buildings or ruins, dropped by passing birds. Once there, their aerial roots descend to the ground, slowly thickening into branch-supporting trunks. This allows the fig trees to spread over vast areas, providing fruit and shelter for wildlife, and welcome shade for people.",
+      "de-DE": "Tief im Inneren des Ranthambore-Nationalparks schlagen indische Banyanbäume Wurzeln. Während andere Bäume aus der Erde wachsen, keimen die Samen der Banyanbäume auf Ästen, Gebäuden oder Ruinen, wo sie von vorbeifliegenden Vögeln fallen gelassen wurden. Von dort aus senken sich ihre Luftwurzeln zum Boden hinab und verdicken sich langsam zu Stämmen, die die Äste stützen. So können sich die Feigenbäume über riesige Flächen ausbreiten, Wildtieren Früchte und Schutz bieten und den Menschen willkommenen Schatten spenden.",
+      "fr-FR": "Au cœur du parc national de Ranthambore, au nord-ouest de l’Inde, les banians poussent de manière originale. Leurs graines déposées par les oiseaux de passage germent sur les branches, les bâtiments ou les ruines. Leurs racines aériennes grandissent et descendent ensuite vers le sol, s’épaississant peu à peu pour former des troncs. Cela permet ainsi aux figuiers de s’étendre sur de vastes étendues, offrant des fruits et un abri à la faune sauvage, ainsi qu’une ombre bienvenue aux visiteurs.",
+      "es-ES": "En lo más profundo del Parque Nacional de Ranthambore echan raíces los banianos indios. Mientras los demás árboles crecen de abajo arriba, las semillas del baniano brotan en ramas, edificios o ruinas, depositadas por las aves que pasan. Una vez allí, sus raíces aéreas descienden hasta el suelo y se van engrosando hasta convertirse en troncos que sostienen las ramas. Esto permite que estas higueras se extiendan por enormes superficies, y den fruto y cobijo a la fauna y una sombra bienvenida a las personas.",
+      "ja-JP": "インドのランタンボール国立公園では、古い遺跡に根を張るベンガルボダイジュの姿が見られます。この木は、鳥が運んだ種から芽を出し、枝から気根を地面へ伸ばして、やがて太い幹のように成長していきます。大きく枝を広げた木は、野生動物に実やすみかを与え、人々には心地よい木陰をつくります。公園には10世紀にさかのぼる遺跡も残されており、古い石造りの建物を包み込むように伸びる根が、自然と歴史が重なり合う独特の景観を生み出しています。",
+      "en-IN": "Deep within Ranthambore National Park, Indian banyan trees take root. Unlike the trees that grow from the ground up, banyan seeds sprout on branches, buildings or ruins, dropped by passing birds. Once there, their aerial roots descend to the ground, slowly thickening into branch-supporting trunks. This allows the fig trees to spread over huge areas, providing fruit and shelter for wildlife and welcome shade for people.",
+      "it-IT": "Nel Parco Nazionale di Ranthambore, in India, i baniani mettono radici dove meno te lo aspetti. I semi, trasportati dagli uccelli di passaggio, cadono sugli alberi sottostanti o sulle antiche rovine, germogliando ad altezze inusuali. Nel tempo, le radici si espandono fino al suolo, diventando nuovi tronchi che offrono frutti e riparo agli animali, nonché una fresca ombra ai visitatori. Nell’immagine, un baniano avvolge un antico arco di pietra, tra le rovine del parco, alcune risalenti al X secolo. Lentamente, la foresta si riprende ciò che l’uomo un tempo aveva costruito.",
+      "pt-BR": "Nas profundezas do Parque Nacional de Ranthambore, as figueiras-de-bengala criam raízes. Ao contrário de outras árvores que crescem a partir do solo, suas sementes brotam em galhos, construções ou ruínas, levadas até ali por aves que passam pelo local. Uma vez estabelecidas, suas raízes aéreas descem até o chão e engrossam aos poucos até se tornarem troncos que sustentam os galhos. Isso permite que essas figueiras se espalhem por áreas extensas, oferecendo frutos e abrigo à vida selvagem, além de uma sombra bem-vinda para as pessoas.",
+      "zh-CN": "在伦滕波尔国家公园深处，孟加拉榕扎下根来。其他树木从地面向上生长，而榕树的种子却由过往的鸟儿播撒，落在树枝、建筑或遗迹上萌发。随后，它们的气生根向地面伸展，逐渐长粗，成为支撑枝条的树干。这样，榕树便能向四周延展，覆盖广阔区域，为野生动物提供果实和栖身之所，也为人们带来荫凉。"
+    },
+    "quickFacts": {
+      "zh-CN": "孟加拉榕依靠微小的梅森榕小蜂（Eupristina masoni）传粉；除了醒目的气生根，它们还与这种昆虫有着密切的共生关系。"
+    },
+    "captions": {
+      "en-US": "Indian banyan tree on ruin, Rajasthan, India",
+      "en-CA": "Indian banyan tree on ruin, Rajasthan, India"
+    },
+    "copyrightlinks": {
+      "en-US": "https://www.bing.com/search?q=Ranthambore+National+Park&form=hpcapt&filters=HpDate%3a%2220261203_0800%22",
+      "en-CA": "https://www.bing.com/search?q=Ranthambore+National+Park&form=hpcapt&filters=HpDate%3a%2220261203_0500%22"
+    },
+    "urlbases": {
+      "en-US": "/th?id=OHR.FicasBenghalensis_EN-US7128870149",
+      "en-CA": "/th?id=OHR.FicasBenghalensis_EN-CA9767595945"
+    }
+  },
+  "TadamiLineTrain": {
+    "name": "TadamiLineTrain",
+    "urlbase": "/th?id=OHR.TadamiLineTrain_EN-GB9947420568",
+    "date": "20261217",
+    "dateFormatted": "December 17, 2026",
+    "markets": [
+      {
+        "code": "en-GB",
+        "name": "UK",
+        "flag": "gb"
       },
       {
         "code": "de-DE",
@@ -1852,85 +1914,79 @@
       }
     ],
     "titles": {
-      "en-US": "Rooted in history. Indian banyan tree on ruin, Rajasthan, India",
-      "en-GB": "Rooted in history. Indian banyan tree on ruin, Rajasthan, India",
-      "en-CA": "Rooted in history. Indian banyan tree on ruin, Rajasthan, India",
-      "de-DE": "In der Geschichte verwurzelt. Banyanbaum auf einer Ruine, Rajasthan, Indien",
-      "fr-FR": "Les racines de l’Histoire. Banyan enveloppant une ruine, Rajasthan, Inde",
-      "it-IT": "Radici nel passato",
-      "es-ES": "Raíces en la historia. Baniano indio sobre unas ruinas, Rajastán, India",
-      "pt-BR": "História pela raiz",
-      "ja-JP": "歴史に根を張る木. 遺跡に根を張るベンガルボダイジュ、ラジャスタン州、インド",
-      "zh-CN": "扎根历史",
-      "en-IN": "Rooted in history. Indian banyan tree on ruin, Rajasthan"
+      "en-GB": "Taking the scenic route. First Tadami River Bridge, Japan",
+      "de-DE": "Eine malerische Strecke. Erste Tadami-Brücke, Japan",
+      "fr-FR": "Emprunter l’itinéraire panoramique. Train de Tadami, préfecture de Fukushima",
+      "it-IT": "Rotaie da sogno",
+      "es-ES": "Por la ruta más pintoresca. Primer puente sobre el río Tadami, Japón",
+      "pt-BR": "O caminho é o espetáculo",
+      "ja-JP": "絶景を楽しむ列車の旅. 第一只見川橋梁、日本",
+      "zh-CN": "第一只见川桥梁，福岛县，日本",
+      "en-IN": "Taking the scenic route. First Tadami River Bridge, Japan",
+      "en-US": "Taking the scenic route. First Tadami River Bridge, Fukushima Prefecture, Japan",
+      "en-CA": "Taking the scenic route. First Tadami River Bridge, Fukushima Prefecture, Japan"
     },
     "copyrights": {
-      "en-US": "Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)",
-      "en-GB": "Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)",
-      "en-CA": "Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)",
-      "de-DE": "Indischer Banyanbaum auf einer alten Ruine, Ranthambore-Nationalpark, Indien (© Vincent Grafhorst/Minden Pictures)",
-      "fr-FR": "Banyan indien sur une arche en ruines, Parc national de Ranthambore, Inde (© Vincent Grafhorst/Minden Pictures)",
-      "it-IT": "Baniano sulle rovine di un arco, Parco Nazionale di Ranthambore, India (© Vincent Grafhorst/Minden Pictures)",
-      "es-ES": "Baniano indio sobre un arco en ruinas, Parque Nacional de Ranthambore, India (© Vincent Grafhorst/Minden Pictures)",
-      "pt-BR": "Figueira-de-bengala sobre ruína em arco, Parque Nacional de Ranthambore, Índia (© Vincent Grafhorst/Minden Pictures)",
-      "ja-JP": "アーチ状の遺跡に根を張るベンガルボダイジュ、ランタンボール国立公園、インド (© Vincent Grafhorst/Minden Pictures)",
-      "zh-CN": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)",
-      "en-IN": "Indian banyan tree on arch ruin, Ranthambore National Park (© Vincent Grafhorst/Minden Pictures)"
+      "en-GB": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)",
+      "de-DE": "Erste Tadami-Brücke, Präfektur Fukushima, Japan (© iStock/Getty Images Plus)",
+      "fr-FR": "Train de Tadami traversant le pont n˚1, Japon (© iStock/Getty Images Plus)",
+      "it-IT": "Primo ponte sul fiume Tadami, prefettura di Fukushima, Giappone (© iStock/Getty Images Plus)",
+      "es-ES": "Primer puente sobre el río Tadami, prefectura de Fukushima, Japón (© iStock/Getty Images Plus)",
+      "pt-BR": "Primeira Ponte sobre o Rio Tadami, província de Fukushima, Japão (© iStock/Getty Images Plus)",
+      "ja-JP": "第一只見川橋梁、福島県、日本 (© iStock/Getty Images Plus)",
+      "zh-CN": "第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus)",
+      "en-IN": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)",
+      "en-US": "© iStock/Getty Images Plus",
+      "en-CA": "© iStock/Getty Images Plus"
     },
     "descs": {
-      "en-US": "Deep within Ranthambore National Park, Indian banyan trees take root. Let the other trees grow from the ground up; banyan seeds sprout on branches, buildings, or ruins, dropped by passing birds. Once there, their aerial roots descend to the ground, slowly thickening into branch-supporting trunks. This allows the fig trees to spread over huge areas, providing fruit and shelter for wildlife, and welcome shade for people.",
-      "en-GB": "Deep within Ranthambore National Park, Indian banyan trees take root. Let other trees grow from the ground up; banyan seeds sprout on branches, buildings or ruins, dropped by passing birds. Once there, their aerial roots descend to the ground, slowly thickening into branch-supporting trunks. This allows the fig trees to spread over vast areas, providing fruit and shelter for wildlife, and welcome shade for people.",
-      "en-CA": "Deep within Rajasthan's Ranthambore National Park, banyan trees demonstrate nature's remarkable ability to reclaim and transform the landscape. Unlike most trees, banyans often begin life high above the ground, taking root on existing structures before sending aerial roots downward. Over time, these roots thicken into sturdy trunks, allowing the tree to spread across vast areas and create shelter for countless species. In today's scene, a sprawling banyan envelops a centuries-old stone arch, blending history and nature into a single striking image. Surrounded by the park's ancient ruins and rich wildlife, the tree stands as a powerful reminder that even the most enduring human-made structures eventually become part of the natural world once again.",
-      "de-DE": "Tief im Inneren des Ranthambore-Nationalparks schlagen indische Banyanbäume Wurzeln. Während andere Bäume aus der Erde wachsen, keimen die Samen der Banyanbäume auf Ästen, Gebäuden oder Ruinen, wo sie von vorbeifliegenden Vögeln fallen gelassen wurden. Von dort aus senken sich ihre Luftwurzeln zum Boden hinab und verdicken sich langsam zu Stämmen, die die Äste stützen. So können sich die Feigenbäume über riesige Flächen ausbreiten, Wildtieren Früchte und Schutz bieten und den Menschen willkommenen Schatten spenden.",
-      "fr-FR": "Au cœur du parc national de Ranthambore, au nord-ouest de l’Inde, les banians poussent de manière originale. Leurs graines déposées par les oiseaux de passage germent sur les branches, les bâtiments ou les ruines. Leurs racines aériennes grandissent et descendent ensuite vers le sol, s’épaississant peu à peu pour former des troncs. Cela permet ainsi aux figuiers de s’étendre sur de vastes étendues, offrant des fruits et un abri à la faune sauvage, ainsi qu’une ombre bienvenue aux visiteurs.",
-      "es-ES": "En lo más profundo del Parque Nacional de Ranthambore echan raíces los banianos indios. Mientras los demás árboles crecen de abajo arriba, las semillas del baniano brotan en ramas, edificios o ruinas, depositadas por las aves que pasan. Una vez allí, sus raíces aéreas descienden hasta el suelo y se van engrosando hasta convertirse en troncos que sostienen las ramas. Esto permite que estas higueras se extiendan por enormes superficies, y den fruto y cobijo a la fauna y una sombra bienvenida a las personas.",
-      "ja-JP": "インドのランタンボール国立公園では、古い遺跡に根を張るベンガルボダイジュの姿が見られます。この木は、鳥が運んだ種から芽を出し、枝から気根を地面へ伸ばして、やがて太い幹のように成長していきます。大きく枝を広げた木は、野生動物に実やすみかを与え、人々には心地よい木陰をつくります。公園には10世紀にさかのぼる遺跡も残されており、古い石造りの建物を包み込むように伸びる根が、自然と歴史が重なり合う独特の景観を生み出しています。",
-      "en-IN": "Deep within Ranthambore National Park, Indian banyan trees take root. Unlike the trees that grow from the ground up, banyan seeds sprout on branches, buildings or ruins, dropped by passing birds. Once there, their aerial roots descend to the ground, slowly thickening into branch-supporting trunks. This allows the fig trees to spread over huge areas, providing fruit and shelter for wildlife and welcome shade for people.",
-      "it-IT": "Nel Parco Nazionale di Ranthambore, in India, i baniani mettono radici dove meno te lo aspetti. I semi, trasportati dagli uccelli di passaggio, cadono sugli alberi sottostanti o sulle antiche rovine, germogliando ad altezze inusuali. Nel tempo, le radici si espandono fino al suolo, diventando nuovi tronchi che offrono frutti e riparo agli animali, nonché una fresca ombra ai visitatori. Nell’immagine, un baniano avvolge un antico arco di pietra, tra le rovine del parco, alcune risalenti al X secolo. Lentamente, la foresta si riprende ciò che l’uomo un tempo aveva costruito.",
-      "pt-BR": "Nas profundezas do Parque Nacional de Ranthambore, as figueiras-de-bengala criam raízes. Ao contrário de outras árvores que crescem a partir do solo, suas sementes brotam em galhos, construções ou ruínas, levadas até ali por aves que passam pelo local. Uma vez estabelecidas, suas raízes aéreas descem até o chão e engrossam aos poucos até se tornarem troncos que sustentam os galhos. Isso permite que essas figueiras se espalhem por áreas extensas, oferecendo frutos e abrigo à vida selvagem, além de uma sombra bem-vinda para as pessoas.",
-      "zh-CN": "在伦滕波尔国家公园深处，孟加拉榕扎下根来。其他树木从地面向上生长，而榕树的种子却由过往的鸟儿播撒，落在树枝、建筑或遗迹上萌发。随后，它们的气生根向地面伸展，逐渐长粗，成为支撑枝条的树干。这样，榕树便能向四周延展，覆盖广阔区域，为野生动物提供果实和栖身之所，也为人们带来荫凉。"
+      "en-GB": "Welcome to one of Japan's snowiest regions, where this little train carries passengers along 135 kilometres of rugged mountain scenery. The Tadami Line runs through some of the most rural parts of Fukushima Prefecture before crossing into neighbouring Niigata Prefecture, on Honshu, Japan's largest island.",
+      "de-DE": "Willkommen in einer der schneereichsten Regionen Japans, wo dieser kleine Zug Fahrgäste durch 135 Kilometer raue Berglandschaft befördert. Die Tadami-Linie durchquert einige der ländlichsten Gebiete der Präfektur Fukushima, bevor sie in die Nachbarpräfektur Niigata auf der größten Insel des Landes, Honshū, weiterfährt.",
+      "fr-FR": "La ligne Tadami est une ligne ferroviaire qui traverse les zones rurales de la préfecture de Fukushima, avant d’arriver à Honshu, la plus grande île du Japon. Ce petit train vert transporte ses passagers sur un parcours de 135 kilomètres à travers des paysages montagneux escarpés qui rend le trajet des plus photogénique. La voie ferrée serpente le long de la rivière Tadami, traverse des tunnels et enjambe de nombreux ponts. Le pont n˚1 sur cette photo est le plus prisé des photographes, sa structure en fer se reflétant dans les eaux de la rivière entourée d’une vallée boisée.",
+      "es-ES": "Bienvenidos a una de las regiones más nevadas de Japón, donde este pequeño tren transporta pasajeros a lo largo de 135 km de paisajes montañosos y escarpados. La línea Tadami atraviesa algunas de las zonas más rurales de la prefectura de Fukushima antes de cruzar a la vecina Niigata, en Honshu, la isla más grande del país.",
+      "ja-JP": "日本有数の豪雪地帯を走る只見線は、福島県と新潟県を結ぶ全長約135kmのローカル線です。只見川に沿って山あいを進み、トンネルを抜け、いくつもの橋を渡りながら、のどかな風景の中を走ります。冬は一面の銀世界、夏は鮮やかな緑、秋は赤や黄色に染まる山々と、季節ごとに違った表情を楽しめます。なかでも三島町の第一只見川橋梁は人気の撮影スポットです。川面に映る鉄橋の上を小さな列車が通るタイミングを狙えば、絵になる一枚が撮れます。",
+      "en-IN": "Welcome to one of Japan's snowiest regions, where this little train carries passengers across 135 km of rugged, mountainous landscapes. The Tadami Line runs through some of the most rural parts of Fukushima Prefecture before crossing into its neighbour, Niigata, on the country's biggest island, Honshu.",
+      "en-US": "Welcome to one of Japan's snowiest regions, where this little train carries passengers across 84 miles of rugged, mountainous landscapes. The Tadami Line runs through some of the most rural parts of Fukushima Prefecture before crossing into its neighbor, Niigata, on the country's biggest island, Honshu.",
+      "en-CA": "Welcome to one of Japan’s snowiest regions, where a small train carries passengers across 135 kilometres of rugged mountain scenery. The Tadami Line passes through some of the most remote parts of Fukushima Prefecture before crossing into neighbouring Niigata on Honshu, Japan’s largest island. Winding alongside the Tadami River, the railway travels through tunnels, over bridges and past forested mountains, offering striking views in every season. One of its most famous landmarks is the First Tadami River Bridge, shown in today’s image spanning a wooded valley with its iron framework reflected in the waters below. For photographers hoping to capture the perfect shot, timing is everything as the distinctive green train makes its way between stations near the town of Mishima.",
+      "it-IT": "Benvenuti in una delle regioni più nevose del Giappone, dove la linea Tadami si estende per 135 chilometri tra boschi e suggestivi paesaggi montani. Il percorso ferroviario attraversa le aree rurali della prefettura di Fukushima fino a raggiungere Niigata, sull’isola di Honshu. Queste rotaie da sogno si snodano lungo il fiume Tadami tra montagne, gallerie e numerosi ponti, regalando in ogni stagione scenari colorati, dal bianco invernale al verde estivo, fino alle sfumature dorate dell’autunno. Nell’immagine di oggi, uno dei luoghi più fotografati: il primo ponte sul fiume Tadami, mentre si specchia nell’acqua sottostante.",
+      "pt-BR": "Bem-vindo a uma das regiões com mais neve do Japão, onde este pequeno trem transporta passageiros por cerca de 135 quilômetros através de paisagens montanhosas e acidentadas. A Linha Tadami atravessa algumas das áreas mais rurais da província de Fukushima antes de seguir para a província vizinha de Niigata, na maior ilha do país, Honshu. A ferrovia serpenteia ao longo do rio Tadami, passando por montanhas, atravessando túneis e cruzando inúmeras pontes. Cada estação traz cenários pitorescos, desde a paisagem prateada coberta de neve no inverno até a vegetação exuberante do verão e os tons de vermelho e dourado do outono.",
+      "zh-CN": "欢迎来到日本降雪最多的地区之一。在这里，这列小火车载着乘客穿越84英里崎岖的山地风光。只见线穿过福岛县一些最偏远的乡村地区，随后进入毗邻的新潟；两地都位于日本最大的岛屿本州岛上。"
     },
     "quickFacts": {
-      "zh-CN": "孟加拉榕依靠微小的梅森榕小蜂（Eupristina masoni）传粉；除了醒目的气生根，它们还与这种昆虫有着密切的共生关系。"
+      "zh-CN": "2011年7月的暴雨导致只见线部分路段停运；2022年10月1日，该线恢复全线运行。"
     },
     "captions": {
-      "en-US": "Indian banyan tree on ruin, Rajasthan, India",
-      "en-GB": "Indian banyan tree on ruin, Rajasthan, India",
-      "en-CA": "Indian banyan tree on ruin, Rajasthan, India",
-      "de-DE": "Banyanbaum auf einer Ruine, Rajasthan, Indien",
-      "fr-FR": "Banyan enveloppant une ruine, Rajasthan, Inde",
+      "en-GB": "First Tadami River Bridge, Japan",
+      "de-DE": "Erste Tadami-Brücke, Japan",
+      "fr-FR": "Train de Tadami, préfecture de Fukushima",
       "it-IT": "",
-      "es-ES": "Baniano indio sobre unas ruinas, Rajastán, India",
+      "es-ES": "Primer puente sobre el río Tadami, Japón",
       "pt-BR": "",
-      "ja-JP": "遺跡に根を張るベンガルボダイジュ、ラジャスタン州、インド",
+      "ja-JP": "第一只見川橋梁、日本",
       "zh-CN": "",
-      "en-IN": "Indian banyan tree on ruin, Rajasthan"
+      "en-IN": "First Tadami River Bridge, Japan"
     },
     "copyrightlinks": {
-      "en-US": "https://www.bing.com/search?q=Ranthambore+National+Park&form=hpcapt&filters=HpDate%3a%2220261203_0800%22",
-      "en-GB": "https://www.bing.com/search?q=Ranthambore+National+Park&form=hpcapt&filters=HpDate%3a%2220261203_0000%22",
-      "en-CA": "https://www.bing.com/search?q=Ranthambore+National+Park&form=hpcapt&filters=HpDate%3a%2220261203_0500%22",
-      "de-DE": "https://www.bing.com/search?q=Ranthambore-Nationalpark&form=hpcapt&filters=HpDate%3a%2220261202_2300%22",
-      "fr-FR": "https://www.bing.com/search?q=Parc+national+de+Ranthambore&form=hpcapt&filters=HpDate%3a%2220261202_2300%22",
-      "it-IT": "https://www.bing.com/search?q=Parco+Nazionale+di+Ranthambore&form=hpcapt",
-      "es-ES": "https://www.bing.com/search?q=Parque+Nacional+Ranthambore&form=hpcapt&filters=HpDate%3a%2220261202_2300%22",
-      "pt-BR": "https://www.bing.com/search?q=Parque+Nacional+de+Ranthambore&form=hpcapt&mkt=pt-br",
-      "ja-JP": "https://www.bing.com/search?q=%e3%83%a9%e3%83%b3%e3%82%bf%e3%83%b3%e3%83%9c%e3%83%bc%e3%83%ab%e5%9b%bd%e7%ab%8b%e5%85%ac%e5%9c%92&form=hpcapt&filters=HpDate%3a%2220261202_1500%22",
-      "zh-CN": "https://www.bing.com/search?q=%e4%bc%a6%e6%bb%95%e6%b3%a2%e5%b0%94%e5%9b%bd%e5%ae%b6%e5%85%ac%e5%9b%ad&form=hpcapt&mkt=zh-cn",
-      "en-IN": "https://www.bing.com/search?q=Ranthambore+National+Park&form=hpcapt&filters=HpDate%3a%2220261202_1830%22"
+      "en-GB": "https://www.bing.com/search?q=Tadami+Line+Japan&form=hpcapt&filters=HpDate%3a%2220261217_0000%22",
+      "de-DE": "https://www.bing.com/search?q=Tadami+Bahnlinie+Japan&form=hpcapt&filters=HpDate%3a%2220261216_2300%22",
+      "fr-FR": "https://www.bing.com/search?q=Ligne+Tadami+Japon&form=hpcapt&filters=HpDate%3a%2220261216_2300%22",
+      "it-IT": "https://www.bing.com/search?q=Linea+Tadami+Giappone&form=hpcapt",
+      "es-ES": "https://www.bing.com/search?q=l%c3%adnea+Tadami+Jap%c3%b3n&form=hpcapt&filters=HpDate%3a%2220261216_2300%22",
+      "pt-BR": "https://www.bing.com/search?q=Linha+Tadami+no+Jap%c3%a3o&form=hpcapt&mkt=pt-br",
+      "ja-JP": "https://www.bing.com/search?q=%e5%8f%aa%e8%a6%8b%e7%b7%9a+%e6%97%a5%e6%9c%ac&form=hpcapt&filters=HpDate%3a%2220261216_1500%22",
+      "zh-CN": "https://www.bing.com/search?q=%e6%97%a5%e6%9c%ac%e5%8f%aa%e8%a7%81%e7%ba%bf&form=hpcapt&mkt=zh-cn",
+      "en-IN": "https://www.bing.com/search?q=Tadami+Line+Japan&form=hpcapt&filters=HpDate%3a%2220261216_1830%22"
     },
     "urlbases": {
-      "en-US": "/th?id=OHR.FicasBenghalensis_EN-US7128870149",
-      "en-GB": "/th?id=OHR.FicasBenghalensis_EN-GB5925866069",
-      "en-CA": "/th?id=OHR.FicasBenghalensis_EN-CA9767595945",
-      "de-DE": "/th?id=OHR.FicasBenghalensis_DE-DE0055546952",
-      "fr-FR": "/th?id=OHR.FicasBenghalensis_FR-FR8483922744",
-      "it-IT": "/th?id=OHR.FicasBenghalensis_IT-IT7386722000",
-      "es-ES": "/th?id=OHR.FicasBenghalensis_ES-ES7672672064",
-      "pt-BR": "/th?id=OHR.FicasBenghalensis_PT-BR4607538254",
-      "ja-JP": "/th?id=OHR.FicasBenghalensis_JA-JP7585568374",
-      "zh-CN": "/th?id=OHR.FicasBenghalensis_ZH-CN3012138144",
-      "en-IN": "/th?id=OHR.FicasBenghalensis_EN-IN3320512938"
+      "en-GB": "/th?id=OHR.TadamiLineTrain_EN-GB9947420568",
+      "de-DE": "/th?id=OHR.TadamiLineTrain_DE-DE3355004954",
+      "fr-FR": "/th?id=OHR.TadamiLineTrain_FR-FR8637847420",
+      "it-IT": "/th?id=OHR.TadamiLineTrain_IT-IT8752766741",
+      "es-ES": "/th?id=OHR.TadamiLineTrain_ES-ES1966404185",
+      "pt-BR": "/th?id=OHR.TadamiLineTrain_PT-BR3274788329",
+      "ja-JP": "/th?id=OHR.TadamiLineTrain_JA-JP0991078819",
+      "zh-CN": "/th?id=OHR.TadamiLineTrain_ZH-CN5194778899",
+      "en-IN": "/th?id=OHR.TadamiLineTrain_EN-IN1116536654"
     }
   },
   "BNPsunrise": {
