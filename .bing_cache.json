@@ -1,4 +1,137 @@
 {
+  "KunmingSolstice": {
+    "name": "KunmingSolstice",
+    "urlbase": "/th?id=OHR.KunmingSolstice_EN-US5747347508",
+    "date": "20261221",
+    "dateFormatted": "December 21, 2026",
+    "markets": [
+      {
+        "code": "en-US",
+        "name": "US",
+        "flag": "us"
+      },
+      {
+        "code": "en-GB",
+        "name": "UK",
+        "flag": "gb"
+      },
+      {
+        "code": "en-CA",
+        "name": "CA",
+        "flag": "ca"
+      },
+      {
+        "code": "de-DE",
+        "name": "DE",
+        "flag": "de"
+      },
+      {
+        "code": "fr-FR",
+        "name": "FR",
+        "flag": "fr"
+      },
+      {
+        "code": "it-IT",
+        "name": "IT",
+        "flag": "it"
+      },
+      {
+        "code": "es-ES",
+        "name": "ES",
+        "flag": "es"
+      },
+      {
+        "code": "ja-JP",
+        "name": "JP",
+        "flag": "jp"
+      },
+      {
+        "code": "zh-CN",
+        "name": "CN",
+        "flag": "cn"
+      },
+      {
+        "code": "en-IN",
+        "name": "IN",
+        "flag": "in"
+      }
+    ],
+    "titles": {
+      "en-US": "Golden light on the longest night. Winter solstice, Seventeen-Arch Bridge, China",
+      "en-GB": "Golden light on the longest night. Winter solstice, Seventeen-Arch Bridge, China",
+      "en-CA": "Golden light on the longest night. Winter solstice, Seventeen-Arch Bridge, China",
+      "de-DE": "Goldenes Licht in der längsten Nacht. Wintersonnenwende, Siebzehn-Bogen-Brücke, China",
+      "fr-FR": "Lumière dorée sous les arches. Solstice d’hiver, Pont aux Dix-sept arches, Chine",
+      "it-IT": "Luci nella notte più lunga",
+      "es-ES": "Luz dorada en la noche más larga. Solsticio de invierno, Puente de los Diecisiete Arcos, China",
+      "ja-JP": "冬至の夕日に輝く橋. 冬至の十七孔橋、中国",
+      "zh-CN": "七孔桥，昆明湖，颐和园，北京，中国",
+      "en-IN": "Golden light on the longest night. Winter solstice, Seventeen-Arch Bridge, China"
+    },
+    "copyrights": {
+      "en-US": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)",
+      "en-GB": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)",
+      "en-CA": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)",
+      "de-DE": "Die Siebzehn-Bogen-Brücke über den Kunming-See im Sommerpalast von Peking, China (© bingdian/Getty Images)",
+      "fr-FR": "Le pont aux Dix-sept arches, Palais d’été de Beijing, Chine  (© bingdian/Getty Images)",
+      "it-IT": "Ponte dei Diciassette Archi, lago Kunming, Palazzo d’Estate di Pechino, Cina (© bingdian/Getty Images)",
+      "es-ES": "El Puente de los Diecisiete Arcos sobre el lago Kunming, en el Palacio de Verano de Pekín, China (© bingdian/Getty Images)",
+      "ja-JP": "北京の頤和園にある昆明湖に架かる十七孔橋、中国 (© bingdian/Getty Images)",
+      "zh-CN": "七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)",
+      "en-IN": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)"
+    },
+    "descs": {
+      "en-US": "Built in 1750 during the Qing dynasty, the Seventeen-Arch Bridge in Beijing Summer Palace connects popular tourist site Nanhu Island to the eastern shore of Kunming Lake and features 17 arches carved from gray-green granite. Hundreds of white marble posts across the 150-meter-long bridge are decorated with stone lions. Some appear to be on patrol; others seem to be playing a game of hide-and-seek—but all were built as protective symbols to ward off evil spirits. The bridge is famous for the \"Golden Light Through the Arches\" winter sunset phenomenon, visible from November to January, with the peak viewing period around the winter solstice. The setting sun aligns with the bridge, sending golden light through its arches and creating the luminous effect seen in today's image.",
+      "en-GB": "Built in 1750 during the Qing dynasty, the Seventeen-Arch Bridge in Beijing's Summer Palace links Nanhu Island, a popular visitor attraction, with the eastern shore of Kunming Lake. It features 17 arches carved from grey-green granite. Hundreds of white marble pillars line the 150-metre-long bridge, decorated with stone lions. Some appear to be on patrol; others seem to be playing a game of hide-and-seek. All were intended to ward off evil spirits. The bridge is famous for a winter sunset phenomenon known as \"Golden Light Through the Arches\", visible from November to January, with the best viewing period around the winter solstice. As the setting sun aligns with the bridge, golden light streams through its arches, creating the luminous effect seen in today's image.",
+      "en-CA": "Built in 1750 during the Qing dynasty, the Seventeen-Arch Bridge in Beijing's Summer Palace connects the popular tourist site of Nanhu Island to the eastern shore of Kunming Lake and features 17 arches carved from grey-green granite. Hundreds of white marble posts along the 150-metre-long bridge are decorated with stone lions. Some appear to be on patrol, while others seem to be playing a game of hide-and-seek, but all were built as protective symbols to ward off evil spirits. The bridge is famous for the \"Golden Light Through the Arches\" winter sunset phenomenon, visible from November to January, with the peak viewing period around the winter solstice. The setting sun aligns with the bridge, sending golden light through its arches and creating the luminous effect seen in today's image.",
+      "de-DE": "Die 1750 während der Qing-Dynastie erbaute Siebzehn-Bogen-Brücke im Sommerpalast von Peking verbindet die Nanhu-Insel, eine beliebte Touristenattraktion, mit dem Ostufer des Kunming-Sees und verfügt über 17 aus graugrünem Granit gemeißelte Bögen. Hunderte von weißen Marmorpfeilern entlang der 150 Meter langen Brücke sind mit Steinlöwen verziert. Manche sehen aus, als würden sie Wache halten, andere scheinen Verstecken zu spielen – doch alle sollten als Schutzsymbole böse Geister abwehren. Die Brücke ist berühmt für das Winterphänomen „Goldenes Licht durch die Bögen“, das man am besten um die Wintersonnenwende herum beobachten kann. Das Licht der untergehenden Sonne bringt die Brückenbögen zum Leuchten und erzeugt so den besonderen Effekt, der auf dem heutigen Bild zu sehen ist.",
+      "fr-FR": "Construit en 1750 sous la dynastie Qing, le pont aux Dix-sept arches du Palais d’été de Beijing relie l’île de Nanhu, site touristique très prisé, à la rive est du lac Kunming. Les piliers en marbre blanc répartis le long du pont sont ornés de lions de pierre. Certains semblent monter la garde tandis que d’autres semblent jouer à cache-cache, mais tous ont été érigés comme symboles protecteurs destinés à éloigner les mauvais esprits.",
+      "es-ES": "Construido en 1750 durante la dinastía Qing, el Puente de los Diecisiete Arcos del Palacio de Verano de Pekín conecta la isla de Nanhu, un popular atractivo turístico, con la orilla oriental del lago Kunming y presenta 17 arcos tallados en granito gris verdoso. Cientos de postes de mármol blanco a lo largo de los 150 metros del puente están decorados con leones de piedra. Algunos parecen estar de patrulla y otros, jugar al escondite, pero todos se construyeron como símbolos protectores para ahuyentar a los malos espíritus.",
+      "ja-JP": "冬至の夕日に輝く橋. 北京の頤和園にある昆明湖に架かる十七孔橋、中国. 北京の頤和園にある十七孔橋は、清の時代の1750年に造られた、昆明湖に架かる美しい石橋です。全長約150mの橋には17のアーチがあり、欄干にはたくさんの石造りの獅子が並んでいます。獅子たちは魔よけの意味を持ち、それぞれ違った表情や姿を見せています。冬至のころには、夕日が橋のアーチを通り抜け、内側を黄金色に照らす「金光穿洞」という現象が見られます。",
+      "en-IN": "Built in 1750 during the Qing dynasty, the Seventeen-Arch Bridge in Beijing Summer Palace connects popular tourist site Nanhu Island to the eastern shore of Kunming Lake and features 17 arches carved from grey-green granite. Hundreds of white marble posts across the 150-metre-long bridge are decorated with stone lions. Some appear to be on patrol; others seem to be playing a game of hide-and-seek – but all were built as protective symbols to ward off evil spirits. The bridge is famous for the 'Golden Light Through the Arches' winter sunset phenomenon, visible from November to January, with the peak viewing period around the winter solstice. The setting sun aligns with the bridge, sending golden light through its arches and creating the luminous effect seen in today's image.",
+      "it-IT": "Costruito nel 1750 durante la dinastia Qing, il Ponte dei Diciassette Archi, nel Palazzo d'Estate di Pechino, collega l'isola di Nanhu alla sponda orientale del lago Kunming. Lungo i suoi 150 metri, centinaia di leoni scolpiti nella pietra proteggono simbolicamente il luogo dagli spiriti maligni. Tra novembre e gennaio, il ponte regala ad ogni tramonto uno spettacolo suggestivo, particolarmente intenso nel giorno del solstizio d'inverno: i raggi del sole attraversano perfettamente le arcate, illuminandole di riflessi dorati e creando lo straordinario effetto luminoso immortalato nell'immagine di oggi.",
+      "zh-CN": "北京颐和园的十七孔桥建于清朝的1750年，连接热门旅游景点南湖岛与昆明湖东岸，桥上有17个由灰绿色花岗岩雕砌而成的桥孔。这座长150米的桥上，数百根汉白玉栏柱饰有石狮。有些石狮仿佛正在巡逻，另一些似乎在玩捉迷藏，但它们都是为驱邪而建造的守护象征。十七孔桥以冬季日落时的“金光穿洞”景象闻名，这一景象在11月至次年1月可见，冬至前后是最佳观赏期。夕阳与桥身连成一线，金色阳光穿过桥孔，形成了今天图片中所见的璀璨景象。"
+    },
+    "quickFacts": {
+      "zh-CN": "北京颐和园内坐落着十七孔桥；颐和园于1998年被列入联合国教科文组织《世界遗产名录》。"
+    },
+    "captions": {
+      "en-US": "Winter solstice, Seventeen-Arch Bridge, China",
+      "en-GB": "Winter solstice, Seventeen-Arch Bridge, China",
+      "en-CA": "Winter solstice, Seventeen-Arch Bridge, China",
+      "de-DE": "Wintersonnenwende, Siebzehn-Bogen-Brücke, China",
+      "fr-FR": "Solstice d’hiver, Pont aux Dix-sept arches, Chine",
+      "it-IT": "",
+      "es-ES": "Solsticio de invierno, Puente de los Diecisiete Arcos, China",
+      "ja-JP": "冬至の十七孔橋、中国",
+      "zh-CN": "",
+      "en-IN": "Winter solstice, Seventeen-Arch Bridge, China"
+    },
+    "copyrightlinks": {
+      "en-US": "https://www.bing.com/search?q=winter+solstice&form=hpcapt&filters=HpDate%3a%2220261221_0800%22",
+      "en-GB": "https://www.bing.com/search?q=winter+solstice&form=hpcapt&filters=HpDate%3a%2220261221_0000%22",
+      "en-CA": "https://www.bing.com/search?q=winter+solstice&form=hpcapt&filters=HpDate%3a%2220261221_0500%22",
+      "de-DE": "https://www.bing.com/search?q=Wintersonnenwende&form=hpcapt&filters=HpDate%3a%2220261220_2300%22",
+      "fr-FR": "https://www.bing.com/search?q=solstice+d%27hiver&form=hpcapt&filters=HpDate%3a%2220261220_2300%22",
+      "it-IT": "https://www.bing.com/search?q=solstizio+d%e2%80%99inverno&form=hpcapt",
+      "es-ES": "https://www.bing.com/search?q=solsticio+de+invierno&form=hpcapt&filters=HpDate%3a%2220261220_2300%22",
+      "ja-JP": "https://www.bing.com/search?q=%e5%86%ac%e8%87%b3&form=hpcapt&filters=HpDate%3a%2220261220_1500%22",
+      "zh-CN": "https://www.bing.com/search?q=%e5%86%ac%e8%87%b3&form=hpcapt&mkt=zh-cn",
+      "en-IN": "https://www.bing.com/search?q=winter+solstice&form=hpcapt&filters=HpDate%3a%2220261220_1830%22"
+    },
+    "urlbases": {
+      "en-US": "/th?id=OHR.KunmingSolstice_EN-US5747347508",
+      "en-GB": "/th?id=OHR.KunmingSolstice_EN-GB2331509568",
+      "en-CA": "/th?id=OHR.KunmingSolstice_EN-CA4958077309",
+      "de-DE": "/th?id=OHR.KunmingSolstice_DE-DE8836702387",
+      "fr-FR": "/th?id=OHR.KunmingSolstice_FR-FR8827147750",
+      "it-IT": "/th?id=OHR.KunmingSolstice_IT-IT5904753780",
+      "es-ES": "/th?id=OHR.KunmingSolstice_ES-ES8835328013",
+      "ja-JP": "/th?id=OHR.KunmingSolstice_JA-JP6531087765",
+      "zh-CN": "/th?id=OHR.KunmingSolstice_ZH-CN2654615633",
+      "en-IN": "/th?id=OHR.KunmingSolstice_EN-IN3836668185"
+    }
+  },
   "Hamnoy": {
     "name": "Hamnoy",
     "urlbase": "/th?id=OHR.Hamnoy_EN-US3177203529",
@@ -791,7 +924,7 @@
       "es-ES": "Resplandor en la Selva Negra. Mercadillo navideño en el desfiladero de Ravenna, Alemania",
       "pt-BR": "Até a floresta entrou no Natal",
       "ja-JP": "光に包まれる黒い森. ドイツのラヴェンナ渓谷にあるクリスマスマーケット",
-      "zh-CN": "圣诞集市，拉芬纳峡谷，黑森林，德国",
+      "zh-CN": "黑森林中的璀璨灯火",
       "en-IN": "Aglow in the Black Forest. Christmas market in Germany's Ravenna Gorge"
     },
     "copyrights": {
@@ -1767,56 +1900,6 @@
         "code": "en-US",
         "name": "US",
         "flag": "us"
-      },
-      {
-        "code": "en-GB",
-        "name": "UK",
-        "flag": "gb"
-      },
-      {
-        "code": "en-CA",
-        "name": "CA",
-        "flag": "ca"
-      },
-      {
-        "code": "de-DE",
-        "name": "DE",
-        "flag": "de"
-      },
-      {
-        "code": "fr-FR",
-        "name": "FR",
-        "flag": "fr"
-      },
-      {
-        "code": "it-IT",
-        "name": "IT",
-        "flag": "it"
-      },
-      {
-        "code": "es-ES",
-        "name": "ES",
-        "flag": "es"
-      },
-      {
-        "code": "pt-BR",
-        "name": "BR",
-        "flag": "br"
-      },
-      {
-        "code": "ja-JP",
-        "name": "JP",
-        "flag": "jp"
-      },
-      {
-        "code": "zh-CN",
-        "name": "CN",
-        "flag": "cn"
-      },
-      {
-        "code": "en-IN",
-        "name": "IN",
-        "flag": "in"
       }
     ],
     "titles": {
@@ -1862,87 +1945,30 @@
       "zh-CN": "在芬兰拉普兰，从统计数据来看，北极光活动在秋季和春季最活跃，尤其是在春分和秋分前后。"
     },
     "captions": {
-      "en-US": "Northern Lights, Levi, Lapland, Finland",
-      "en-GB": "Levi, Lapland, Finland",
-      "en-CA": "Levi, Lapland, Finland",
-      "de-DE": "Nordlichter, Lappland, Finnland",
-      "fr-FR": "Aurores boréales à Levi, Finlande",
-      "it-IT": "",
-      "es-ES": "Levi, Laponia, Finlandia",
-      "pt-BR": "",
-      "ja-JP": "オーロラに照らされた雪の森、レヴィ、フィンランド",
-      "zh-CN": "",
-      "en-IN": "Levi, Lapland, Finland"
+      "en-US": "Northern Lights, Levi, Lapland, Finland"
     },
     "copyrightlinks": {
-      "en-US": "https://www.bing.com/search?q=Lapland+Finland&form=hpcapt&filters=HpDate%3a%2220261208_0800%22",
-      "en-GB": "https://www.bing.com/search?q=Finnish+Lapland&form=hpcapt&filters=HpDate%3a%2220261208_0000%22",
-      "en-CA": "https://www.bing.com/search?q=Levi+Lapland+Finland&form=hpcapt&filters=HpDate%3a%2220261208_0500%22",
-      "de-DE": "https://www.bing.com/search?q=Nordlichter&form=hpcapt&filters=HpDate%3a%2220261207_2300%22",
-      "fr-FR": "https://www.bing.com/search?q=aurore+polaire&form=hpcapt&filters=HpDate%3a%2220261207_2300%22",
-      "it-IT": "https://www.bing.com/search?q=foresta+alberi+aurora+boreale&form=hpcapt",
-      "es-ES": "https://www.bing.com/search?q=Levi+Laponia+Finlandia&form=hpcapt&filters=HpDate%3a%2220261207_2300%22",
-      "pt-BR": "https://www.bing.com/search?q=Auroras+boreais&form=hpcapt&mkt=pt-br",
-      "ja-JP": "https://www.bing.com/search?q=%e3%83%ac%e3%83%b4%e3%82%a3+%e3%83%a9%e3%83%83%e3%83%97%e3%83%a9%e3%83%b3%e3%83%89+%e3%82%aa%e3%83%bc%e3%83%ad%e3%83%a9&form=hpcapt&filters=HpDate%3a%2220261207_1500%22",
-      "zh-CN": "https://www.bing.com/search?q=%e5%9c%a3%e8%af%9e%e6%a0%91&form=hpcapt&mkt=zh-cn",
-      "en-IN": "https://www.bing.com/search?q=Finnish+Lapland&form=hpcapt&filters=HpDate%3a%2220261207_1830%22"
+      "en-US": "https://www.bing.com/search?q=Lapland+Finland&form=hpcapt&filters=HpDate%3a%2220261208_0800%22"
     },
     "urlbases": {
-      "en-US": "/th?id=OHR.LaplandTree_EN-US7910101091",
-      "en-GB": "/th?id=OHR.LaplandTree_EN-GB5104604888",
-      "en-CA": "/th?id=OHR.LaplandTree_EN-CA6249778300",
-      "de-DE": "/th?id=OHR.LaplandTree_DE-DE5492760380",
-      "fr-FR": "/th?id=OHR.LaplandTree_FR-FR7446657806",
-      "it-IT": "/th?id=OHR.LaplandTree_IT-IT4171627670",
-      "es-ES": "/th?id=OHR.LaplandTree_ES-ES9019504366",
-      "pt-BR": "/th?id=OHR.LaplandTree_PT-BR1548350422",
-      "ja-JP": "/th?id=OHR.LaplandTree_JA-JP1536765917",
-      "zh-CN": "/th?id=OHR.LaplandTree_ZH-CN4766952241",
-      "en-IN": "/th?id=OHR.LaplandTree_EN-IN9575865841"
+      "en-US": "/th?id=OHR.LaplandTree_EN-US7910101091"
     }
   },
-  "PearlHarborFlag": {
-    "name": "PearlHarborFlag",
-    "urlbase": "/th?id=OHR.PearlHarborFlag_EN-US7679981157",
-    "date": "20261207",
-    "dateFormatted": "December 07, 2026",
-    "markets": [
-      {
-        "code": "en-US",
-        "name": "US",
-        "flag": "us"
-      }
-    ],
-    "titles": {
-      "en-US": "A day of infamy. Pearl Harbor Day"
-    },
-    "copyrights": {
-      "en-US": "American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)"
-    },
-    "descs": {
-      "en-US": "Each December 7, National Pearl Harbor Remembrance Day honors the 2,403 service members and civilians killed during the 1941 surprise attack on Pearl Harbor. A pivotal event that led the United States into World War II, President Franklin D. Roosevelt described it as “a date which will live in infamy,\" emphasizing the shock, betrayal, and historical significance of the event. Established by Congress in 1994, Pearl Harbor Day preserves the memory of a moment that changed US history forever."
-    },
-    "quickFacts": {},
-    "captions": {
-      "en-US": "Pearl Harbor Day"
-    },
-    "copyrightlinks": {
-      "en-US": "https://www.bing.com/search?q=Pearl+Harbor+Day&form=hpcapt&filters=HpDate%3a%2220261207_0800%22"
-    },
-    "urlbases": {
-      "en-US": "/th?id=OHR.PearlHarborFlag_EN-US7679981157"
-    }
-  },
-  "KunmingSolstice": {
-    "name": "KunmingSolstice",
-    "urlbase": "/th?id=OHR.KunmingSolstice_EN-GB2331509568",
-    "date": "20261221",
-    "dateFormatted": "December 21, 2026",
+  "HolidayNeddick": {
+    "name": "HolidayNeddick",
+    "urlbase": "/th?id=OHR.HolidayNeddick_EN-GB3925885170",
+    "date": "20261222",
+    "dateFormatted": "December 22, 2026",
     "markets": [
       {
         "code": "en-GB",
         "name": "UK",
         "flag": "gb"
+      },
+      {
+        "code": "en-CA",
+        "name": "CA",
+        "flag": "ca"
       },
       {
         "code": "de-DE",
@@ -1965,6 +1991,11 @@
         "flag": "es"
       },
       {
+        "code": "pt-BR",
+        "name": "BR",
+        "flag": "br"
+      },
+      {
         "code": "ja-JP",
         "name": "JP",
         "flag": "jp"
@@ -1976,139 +2007,74 @@
       }
     ],
     "titles": {
-      "en-GB": "Golden light on the longest night. Winter solstice, Seventeen-Arch Bridge, China",
-      "de-DE": "Goldenes Licht in der längsten Nacht. Wintersonnenwende, Siebzehn-Bogen-Brücke, China",
-      "fr-FR": "Lumière dorée sous les arches. Solstice d’hiver, Pont aux Dix-sept arches, Chine",
-      "it-IT": "Luci nella notte più lunga",
-      "es-ES": "Luz dorada en la noche más larga. Solsticio de invierno, Puente de los Diecisiete Arcos, China",
-      "ja-JP": "冬至の夕日に輝く橋. 冬至の十七孔橋、中国",
-      "en-IN": "Golden light on the longest night. Winter solstice, Seventeen-Arch Bridge, China",
-      "en-US": "Golden light on the longest night. The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China",
-      "en-CA": "Golden light on the longest night. The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China",
-      "zh-CN": "七孔桥，昆明湖，颐和园，北京，中国"
+      "en-GB": "A nub of festive magic. Festive lights on Nubble Light, York, Maine, USA",
+      "en-CA": "A nub of holiday magic. Holiday lights on Nubble Light, York, Maine",
+      "de-DE": "Licht im Dunkel. Weihnachtsbeleuchtung am Nubble-Leuchtturm, Maine",
+      "fr-FR": "Cap sur la lumière. Illuminations du phare de Cape Neddick, York, Maine",
+      "it-IT": "Il faro che illumina le feste",
+      "es-ES": "Un toque de magia navideña. Luces navideñas en el faro Nubble, York, Maine",
+      "pt-BR": "Até o farol entrou no clima",
+      "ja-JP": "灯台を彩るクリスマスの光. イルミネーションに彩られたナブル灯台、ヨーク、メイン州",
+      "en-IN": "A nub of festive magic. Cape Neddick Light in York, Maine, USA",
+      "en-US": "A nub of holiday magic. Holiday lights on Cape Neddick Light in York, Maine"
     },
     "copyrights": {
-      "en-GB": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)",
-      "de-DE": "Die Siebzehn-Bogen-Brücke über den Kunming-See im Sommerpalast von Peking, China (© bingdian/Getty Images)",
-      "fr-FR": "Le pont aux Dix-sept arches, Palais d’été de Beijing, Chine  (© bingdian/Getty Images)",
-      "it-IT": "Ponte dei Diciassette Archi, lago Kunming, Palazzo d’Estate di Pechino, Cina (© bingdian/Getty Images)",
-      "es-ES": "El Puente de los Diecisiete Arcos sobre el lago Kunming, en el Palacio de Verano de Pekín, China (© bingdian/Getty Images)",
-      "ja-JP": "北京の頤和園にある昆明湖に架かる十七孔橋、中国 (© bingdian/Getty Images)",
-      "en-IN": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)",
-      "en-US": "© bingdian/Getty Images",
-      "en-CA": "© bingdian/Getty Images",
-      "zh-CN": "© bingdian/Getty Images"
+      "en-GB": "Festive lights on Cape Neddick Light in York, Maine, USA (© DenisTangneyJr/Getty Images)",
+      "en-CA": "Holiday lights on Cape Neddick Light in York, Maine, USA (© DenisTangneyJr/Getty Images)",
+      "de-DE": "Weihnachtsbeleuchtung am Leuchtturm von Cape Neddick in York, Maine, USA (© DenisTangneyJr/Getty Images)",
+      "fr-FR": "Phare de Cape Neddick illuminé, York, Maine, États-Unis (© DenisTangneyJr/Getty Images)",
+      "it-IT": "Luci di Natale sul faro di Cape Neddick, York, Maine, USA (© DenisTangneyJr/Getty Images)",
+      "es-ES": "Luces navideñas en el faro de Cape Neddick, en York, Maine, EE. UU. (© DenisTangneyJr/Getty Images)",
+      "pt-BR": "Luzes festivas no farol Cape Neddick, em York, Maine, EUA (© DenisTangneyJr/Getty Images)",
+      "ja-JP": ": クリスマスのイルミネーションに彩られたケープ・ネディック灯台、ヨーク、メイン州、アメリカ (© DenisTangneyJr/Getty Images)",
+      "en-IN": "Holiday lights on Cape Neddick Light in York, Maine, USA (© DenisTangneyJr/Getty Images)",
+      "en-US": "© DenisTangneyJr/Getty Images"
     },
     "descs": {
-      "en-GB": "Built in 1750 during the Qing dynasty, the Seventeen-Arch Bridge in Beijing's Summer Palace links Nanhu Island, a popular visitor attraction, with the eastern shore of Kunming Lake. It features 17 arches carved from grey-green granite. Hundreds of white marble pillars line the 150-metre-long bridge, decorated with stone lions. Some appear to be on patrol; others seem to be playing a game of hide-and-seek. All were intended to ward off evil spirits. The bridge is famous for a winter sunset phenomenon known as \"Golden Light Through the Arches\", visible from November to January, with the best viewing period around the winter solstice. As the setting sun aligns with the bridge, golden light streams through its arches, creating the luminous effect seen in today's image.",
-      "de-DE": "Die 1750 während der Qing-Dynastie erbaute Siebzehn-Bogen-Brücke im Sommerpalast von Peking verbindet die Nanhu-Insel, eine beliebte Touristenattraktion, mit dem Ostufer des Kunming-Sees und verfügt über 17 aus graugrünem Granit gemeißelte Bögen. Hunderte von weißen Marmorpfeilern entlang der 150 Meter langen Brücke sind mit Steinlöwen verziert. Manche sehen aus, als würden sie Wache halten, andere scheinen Verstecken zu spielen – doch alle sollten als Schutzsymbole böse Geister abwehren. Die Brücke ist berühmt für das Winterphänomen „Goldenes Licht durch die Bögen“, das man am besten um die Wintersonnenwende herum beobachten kann. Das Licht der untergehenden Sonne bringt die Brückenbögen zum Leuchten und erzeugt so den besonderen Effekt, der auf dem heutigen Bild zu sehen ist.",
-      "fr-FR": "Construit en 1750 sous la dynastie Qing, le pont aux Dix-sept arches du Palais d’été de Beijing relie l’île de Nanhu, site touristique très prisé, à la rive est du lac Kunming. Les piliers en marbre blanc répartis le long du pont sont ornés de lions de pierre. Certains semblent monter la garde tandis que d’autres semblent jouer à cache-cache, mais tous ont été érigés comme symboles protecteurs destinés à éloigner les mauvais esprits.",
-      "es-ES": "Construido en 1750 durante la dinastía Qing, el Puente de los Diecisiete Arcos del Palacio de Verano de Pekín conecta la isla de Nanhu, un popular atractivo turístico, con la orilla oriental del lago Kunming y presenta 17 arcos tallados en granito gris verdoso. Cientos de postes de mármol blanco a lo largo de los 150 metros del puente están decorados con leones de piedra. Algunos parecen estar de patrulla y otros, jugar al escondite, pero todos se construyeron como símbolos protectores para ahuyentar a los malos espíritus.",
-      "ja-JP": "冬至の夕日に輝く橋. 北京の頤和園にある昆明湖に架かる十七孔橋、中国. 北京の頤和園にある十七孔橋は、清の時代の1750年に造られた、昆明湖に架かる美しい石橋です。全長約150mの橋には17のアーチがあり、欄干にはたくさんの石造りの獅子が並んでいます。獅子たちは魔よけの意味を持ち、それぞれ違った表情や姿を見せています。冬至のころには、夕日が橋のアーチを通り抜け、内側を黄金色に照らす「金光穿洞」という現象が見られます。",
-      "en-IN": "Built in 1750 during the Qing dynasty, the Seventeen-Arch Bridge in Beijing Summer Palace connects popular tourist site Nanhu Island to the eastern shore of Kunming Lake and features 17 arches carved from grey-green granite. Hundreds of white marble posts across the 150-metre-long bridge are decorated with stone lions. Some appear to be on patrol; others seem to be playing a game of hide-and-seek – but all were built as protective symbols to ward off evil spirits. The bridge is famous for the 'Golden Light Through the Arches' winter sunset phenomenon, visible from November to January, with the peak viewing period around the winter solstice. The setting sun aligns with the bridge, sending golden light through its arches and creating the luminous effect seen in today's image.",
-      "en-US": "Built in 1750 during the Qing dynasty, the Seventeen-Arch Bridge in Beijing Summer Palace connects popular tourist site Nanhu Island to the eastern shore of Kunming Lake and features 17 arches carved from gray-green granite. Hundreds of white marble posts across the 150-meter-long bridge are decorated with stone lions. Some appear to be on patrol; others seem to be playing a game of hide-and-seek—but all were built as protective symbols to ward off evil spirits. The bridge is famous for the \"Golden Light Through the Arches\" winter sunset phenomenon, visible from November to January, with the peak viewing period around the winter solstice. The setting sun aligns with the bridge, sending golden light through its arches and creating the luminous effect seen in today's image.",
-      "en-CA": "Built in 1750 during the Qing dynasty, the Seventeen-Arch Bridge in Beijing's Summer Palace connects the popular tourist site of Nanhu Island to the eastern shore of Kunming Lake and features 17 arches carved from grey-green granite. Hundreds of white marble posts along the 150-metre-long bridge are decorated with stone lions. Some appear to be on patrol, while others seem to be playing a game of hide-and-seek, but all were built as protective symbols to ward off evil spirits. The bridge is famous for the \"Golden Light Through the Arches\" winter sunset phenomenon, visible from November to January, with the peak viewing period around the winter solstice. The setting sun aligns with the bridge, sending golden light through its arches and creating the luminous effect seen in today's image.",
-      "it-IT": "Costruito nel 1750 durante la dinastia Qing, il Ponte dei Diciassette Archi, nel Palazzo d'Estate di Pechino, collega l'isola di Nanhu alla sponda orientale del lago Kunming. Lungo i suoi 150 metri, centinaia di leoni scolpiti nella pietra proteggono simbolicamente il luogo dagli spiriti maligni. Tra novembre e gennaio, il ponte regala ad ogni tramonto uno spettacolo suggestivo, particolarmente intenso nel giorno del solstizio d'inverno: i raggi del sole attraversano perfettamente le arcate, illuminandole di riflessi dorati e creando lo straordinario effetto luminoso immortalato nell'immagine di oggi.",
-      "zh-CN": "北京颐和园的十七孔桥建于清朝的1750年，连接热门旅游景点南湖岛与昆明湖东岸，桥上有17个由灰绿色花岗岩雕砌而成的桥孔。这座长150米的桥上，数百根汉白玉栏柱饰有石狮。有些石狮仿佛正在巡逻，另一些似乎在玩捉迷藏，但它们都是为驱邪而建造的守护象征。十七孔桥以冬季日落时的“金光穿洞”景象闻名，这一景象在11月至次年1月可见，冬至前后是最佳观赏期。夕阳与桥身连成一线，金色阳光穿过桥孔，形成了今天图片中所见的璀璨景象。"
+      "en-GB": "Cape Neddick Light shines a little brighter during December in today's image, with festive lights tracing the lighthouse and keeper's house above Maine's snowy coastline. Better known as Nubble Light or simply the Nubble, the lighthouse – one of 65 in the state – was built on this rocky granite outcrop just off the coast from York and has guided sailors along the coast since 1879. While the lighthouse and grounds aren't currently open to the public, the Nubble continues to shine over the Atlantic today. Each Christmas, thousands of twinkling lights transform the beloved landmark into a scene worthy of a greetings card.",
+      "en-CA": "Cape Neddick Light shines a little brighter for the holidays in today's image, with festive lights tracing the lighthouse and keeper's house above Maine's snowy coastline. Better known as Nubble Light or the Nubble, the lighthouse, one of 65 across the state, was built on this rocky granite \"nub\" of an island just offshore from York and has guided sailors along the coast since 1879. While the lighthouse and grounds aren't currently open to the public, the Nubble continues to shine over the Atlantic today, and each holiday season, thousands of twinkling lights transform the beloved landmark into a scene fit for a holiday card.",
+      "de-DE": "Auf dem heutigen Bild strahlt der Leuchtturm von Cape Neddick in der Weihnachtszeit besonders hell, denn festliche Lichter schmücken ihn und das Haus des Leuchtturmwärters über der verschneiten Küste von Maine. Der Leuchtturm ist einer von insgesamt 65 im gesamten Bundesstaat und wurde auf der Felseninsel Nubble vor der Küste von York errichtet, wo er seit 1879 Seefahrern dabei hilft, sicher durch die Gewässer zu navigieren. Auch wenn er derzeit nicht für die Öffentlichkeit zugänglich ist, strahlt sein Lichtkegel auch heute noch über den Atlantik und jedes Jahr zur Weihnachtszeit verwandeln Tausende funkelnder Lichter das beliebte Wahrzeichen in eine Szene, die wie das perfekte Motiv für eine Weihnachtskarte aussieht.",
+      "fr-FR": "Le phare de Cape Neddick brille d'un éclat particulier durant les fêtes : les lumières de Noël soulignent les contours du phare et de la maison du gardien, au-dessus du littoral enneigé du Maine. Plus connu aux États-Unis sous le nom de « Nubble » ou « Petite bosse », ce phare est l’un des 65 que compte l’État. Il a été construit en 1879 sur un îlot rocheux situé au large de York pour guider les marins le long de la côte. Bien que le phare et ses environs ne soient actuellement pas ouverts au public, le Nubble continue de briller sur l’Atlantique. Ces milliers de lumières scintillantes dans la nuit transforment ce monument très apprécié en un décor digne d’une carte de vœux.",
+      "es-ES": "El faro de Cape Neddick brilla un poco más durante las fiestas en la imagen de hoy, con luces festivas que recorren el faro y la casa del farero sobre la costa nevada de Maine. Más conocido como Nubble Light o el Nubble, el faro —uno de los 65 del estado— se construyó sobre este rocoso «nub» (peñasco) de granito, una isla situada frente a York, y guía a los marineros por la costa desde 1879. Aunque el faro y sus terrenos no están abiertos actualmente al público, el Nubble sigue brillando sobre el Atlántico y, cada temporada navideña, miles de luces centelleantes transforman este querido monumento en una estampa digna de una felicitación navideña.",
+      "ja-JP": "アメリカのメイン州ヨークにあるケープ・ネディック灯台は、クリスマスの季節になると、色とりどりのイルミネーションに包まれます。「ナブル灯台」の愛称でも知られ、1879年から大西洋沿岸を行き交う船の安全を見守ってきました。灯台が建つのは、海岸から少し離れた小さな岩の島です。現在も灯台として使われていますが、一般公開はされていません。冬になると灯台や灯台守の家が無数の光で飾られ、まるでクリスマスカードのような景色が広がります。",
+      "en-IN": "Cape Neddick Light shines a little brighter for Christmas in today's image, with festive lights tracing the lighthouse and keeper's house above Maine's snowy coastline. Better known as Nubble Light or the Nubble, the lighthouse – one of 65 across the state – was built on this rocky granite 'nub' of an island just offshore from York and has guided sailors along the coast since 1879. While the lighthouse and grounds aren't currently open to the public, the Nubble continues to shine over the Atlantic today, and each festive season, thousands of twinkling lights transform the beloved landmark into a scene fit for a Christmas card.",
+      "en-US": "Cape Neddick Light shines a little brighter for the holidays in today's image, with festive lights tracing the lighthouse and keeper's house above Maine's snowy coastline. Better known as Nubble Light or the Nubble, the lighthouse—one of 65 across the state—was built on this rocky granite \"nub\" of an island just offshore from York and has guided sailors along the coast since 1879. While the lighthouse and grounds aren't currently open to the public, the Nubble continues to shine over the Atlantic today, and each holiday season, thousands of twinkling lights transform the beloved landmark into a scene fit for a holiday card.",
+      "it-IT": "Sulla costa innevata del Maine, il faro di Cape Neddick risplende di magia natalizia, con la torre e la casa del guardiano illuminate per le feste. Costruito su un isolotto roccioso al largo di York e conosciuto anche come \"Nubble Light\", è dal 1879 uno dei 65 fari dello Stato a guidare i naviganti lungo la costa atlantica. Ogni anno, durante le festività, migliaia di luci scintillanti trasformano questo amato simbolo del Maine, inaccessibile al pubblico, in un suggestivo scenario natalizio da cartolina.",
+      "pt-BR": "Na imagem de hoje, o Cape Neddick Light brilha ainda mais durante as festas de fim de ano, com luzes decorativas contornando o farol e a casa do faroleiro acima da costa nevada do Maine. Mais conhecido como Nubble Light, ou simplesmente Nubble, o farol — um dos 65 existentes no estado — foi construído sobre uma pequena ilha rochosa de granito próxima à costa de York e orienta navegadores ao longo do litoral desde 1879. Embora o farol e seus arredores não estejam atualmente abertos ao público, o Nubble continua brilhando sobre o Atlântico. A cada temporada de festas, milhares de luzes cintilantes transformam esse marco tão querido em uma cena digna de cartão de Natal."
     },
-    "quickFacts": {
-      "zh-CN": "北京颐和园内坐落着十七孔桥；颐和园于1998年被列入联合国教科文组织《世界遗产名录》。"
-    },
+    "quickFacts": {},
     "captions": {
-      "en-GB": "Winter solstice, Seventeen-Arch Bridge, China",
-      "de-DE": "Wintersonnenwende, Siebzehn-Bogen-Brücke, China",
-      "fr-FR": "Solstice d’hiver, Pont aux Dix-sept arches, Chine",
+      "en-GB": "Festive lights on Nubble Light, York, Maine, USA",
+      "en-CA": "Holiday lights on Nubble Light, York, Maine",
+      "de-DE": "Weihnachtsbeleuchtung am Nubble-Leuchtturm, Maine",
+      "fr-FR": "Illuminations du phare de Cape Neddick, York, Maine",
       "it-IT": "",
-      "es-ES": "Solsticio de invierno, Puente de los Diecisiete Arcos, China",
-      "ja-JP": "冬至の十七孔橋、中国",
-      "en-IN": "Winter solstice, Seventeen-Arch Bridge, China"
+      "es-ES": "Luces navideñas en el faro Nubble, York, Maine",
+      "pt-BR": "",
+      "ja-JP": "イルミネーションに彩られたナブル灯台、ヨーク、メイン州",
+      "en-IN": "Cape Neddick Light in York, Maine, USA"
     },
     "copyrightlinks": {
-      "en-GB": "https://www.bing.com/search?q=winter+solstice&form=hpcapt&filters=HpDate%3a%2220261221_0000%22",
-      "de-DE": "https://www.bing.com/search?q=Wintersonnenwende&form=hpcapt&filters=HpDate%3a%2220261220_2300%22",
-      "fr-FR": "https://www.bing.com/search?q=solstice+d%27hiver&form=hpcapt&filters=HpDate%3a%2220261220_2300%22",
-      "it-IT": "https://www.bing.com/search?q=solstizio+d%e2%80%99inverno&form=hpcapt",
-      "es-ES": "https://www.bing.com/search?q=solsticio+de+invierno&form=hpcapt&filters=HpDate%3a%2220261220_2300%22",
-      "ja-JP": "https://www.bing.com/search?q=%e5%86%ac%e8%87%b3&form=hpcapt&filters=HpDate%3a%2220261220_1500%22",
-      "en-IN": "https://www.bing.com/search?q=winter+solstice&form=hpcapt&filters=HpDate%3a%2220261220_1830%22"
+      "en-GB": "https://www.bing.com/search?q=nubble+lighthouse+maine&form=hpcapt&filters=HpDate%3a%2220261222_0000%22",
+      "en-CA": "https://www.bing.com/search?q=nubble+lighthouse+maine&form=hpcapt&filters=HpDate%3a%2220261222_0500%22",
+      "de-DE": "https://www.bing.com/search?q=Nubble+Leuchtturm+Maine&form=hpcapt&filters=HpDate%3a%2220261221_2300%22",
+      "fr-FR": "https://www.bing.com/search?q=Phare+de+Cape+Neddick+Maine&form=hpcapt&filters=HpDate%3a%2220261221_2300%22",
+      "it-IT": "https://www.bing.com/search?q=faro+cape+neddick+maine&form=hpcapt",
+      "es-ES": "https://www.bing.com/search?q=faro+Nubble+Maine&form=hpcapt&filters=HpDate%3a%2220261221_2300%22",
+      "pt-BR": "https://www.bing.com/search?q=Farol+de+Nubble+em+Maine&form=hpcapt&mkt=pt-br",
+      "ja-JP": "https://www.bing.com/search?q=%e3%83%8a%e3%83%96%e3%83%ab%e7%81%af%e5%8f%b0+%e3%83%a1%e3%82%a4%e3%83%b3%e5%b7%9e&form=hpcapt&filters=HpDate%3a%2220261221_1500%22",
+      "en-IN": "https://www.bing.com/search?q=nubble+lighthouse+maine&form=hpcapt&filters=HpDate%3a%2220261221_1830%22"
     },
     "urlbases": {
-      "en-GB": "/th?id=OHR.KunmingSolstice_EN-GB2331509568",
-      "de-DE": "/th?id=OHR.KunmingSolstice_DE-DE8836702387",
-      "fr-FR": "/th?id=OHR.KunmingSolstice_FR-FR8827147750",
-      "it-IT": "/th?id=OHR.KunmingSolstice_IT-IT5904753780",
-      "es-ES": "/th?id=OHR.KunmingSolstice_ES-ES8835328013",
-      "ja-JP": "/th?id=OHR.KunmingSolstice_JA-JP6531087765",
-      "en-IN": "/th?id=OHR.KunmingSolstice_EN-IN3836668185"
-    }
-  },
-  "BNPsunrise": {
-    "name": "BNPsunrise",
-    "urlbase": "/th?id=OHR.BNPsunrise_EN-CA0511521920",
-    "date": "20261207",
-    "dateFormatted": "December 07, 2026",
-    "markets": [
-      {
-        "code": "en-CA",
-        "name": "CA",
-        "flag": "ca"
-      },
-      {
-        "code": "zh-CN",
-        "name": "CN",
-        "flag": "cn"
-      }
-    ],
-    "titles": {
-      "en-CA": "Beauty in Banff. Moraine Lake, Banff National Park",
-      "zh-CN": "梦莲湖，班夫国家公园，加拿大",
-      "en-GB": "Beauty in Banff. Moraine Lake, Banff National Park, Canada",
-      "de-DE": "Strahlende Schönheit. Moraine Lake, Banff-Nationalpark, Kanada",
-      "fr-FR": "Reflet de la beauté. Lac Moraine, Parc national de Banff",
-      "it-IT": "La bellezza di Banff",
-      "es-ES": "Belleza en Banff. Lago Moraine, Parque Nacional Banff, Canadá",
-      "pt-BR": "Banff, para tudo e olha!",
-      "ja-JP": "バンフが誇る絶景. モレーン湖、バンフ国立公園、カナダ",
-      "en-IN": "Beauty in Banff. Moraine Lake, Banff National Park, Canada"
-    },
-    "copyrights": {
-      "en-CA": "Moraine Lake, Banff National Park (© sara_winter/Getty Images)",
-      "zh-CN": "梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)",
-      "en-GB": "Moraine Lake, Banff National Park, Canada (© sara_winter/Getty Images)",
-      "de-DE": "Moraine Lake, Banff-Nationalpark, Kanada (© sara_winter/Getty Images)",
-      "fr-FR": "Lac Moraine, Parc national de Banff, Canada (© sara_winter/Getty Images)",
-      "it-IT": "Lago Moraine, Parco Nazionale Banff, Canada (© sara_winter/Getty Images)",
-      "es-ES": "Lago Moraine, Parque Nacional Banff, Canadá (© sara_winter/Getty Images)",
-      "pt-BR": "Lago Moraine, Parque Nacional de Banff, Canadá (© sara_winter/Getty Images)",
-      "ja-JP": "モレーン湖、バンフ国立公園、カナダ (© sara_winter/Getty Images)",
-      "en-IN": "Moraine Lake, Banff National Park, Canada (© sara_winter/Getty Images)"
-    },
-    "descs": {
-      "en-CA": "Set among the rugged peaks of Banff National Park, Moraine Lake is one of Canada's most striking mountain landscapes. Its vivid turquoise waters are fed by glaciers and surrounded by the soaring summits of the Valley of the Ten Peaks. The lake's distinctive colour comes from fine rock particles carried in by glacial meltwater, which scatter the sunlight. From the shoreline, forests of spruce and fir frame the view, while hiking trails offer different perspectives of the surrounding Canadian Rockies. It's a scene shaped by ice, stone and time.",
-      "en-GB": "Set among the rugged peaks of Banff National Park, Moraine Lake is one of Canada's most striking alpine settings. Its vivid turquoise waters are fed by glaciers and surrounded by the soaring summits of the Valley of the Ten Peaks. The lake's distinctive colour comes from fine particles of rock carried in by glacial meltwater, which scatter the sunlight. From the shoreline, forests of spruce and fir frame the view, while walking trails offer different perspectives of the surrounding Canadian Rockies. It's a scene shaped by ice, stone and time.",
-      "de-DE": "Eingebettet zwischen den schroffen Gipfeln des Banff-Nationalparks bietet der Moraine Lake eine der beeindruckendsten Berglandschaften Kanadas. Sein strahlend türkisfarbenes Wasser wird von Gletschern gespeist und ist umgeben von den hoch aufragenden Gipfeln des „Valley of the Ten Peaks“. Die auffällige Farbe des Sees entsteht durch feine Gesteinspartikel, die vom Gletscherschmelzwasser mitgeführt werden und das Sonnenlicht reflektieren. Das Ufer wird von Fichten- und Tannenwäldern eingerahmt, während Wanderwege unterschiedliche Blickwinkel auf die umliegenden kanadischen Rocky Mountains bieten. Eine Landschaft, geformt von Eis, Fels und dem Lauf der Zeit.",
-      "fr-FR": "Niché au cœur des sommets escarpés du parc national de Banff, le lac Moraine offre l’un des paysages de montagne les plus saisissants du Canada. Ses eaux d’un turquoise éclatant sont alimentées par des glaciers et entourées par les sommets vertigineux de la Vallée des Dix Pics. La couleur caractéristique du lac provient des fines particules rocheuses transportées par l'eau de fonte des glaciers et qui diffusent la lumière du soleil.",
-      "es-ES": "Entre los escarpados picos del Parque Nacional Banff, el lago Moraine es uno de los paisajes de montaña más impresionantes de Canadá. Sus aguas de un turquesa intenso se alimentan de glaciares y están rodeadas por las imponentes cumbres del valle de los Diez Picos. El color característico del lago procede de finas partículas de roca que arrastra el agua de deshielo glaciar y que dispersan la luz del sol. Desde la orilla, bosques de abetos y piceas enmarcan la vista, mientras que los senderos ofrecen distintas perspectivas de las Montañas Rocosas canadienses. Es una escena modelada por el hielo, la piedra y el tiempo.",
-      "ja-JP": "カナダのバンフ国立公園にあるモレーン湖は、ターコイズブルーの湖水と雄大な山々が美しい場所です。周囲には「テン・ピークス」と呼ばれる山々がそびえ、湖畔には針葉樹の森が広がっています。この湖の鮮やかな色の秘密は、氷河の雪解け水に含まれる細かな岩の粒です。水中に漂う粒が太陽の光を散乱させることで、湖が青緑色に輝いて見えるのです。湖畔の散策路からは、カナディアンロッキーの雄大な景色を楽しめます。",
-      "en-IN": "Set among the rugged peaks of Banff National Park, Moraine Lake is one of Canada's most striking mountain landscapes. Nestled in the Valley of the Ten Peaks, the lake owes its turquoise colour to the fine rock particles suspended in its glacial meltwater. They scatter the sunlight when it hits, reflecting blue-green wavelengths. From the shoreline, forests of spruce and fir frame the view, while hiking trails offer different perspectives of the surrounding Canadian Rockies.",
-      "it-IT": "Incastonato tra le cime imponenti del Parco Nazionale Banff, il lago Moraine è considerato come uno dei più spettacolari del Canada. Le sue acque turchesi, alimentate dai ghiacciai, riflettono perfettamente le iconiche vette della Valle dei Dieci Picchi. A donare al lago il suo suggestivo colore, sono minuscole particelle di roccia trasportate dall’acqua di fusione, che diffondono la luce del sole. Rigogliosi boschi di abeti fanno da cornice al paesaggio, ricco di sentieri con scorci mozzafiato sulle Montagne Rocciose canadesi. È un luogo modellato dal ghiaccio e dal tempo, dove a ogni passo la natura offre una nuova prospettiva.",
-      "pt-BR": "Situado entre os picos escarpados do Parque Nacional de Banff, o Lago Moraine é uma das paisagens montanhosas mais impressionantes do Canadá. Suas águas de um intenso tom turquesa são alimentadas por geleiras e cercadas pelos cumes imponentes do Vale dos Dez Picos. A cor característica do lago vem de finas partículas de rocha transportadas pela água do degelo glacial, que dispersam a luz do sol. Às margens, florestas de coníferas emolduram a paisagem, enquanto trilhas oferecem diferentes perspectivas das Montanhas Rochosas Canadenses ao redor. É um cenário moldado pelo gelo, pela pedra e pelo tempo.",
-      "zh-CN": "梦莲湖坐落于班夫国家公园群峰之间，是加拿大最迷人的山间景观之一。冰川融水汇入湖中，使湖水呈现鲜亮的蓝绿色；高耸的十峰谷群峰环绕四周。冰川融水携带的细小岩石颗粒散射阳光，造就了湖水独特的色彩。站在湖岸，云杉和冷杉林为眼前的景色勾勒出边框；沿着徒步小径，还可以从不同角度欣赏周围的加拿大落基山脉。这是一幅由冰、岩石与岁月共同雕琢的画卷。"
-    },
-    "quickFacts": {
-      "zh-CN": "通往梦莲湖的道路全年禁止私家车通行；游客可搭乘加拿大公园管理局接驳车或持牌运营商的车辆。"
-    },
-    "captions": {
-      "en-CA": "Moraine Lake, Banff National Park",
-      "zh-CN": ""
-    },
-    "copyrightlinks": {
-      "en-CA": "https://www.bing.com/search?q=Moraine+Lake+Banff+National+Park&form=hpcapt&filters=HpDate%3a%2220261207_0500%22",
-      "zh-CN": "https://www.bing.com/search?q=%e6%a2%a6%e8%8e%b2%e6%b9%96+%e7%8f%ad%e5%a4%ab%e5%9b%bd%e5%ae%b6%e5%85%ac%e5%9b%ad&form=hpcapt&mkt=zh-cn"
-    },
-    "urlbases": {
-      "en-CA": "/th?id=OHR.BNPsunrise_EN-CA0511521920",
-      "zh-CN": "/th?id=OHR.BNPsunrise_ZH-CN2905271043"
+      "en-GB": "/th?id=OHR.HolidayNeddick_EN-GB3925885170",
+      "en-CA": "/th?id=OHR.HolidayNeddick_EN-CA5142157903",
+      "de-DE": "/th?id=OHR.HolidayNeddick_DE-DE9346584589",
+      "fr-FR": "/th?id=OHR.HolidayNeddick_FR-FR2982974277",
+      "it-IT": "/th?id=OHR.HolidayNeddick_IT-IT6472449638",
+      "es-ES": "/th?id=OHR.HolidayNeddick_ES-ES8923613307",
+      "pt-BR": "/th?id=OHR.HolidayNeddick_PT-BR7462659970",
+      "ja-JP": "/th?id=OHR.HolidayNeddick_JA-JP6725330333",
+      "en-IN": "/th?id=OHR.HolidayNeddick_EN-IN4063465818"
     }
   },
   "Campeche": {
@@ -2141,6 +2107,99 @@
     },
     "urlbases": {
       "pt-BR": "/th?id=OHR.Campeche_PT-BR4864958412"
+    }
+  },
+  "BNPsunrise": {
+    "name": "BNPsunrise",
+    "urlbase": "/th?id=OHR.BNPsunrise_ZH-CN2905271043",
+    "date": "20261220",
+    "dateFormatted": "December 20, 2026",
+    "markets": [
+      {
+        "code": "zh-CN",
+        "name": "CN",
+        "flag": "cn"
+      }
+    ],
+    "titles": {
+      "zh-CN": "梦莲湖，班夫国家公园，加拿大",
+      "en-CA": "Beauty in Banff. Moraine Lake, Banff National Park",
+      "en-GB": "Beauty in Banff. Moraine Lake, Banff National Park, Canada",
+      "de-DE": "Strahlende Schönheit. Moraine Lake, Banff-Nationalpark, Kanada",
+      "fr-FR": "Reflet de la beauté. Lac Moraine, Parc national de Banff",
+      "it-IT": "La bellezza di Banff",
+      "es-ES": "Belleza en Banff. Lago Moraine, Parque Nacional Banff, Canadá",
+      "pt-BR": "Banff, para tudo e olha!",
+      "ja-JP": "バンフが誇る絶景. モレーン湖、バンフ国立公園、カナダ",
+      "en-IN": "Beauty in Banff. Moraine Lake, Banff National Park, Canada"
+    },
+    "copyrights": {
+      "zh-CN": "梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)",
+      "en-CA": "Moraine Lake, Banff National Park (© sara_winter/Getty Images)",
+      "en-GB": "Moraine Lake, Banff National Park, Canada (© sara_winter/Getty Images)",
+      "de-DE": "Moraine Lake, Banff-Nationalpark, Kanada (© sara_winter/Getty Images)",
+      "fr-FR": "Lac Moraine, Parc national de Banff, Canada (© sara_winter/Getty Images)",
+      "it-IT": "Lago Moraine, Parco Nazionale Banff, Canada (© sara_winter/Getty Images)",
+      "es-ES": "Lago Moraine, Parque Nacional Banff, Canadá (© sara_winter/Getty Images)",
+      "pt-BR": "Lago Moraine, Parque Nacional de Banff, Canadá (© sara_winter/Getty Images)",
+      "ja-JP": "モレーン湖、バンフ国立公園、カナダ (© sara_winter/Getty Images)",
+      "en-IN": "Moraine Lake, Banff National Park, Canada (© sara_winter/Getty Images)"
+    },
+    "descs": {
+      "en-CA": "Set among the rugged peaks of Banff National Park, Moraine Lake is one of Canada's most striking mountain landscapes. Its vivid turquoise waters are fed by glaciers and surrounded by the soaring summits of the Valley of the Ten Peaks. The lake's distinctive colour comes from fine rock particles carried in by glacial meltwater, which scatter the sunlight. From the shoreline, forests of spruce and fir frame the view, while hiking trails offer different perspectives of the surrounding Canadian Rockies. It's a scene shaped by ice, stone and time.",
+      "en-GB": "Set among the rugged peaks of Banff National Park, Moraine Lake is one of Canada's most striking alpine settings. Its vivid turquoise waters are fed by glaciers and surrounded by the soaring summits of the Valley of the Ten Peaks. The lake's distinctive colour comes from fine particles of rock carried in by glacial meltwater, which scatter the sunlight. From the shoreline, forests of spruce and fir frame the view, while walking trails offer different perspectives of the surrounding Canadian Rockies. It's a scene shaped by ice, stone and time.",
+      "de-DE": "Eingebettet zwischen den schroffen Gipfeln des Banff-Nationalparks bietet der Moraine Lake eine der beeindruckendsten Berglandschaften Kanadas. Sein strahlend türkisfarbenes Wasser wird von Gletschern gespeist und ist umgeben von den hoch aufragenden Gipfeln des „Valley of the Ten Peaks“. Die auffällige Farbe des Sees entsteht durch feine Gesteinspartikel, die vom Gletscherschmelzwasser mitgeführt werden und das Sonnenlicht reflektieren. Das Ufer wird von Fichten- und Tannenwäldern eingerahmt, während Wanderwege unterschiedliche Blickwinkel auf die umliegenden kanadischen Rocky Mountains bieten. Eine Landschaft, geformt von Eis, Fels und dem Lauf der Zeit.",
+      "fr-FR": "Niché au cœur des sommets escarpés du parc national de Banff, le lac Moraine offre l’un des paysages de montagne les plus saisissants du Canada. Ses eaux d’un turquoise éclatant sont alimentées par des glaciers et entourées par les sommets vertigineux de la Vallée des Dix Pics. La couleur caractéristique du lac provient des fines particules rocheuses transportées par l'eau de fonte des glaciers et qui diffusent la lumière du soleil.",
+      "es-ES": "Entre los escarpados picos del Parque Nacional Banff, el lago Moraine es uno de los paisajes de montaña más impresionantes de Canadá. Sus aguas de un turquesa intenso se alimentan de glaciares y están rodeadas por las imponentes cumbres del valle de los Diez Picos. El color característico del lago procede de finas partículas de roca que arrastra el agua de deshielo glaciar y que dispersan la luz del sol. Desde la orilla, bosques de abetos y piceas enmarcan la vista, mientras que los senderos ofrecen distintas perspectivas de las Montañas Rocosas canadienses. Es una escena modelada por el hielo, la piedra y el tiempo.",
+      "ja-JP": "カナダのバンフ国立公園にあるモレーン湖は、ターコイズブルーの湖水と雄大な山々が美しい場所です。周囲には「テン・ピークス」と呼ばれる山々がそびえ、湖畔には針葉樹の森が広がっています。この湖の鮮やかな色の秘密は、氷河の雪解け水に含まれる細かな岩の粒です。水中に漂う粒が太陽の光を散乱させることで、湖が青緑色に輝いて見えるのです。湖畔の散策路からは、カナディアンロッキーの雄大な景色を楽しめます。",
+      "en-IN": "Set among the rugged peaks of Banff National Park, Moraine Lake is one of Canada's most striking mountain landscapes. Nestled in the Valley of the Ten Peaks, the lake owes its turquoise colour to the fine rock particles suspended in its glacial meltwater. They scatter the sunlight when it hits, reflecting blue-green wavelengths. From the shoreline, forests of spruce and fir frame the view, while hiking trails offer different perspectives of the surrounding Canadian Rockies.",
+      "it-IT": "Incastonato tra le cime imponenti del Parco Nazionale Banff, il lago Moraine è considerato come uno dei più spettacolari del Canada. Le sue acque turchesi, alimentate dai ghiacciai, riflettono perfettamente le iconiche vette della Valle dei Dieci Picchi. A donare al lago il suo suggestivo colore, sono minuscole particelle di roccia trasportate dall’acqua di fusione, che diffondono la luce del sole. Rigogliosi boschi di abeti fanno da cornice al paesaggio, ricco di sentieri con scorci mozzafiato sulle Montagne Rocciose canadesi. È un luogo modellato dal ghiaccio e dal tempo, dove a ogni passo la natura offre una nuova prospettiva.",
+      "pt-BR": "Situado entre os picos escarpados do Parque Nacional de Banff, o Lago Moraine é uma das paisagens montanhosas mais impressionantes do Canadá. Suas águas de um intenso tom turquesa são alimentadas por geleiras e cercadas pelos cumes imponentes do Vale dos Dez Picos. A cor característica do lago vem de finas partículas de rocha transportadas pela água do degelo glacial, que dispersam a luz do sol. Às margens, florestas de coníferas emolduram a paisagem, enquanto trilhas oferecem diferentes perspectivas das Montanhas Rochosas Canadenses ao redor. É um cenário moldado pelo gelo, pela pedra e pelo tempo.",
+      "zh-CN": "梦莲湖坐落于班夫国家公园群峰之间，是加拿大最迷人的山间景观之一。冰川融水汇入湖中，使湖水呈现鲜亮的蓝绿色；高耸的十峰谷群峰环绕四周。冰川融水携带的细小岩石颗粒散射阳光，造就了湖水独特的色彩。站在湖岸，云杉和冷杉林为眼前的景色勾勒出边框；沿着徒步小径，还可以从不同角度欣赏周围的加拿大落基山脉。这是一幅由冰、岩石与岁月共同雕琢的画卷。"
+    },
+    "quickFacts": {
+      "zh-CN": "通往梦莲湖的道路全年禁止私家车通行；游客可搭乘加拿大公园管理局接驳车或持牌运营商的车辆。"
+    },
+    "captions": {
+      "zh-CN": ""
+    },
+    "copyrightlinks": {
+      "zh-CN": "https://www.bing.com/search?q=%e6%a2%a6%e8%8e%b2%e6%b9%96+%e7%8f%ad%e5%a4%ab%e5%9b%bd%e5%ae%b6%e5%85%ac%e5%9b%ad&form=hpcapt&mkt=zh-cn"
+    },
+    "urlbases": {
+      "zh-CN": "/th?id=OHR.BNPsunrise_ZH-CN2905271043"
+    }
+  },
+  "PearlHarborFlag": {
+    "name": "PearlHarborFlag",
+    "urlbase": "/th?id=OHR.PearlHarborFlag_EN-US7679981157",
+    "date": "20261207",
+    "dateFormatted": "December 07, 2026",
+    "markets": [
+      {
+        "code": "en-US",
+        "name": "US",
+        "flag": "us"
+      }
+    ],
+    "titles": {
+      "en-US": "A day of infamy. Pearl Harbor Day"
+    },
+    "copyrights": {
+      "en-US": "American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)"
+    },
+    "descs": {
+      "en-US": "Each December 7, National Pearl Harbor Remembrance Day honors the 2,403 service members and civilians killed during the 1941 surprise attack on Pearl Harbor. A pivotal event that led the United States into World War II, President Franklin D. Roosevelt described it as “a date which will live in infamy,\" emphasizing the shock, betrayal, and historical significance of the event. Established by Congress in 1994, Pearl Harbor Day preserves the memory of a moment that changed US history forever."
+    },
+    "quickFacts": {},
+    "captions": {
+      "en-US": "Pearl Harbor Day"
+    },
+    "copyrightlinks": {
+      "en-US": "https://www.bing.com/search?q=Pearl+Harbor+Day&form=hpcapt&filters=HpDate%3a%2220261207_0800%22"
+    },
+    "urlbases": {
+      "en-US": "/th?id=OHR.PearlHarborFlag_EN-US7679981157"
     }
   },
   "BlueDanube": {
