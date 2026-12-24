@@ -39,6 +39,7 @@ VERSION = "5.8.6-github"
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 MARKETS = [
+    {"code": "en-ww", "name": "GB",  "flag": "ww"},
     {"code": "en-US", "name": "US",  "flag": "us"},
     {"code": "en-GB", "name": "UK",  "flag": "gb"},
     {"code": "en-CA", "name": "CA",  "flag": "ca"},
@@ -52,7 +53,7 @@ MARKETS = [
     {"code": "en-IN", "name": "IN",  "flag": "in"},
 ]
 
-ENGLISH_MARKETS = ["en-US", "en-GB", "en-CA", "en-IN"]
+ENGLISH_MARKETS = ["en-US", "en-GB", "en-CA", "en-IN", "en-ww"]
 LOCAL_PRIORITY = ["ja-JP", "zh-CN", "fr-FR", "de-DE", "es-ES", "it-IT", "pt-BR"]
 
 LANG_NAMES = {
@@ -64,7 +65,6 @@ LANG_NAMES = {
 BING_ARCHIVE_API = "https://global.bing.com/HPImageArchive.aspx"
 BING_MODEL_API = "https://global.bing.com/hp/api/model"
 BING_CN_MODEL_API = "https://cn.bing.com/hp/api/model"
-
 # ---------------------------------------------------------------------------
 # All paths relative to BASE_DIR (no hardcoded /workspace paths)
 # ---------------------------------------------------------------------------
@@ -220,6 +220,13 @@ def normalize_cn_punctuation(text):
         text = text.replace(key, url)
 
     return text
+
+
+def deduplicate_chinese_description(en_desc, zh_desc):
+    """Avoid rendering the same Chinese-only description in both language sections."""
+    if en_desc and zh_desc and en_desc.strip() == zh_desc.strip():
+        return ""
+    return en_desc
 
 
 def fetch_market_images(market_code, n=7, idx=0):
@@ -732,6 +739,8 @@ def build_image_data(all_data, all_descs, cache=None):
         # 对所有中文字段应用标点规范化（英文句号→中文句号等）
         zh_desc = normalize_cn_punctuation(entry["descs"].get("zh-CN", ""))
         zh_qf = normalize_cn_punctuation(entry["quickFacts"].get("zh-CN", ""))
+        if not has_english:
+            en_desc = deduplicate_chinese_description(en_desc, zh_desc)
         # 获取中文标题 - 从cn.bing.com API的Title字段直接获取
         zh_title = normalize_cn_punctuation(entry["titles"].get("zh-CN", ""))
 
@@ -919,6 +928,9 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-
 .stream-copyright { font-size: 11px; color: #aaa; }
 .stream-downloads { display: flex; gap: 8px; margin-top: 4px; }
 .stream-markets { font-size: 16px; }
+.international-flag { display: inline-block; width: 1.2em; height: 1.2em; object-fit: contain; vertical-align: middle; margin-right: 2px; }
+.stream-markets .international-flag, .card-markets .international-flag { width: 1.4em; height: 1em; margin: 1px 2px; }
+.detail-market-tag .international-flag { width: 1.4em; height: 1em; margin-right: 4px; }
 .dl-btn { padding: 4px 10px; border-radius: 4px; font-size: 12px; text-decoration: none; color: white; }
 .uhd-btn { background: #4caf50; }
 .h1200-btn { background: #2196f3; }
@@ -1040,11 +1052,12 @@ function getFilteredImages() {
         return true;
     });
 }
-function buildMarketFlags(markets) { return markets.map(function(m) { return '<span class="fi fi-' + m.flag + '" title="' + m.name + '"></span>'; }).join(' '); }
-function buildMarketTagsHtml(markets) { return markets.map(function(m) { return '<span class="detail-market-tag"><span class="fi fi-' + m.flag + '" title="' + m.name + '"></span> ' + m.name + '</span>'; }).join(''); }
+function marketIconHtml(m) { return m.code === 'en-ww' ? '<img class="international-flag" src="http://binghomepagewallpapers.x10host.com/images/flags/en-ww.png" alt="' + m.name + '" title="' + m.name + '">' : '<span class="fi fi-' + m.flag + '" title="' + m.name + '"></span>'; }
+function buildMarketFlags(markets) { return markets.map(function(m) { return marketIconHtml(m); }).join(' '); }
+function buildMarketTagsHtml(markets) { return markets.map(function(m) { return '<span class="detail-market-tag">' + marketIconHtml(m) + ' ' + m.name + '</span>'; }).join(''); }
 function renderTabs() {
     var h = '<button class="tab-btn' + (app.currentMarket === 'all' ? ' active' : '') + '" data-market="all">All</button>';
-    ALL_MARKETS.forEach(function(m) { h += '<button class="tab-btn' + (app.currentMarket === m.code ? ' active' : '') + '" data-market="' + m.code + '"><span class="fi fi-' + m.flag + '"></span> ' + m.name + '</button>'; });
+    ALL_MARKETS.forEach(function(m) { h += '<button class="tab-btn' + (app.currentMarket === m.code ? ' active' : '') + '" data-market="' + m.code + '">' + marketIconHtml(m) + ' ' + m.name + '</button>'; });
     document.getElementById('tabsBar').innerHTML = h;
     document.querySelectorAll('.tab-btn').forEach(function(t) { t.addEventListener('click', function() { app.currentMarket = this.getAttribute('data-market'); app.currentPage = 1; renderTabs(); renderCurrentView(); }); });
 }
