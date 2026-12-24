@@ -42,20 +42,6 @@ jobs:
               print('ERROR: ALL_IMAGES not found')
               sys.exit(1)
           imgs = json.loads(match.group(1), strict=False)
-          markets_match = re.search(r'var ALL_MARKETS\s*=\s*(\[[\s\S]*?\]);', html)
-          if not markets_match:
-              print('ERROR: ALL_MARKETS not found')
-              sys.exit(1)
-          markets = json.loads(markets_match.group(1), strict=False)
-          if not any(m.get('code') == 'en-ww' and m.get('name') == 'GB' for m in markets):
-              print('ERROR: EN-WW / GB market missing')
-              sys.exit(1)
-          if not any(m.get('code') == 'en-GB' and m.get('name') == 'UK' for m in markets):
-              print('ERROR: Existing EN-GB / UK market missing')
-              sys.exit(1)
-          if 'http://binghomepagewallpapers.x10host.com/images/flags/en-ww.png' not in html:
-              print('ERROR: EN-WW flag icon missing')
-              sys.exit(1)
           total = len(imgs)
           empty_desc = sum(1 for i in imgs if not i.get('desc',''))
           short_desc = sum(1 for i in imgs if 0 < len(i.get('desc','')) < 200)

@@ -365,11 +365,8 @@ body.dark-mode .page-btn:hover:not(:disabled) { border-color: #4caf50; color: #4
 body.dark-mode .page-btn.active { background: #4caf50; color: white; border-color: #4caf50; }
 
 .fi { display: inline-block; width: 1.2em; height: 1.2em; border-radius: 2px; vertical-align: middle; margin-right: 2px; }
-.international-flag { display: inline-block; width: 1.2em; height: 1.2em; object-fit: contain; vertical-align: middle; margin-right: 2px; }
 .stream-markets .fi, .card-markets .fi { width: 1.4em; height: 1em; margin: 1px 2px; }
 .detail-market-tag .fi { width: 1.4em; height: 1em; margin-right: 4px; }
-.stream-markets .international-flag, .card-markets .international-flag { width: 1.4em; height: 1em; margin: 1px 2px; }
-.detail-market-tag .international-flag { width: 1.4em; height: 1em; margin-right: 4px; }
 
 .dl-btn {
     display: inline-flex; align-items: center; padding: 4px 10px;
@@ -461,24 +458,18 @@ function getFilteredImages() {
 }
 
 function buildMarketFlags(markets) {
-    return markets.map(function(m) { return marketIconHtml(m); }).join(' ');
-}
-function marketIconHtml(m) {
-    if (m.code === 'en-ww') {
-        return '<img class="international-flag" src="http://binghomepagewallpapers.x10host.com/images/flags/en-ww.png" alt="' + m.name + '" title="' + m.name + '">';
-    }
-    return '<span class="fi fi-' + m.flag + '" title="' + m.name + '"></span>';
+    return markets.map(function(m) { return '<span class="fi fi-' + m.flag + '" title="' + m.name + '"></span>'; }).join(' ');
 }
 function buildMarketTagsHtml(markets) {
     return markets.map(function(m) {
-        return '<span class="detail-market-tag">' + marketIconHtml(m) + ' ' + m.name + '</span>';
+        return '<span class="detail-market-tag"><span class="fi fi-' + m.flag + '" title="' + m.name + '"></span> ' + m.name + '</span>';
     }).join('');
 }
 
 function renderTabs() {
     var h = '<button class="tab-btn' + (app.currentMarket === 'all' ? ' active' : '') + '" data-market="all">All</button>';
     ALL_MARKETS.forEach(function(m) {
-        h += '<button class="tab-btn' + (app.currentMarket === m.code ? ' active' : '') + '" data-market="' + m.code + '">' + marketIconHtml(m) + ' ' + m.name + '</button>';
+        h += '<button class="tab-btn' + (app.currentMarket === m.code ? ' active' : '') + '" data-market="' + m.code + '"><span class="fi fi-' + m.flag + '"></span> ' + m.name + '</button>';
     });
     document.getElementById('tabsBar').innerHTML = h;
     document.querySelectorAll('.tab-btn').forEach(function(t) {
