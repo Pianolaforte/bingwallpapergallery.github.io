@@ -1,10 +1,15 @@
 {
-  "EdinburghHoliday": {
-    "name": "EdinburghHoliday",
-    "urlbase": "/th?id=OHR.EdinburghHoliday_EN-US6050853867",
-    "date": "20261223",
-    "dateFormatted": "December 23, 2026",
+  "SantaStockings": {
+    "name": "SantaStockings",
+    "urlbase": "/th?id=OHR.SantaStockings_EN-US6378140542",
+    "date": "20261224",
+    "dateFormatted": "December 24, 2026",
     "markets": [
+      {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
       {
         "code": "en-US",
         "name": "US",
@@ -62,6 +67,162 @@
       }
     ],
     "titles": {
+      "en-ww": "'Twas the night before Christmas. Christmas Eve",
+      "en-US": "'Twas the night before Christmas. Christmas Eve",
+      "en-GB": "'Twas the night before Christmas. Christmas Eve",
+      "en-CA": "'Twas the night before Christmas. Christmas Eve",
+      "de-DE": "Stille Nacht. Heiliger Abend",
+      "fr-FR": "La nuit la plus longue. Réveillon de Noël",
+      "it-IT": "La magia del Natale",
+      "es-ES": "Era la noche antes de Navidad. Nochebuena",
+      "pt-BR": "Magia na véspera de Natal",
+      "ja-JP": "クリスマスを待つ夜. クリスマスイブ",
+      "zh-CN": "圣诞集市上的雪花球，萨尔茨堡，奥地利",
+      "en-IN": "'Twas the night before Christmas. Christmas Eve"
+    },
+    "copyrights": {
+      "en-ww": "Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)",
+      "en-US": "Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)",
+      "en-GB": "Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)",
+      "en-CA": "Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)",
+      "de-DE": "Schneekugeln auf einem Weihnachtsmarkt in Salzburg, Österreich (© George Pachantouris/Getty Images)",
+      "fr-FR": "Boules à neige sur un marché de Noël à Salzbourg, Autriche (© George Pachantouris/Getty Images)",
+      "it-IT": "Sfere di neve in un mercatino di Natale, Salisburgo, Austria (© George Pachantouris/Getty Images)",
+      "es-ES": "Bolas de nieve en un mercadillo navideño de Salzburgo, Austria (© George Pachantouris/Getty Images)",
+      "pt-BR": "Globos de neve em um mercado de Natal em Salzburgo, Áustria (© George Pachantouris/Getty Images)",
+      "ja-JP": "ザルツブルクのクリスマスマーケットに並ぶスノードーム、オーストリア (© George Pachantouris/Getty Images)",
+      "zh-CN": "圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images)",
+      "en-IN": "Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)"
+    },
+    "descs": {
+      "en-ww": "Christmas Eve is shaped for many families by annual traditions: classic meals, familiar music and movies, gift exchanges, or storytelling. At Christmas markets in Austria, festive stalls filled with ornaments, treats, and snow globes like those seen in today's image carry that spirit of tradition and help preserve a bit of the season's magic every year. In the miniature holiday scene here, Santa Claus fills stockings with small gifts and treats, a tradition famously described in Clement Clarke Moore's 1823 poem, \"A Visit from St. Nicholas.\" With Christmas morning just hours away, there's still time to hang your own stockings, leave out some cookies and milk, and don your nightcap for tonight's winter's nap. After all, Santa's on his way.",
+      "en-US": "Christmas Eve is shaped for many families by annual traditions: classic meals, familiar music and movies, gift exchanges, or storytelling. At Christmas markets in Austria, festive stalls filled with ornaments, treats, and snow globes like those seen in today's image carry that spirit of tradition and help preserve a bit of the season's magic every year. In the miniature holiday scene here, Santa Claus fills stockings with small gifts and treats, a tradition famously described in Clement Clarke Moore's 1823 poem, \"A Visit from St. Nicholas.\" With Christmas morning just hours away, there's still time to hang your own stockings, leave out some cookies and milk, and don your nightcap for tonight's winter's nap. After all, Santa's on his way.",
+      "en-GB": "For many families, Christmas Eve is shaped by familiar traditions: traditional meals, favourite music and films, exchanging presents or storytelling. At Christmas markets in Austria, festive stalls filled with decorations, treats and snow globes like those seen in today's image capture that spirit of tradition and help preserve a little of the season's magic every year. In the miniature festive scene here, Santa Claus fills stockings with small gifts and treats, a tradition famously described in Clement C Moore's 1823 poem, A Visit from St Nicholas. With Christmas morning just hours away, there's still time to hang your own stockings, leave out a mince pie and a drink, and put on your nightcap before settling down for a good night's sleep. After all, Santa's on his way.",
+      "en-CA": "Christmas Eve is shaped for many families by annual traditions: classic meals, familiar music and movies, gift exchanges or storytelling. At Christmas markets in Austria, festive stalls filled with ornaments, treats and snow globes like those seen in today's image carry that spirit of tradition and help preserve a bit of the season's magic every year. In the miniature holiday scene here, Santa Claus fills stockings with small gifts and treats, a tradition famously described in Clement C. Moore's 1823 poem, \"A Visit from St. Nicholas.\" With Christmas morning just hours away, there's still time to hang your own stockings, leave out some cookies and milk and don your nightcap for tonight's winter's nap. After all, Santa's on his way.",
+      "de-DE": "Wenn am 24. Dezember die Dämmerung hereinbricht, kehrt in vielen Häusern eine festliche Ruhe ein. Der Duft von Weihnachtsbäckerei liegt in der Luft und im Wohnzimmer erstrahlt der Weihnachtsbaum. Immergrüne Zweige galten bereits in der Antike als Zeichen für Leben und Hoffnung in der dunklen Jahreszeit. Ursprünglich wurden Weihnachtsbäume mit roten Äpfeln geschmückt, bis Glasbläser im thüringischen Lauscha im 19. Jahrhundert begannen, gläserne Kugeln herzustellen, die die echten Früchte nach und nach ersetzten. Von Deutschland aus begann der festlich geschmückte Baum seinen Siegeszug um die ganze Welt und ist heute eines der bekanntesten Symbole des Weihnachtsfestes.",
+      "fr-FR": "La veillée de Noël est marquée par les traditions : dîner prolongé, musique d’ambiance, films familiers, échange de cadeaux et lecture de contes. Sur les marchés de Noël autrichiens, les stands festifs regorgent de décorations et de friandises, comme cette boule à neige qui contribue à sa façon à préserver la magie de cette période. Cette scène de Noël en miniature représente le Père Noël remplissant des chaussettes de petits cadeaux et de friandises. Une longue nuit l’attend à sillonner les pays pour déposer les cadeaux rêvés. Pensez à déposer quelques biscuits, un verre de lait sans oublier les carottes pour les neuf rennes, ces fidèles compagnons de route.",
+      "es-ES": "Para muchas familias, la Nochebuena está marcada por tradiciones anuales: comidas clásicas, música y películas conocidas, intercambio de regalos o cuentos. En los mercadillos navideños de Austria, los puestos festivos repletos de adornos, dulces y bolas de nieve como las de la imagen de hoy mantienen ese espíritu de tradición y ayudan a conservar cada año un poco de la magia de estas fechas.",
+      "ja-JP": "クリスマスイブには、家族で食事を楽しんだり、プレゼントを交換したりと、さまざまな過ごし方があります。オーストリアのクリスマスマーケットには、華やかな飾りやお菓子、スノードームなどが並び、街は温かな雰囲気に包まれます。写真のスノードームには、サンタクロースが靴下にプレゼントを入れる様子が描かれています。靴下を飾る習慣は、1823年に発表された詩「聖ニコラスの訪問」にも登場します。クリスマスの朝を楽しみに待つ、心温まる冬の風景です。",
+      "en-IN": "At Christmas markets in Austria, festive stalls filled with ornaments, treats and snow globes, like those seen in today's image, carry that spirit of tradition and help preserve a bit of the season's magic every year. In the miniature festive scene here, Santa Claus fills stockings with small gifts and treats, a tradition famously described in Clement C Moore's 1823 poem, 'A Visit from St. Nicholas'. With Christmas morning just hours away, there's still time to hang your own stockings. After all, Santa's on his way.",
+      "it-IT": "La Vigilia di Natale è ricca di tradizioni tra cene, regali, canzoni e classici film da godersi in famiglia. Nei mercatini austriaci, bancarelle colme di decorazioni, dolci e sfere di neve, come quella nell’immagine, creano l’atmosfera magica delle feste. In questa miniatura, Babbo Natale riempie le calze di piccoli doni e dolcetti, un’usanza raccontata nella celebre poesia del 1823 di Clement C. Moore, “Una visita di San Nicola”. A poche ore dalla mezzanotte, c’è ancora tempo per appendere la calza, preparare latte e biscotti per Babbo Natale, e regalarsi una notte di sogni…",
+      "pt-BR": "Para muitas famílias, a véspera de Natal é marcada por tradições transmitidas de geração em geração: refeições festivas, músicas conhecidas, decorações típicas da época, troca de presentes e momentos em família. Em toda a Europa, os mercados de Natal dão vida a muitas dessas tradições, enchendo praças históricas de luzes, enfeites, doces, presentes artesanais e do clima acolhedor desta época do ano.",
+      "zh-CN": "对许多家庭而言，平安夜离不开一年一度的传统：享用经典佳肴、聆听熟悉的音乐和观看电影、交换礼物，或讲述故事。在奥地利的圣诞集市上，节日摊位摆满了装饰品、美食和今天图片中这样的雪花球，延续着传统的气息，也年复一年地留住了一丝节日的魔力。在这里的微型节日场景中，圣诞老人正把小礼物和糖果装进长袜。这一传统曾在克莱门特·克拉克·摩尔1823年的诗作《圣尼古拉的造访》中得到著名描写。距离圣诞节的早晨只剩几个小时，你仍有时间挂起自己的长袜，留下些饼干和牛奶，并戴上睡帽，准备今夜的冬日好眠。毕竟，圣诞老人正在赶来的路上。"
+    },
+    "quickFacts": {
+      "zh-CN": "萨尔茨堡的圣诞集市传统可追溯至15世纪末在大教堂广场举办的“坦德尔集市”（Tandlmarkt）。"
+    },
+    "captions": {
+      "en-ww": "Christmas Eve",
+      "en-US": "Christmas Eve",
+      "en-GB": "Christmas Eve",
+      "en-CA": "Christmas Eve",
+      "de-DE": "Heiliger Abend",
+      "fr-FR": "Réveillon de Noël",
+      "it-IT": "",
+      "es-ES": "Nochebuena",
+      "pt-BR": "",
+      "ja-JP": "クリスマスイブ",
+      "zh-CN": "",
+      "en-IN": "Christmas Eve"
+    },
+    "copyrightlinks": {
+      "en-ww": "https://www.bing.com/search?q=Christmas+Eve&form=hpcapt&filters=HpDate%3a%2220261224_0800%22",
+      "en-US": "https://www.bing.com/search?q=Christmas+Eve&form=hpcapt&filters=HpDate%3a%2220261224_0800%22",
+      "en-GB": "https://www.bing.com/search?q=Christmas+Eve&form=hpcapt&filters=HpDate%3a%2220261224_0000%22",
+      "en-CA": "https://www.bing.com/search?q=Christmas+Eve&form=hpcapt&filters=HpDate%3a%2220261224_0500%22",
+      "de-DE": "https://www.bing.com/search?q=Heiliger+Abend&form=hpcapt&filters=HpDate%3a%2220261223_2300%22",
+      "fr-FR": "https://www.bing.com/search?q=R%c3%a9veillon+de+No%c3%abl&form=hpcapt&filters=HpDate%3a%2220261223_2300%22",
+      "it-IT": "https://www.bing.com/search?q=Vigilia+di+Natale&form=hpcapt",
+      "es-ES": "https://www.bing.com/search?q=Nochebuena&form=hpcapt&filters=HpDate%3a%2220261223_2300%22",
+      "pt-BR": "https://www.bing.com/search?q=V%c3%a9spera+de+Natal&form=hpcapt&mkt=pt-br",
+      "ja-JP": "https://www.bing.com/search?q=%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%82%a4%e3%83%96&form=hpcapt&filters=HpDate%3a%2220261223_1500%22",
+      "zh-CN": "https://www.bing.com/search?q=%e5%b9%b3%e5%ae%89%e5%a4%9c&form=hpcapt&mkt=zh-cn",
+      "en-IN": "https://www.bing.com/search?q=Christmas+Eve&form=hpcapt&filters=HpDate%3a%2220261223_1830%22"
+    },
+    "urlbases": {
+      "en-ww": "/th?id=OHR.SantaStockings_EN-US6378140542",
+      "en-US": "/th?id=OHR.SantaStockings_EN-US6378140542",
+      "en-GB": "/th?id=OHR.SantaStockings_EN-GB3689320023",
+      "en-CA": "/th?id=OHR.SantaStockings_EN-CA3313528274",
+      "de-DE": "/th?id=OHR.SantaStockings_DE-DE3974923242",
+      "fr-FR": "/th?id=OHR.SantaStockings_FR-FR7903278032",
+      "it-IT": "/th?id=OHR.SantaStockings_IT-IT5704234745",
+      "es-ES": "/th?id=OHR.SantaStockings_ES-ES9105881802",
+      "pt-BR": "/th?id=OHR.SantaStockings_PT-BR6414774662",
+      "ja-JP": "/th?id=OHR.SantaStockings_JA-JP7101901944",
+      "zh-CN": "/th?id=OHR.SantaStockings_ZH-CN9883648008",
+      "en-IN": "/th?id=OHR.SantaStockings_EN-IN4694279533"
+    }
+  },
+  "EdinburghHoliday": {
+    "name": "EdinburghHoliday",
+    "urlbase": "/th?id=OHR.EdinburghHoliday_EN-US6050853867",
+    "date": "20261223",
+    "dateFormatted": "December 23, 2026",
+    "markets": [
+      {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
+      {
+        "code": "en-US",
+        "name": "US",
+        "flag": "us"
+      },
+      {
+        "code": "en-GB",
+        "name": "UK",
+        "flag": "gb"
+      },
+      {
+        "code": "en-CA",
+        "name": "CA",
+        "flag": "ca"
+      },
+      {
+        "code": "de-DE",
+        "name": "DE",
+        "flag": "de"
+      },
+      {
+        "code": "fr-FR",
+        "name": "FR",
+        "flag": "fr"
+      },
+      {
+        "code": "it-IT",
+        "name": "IT",
+        "flag": "it"
+      },
+      {
+        "code": "es-ES",
+        "name": "ES",
+        "flag": "es"
+      },
+      {
+        "code": "pt-BR",
+        "name": "BR",
+        "flag": "br"
+      },
+      {
+        "code": "ja-JP",
+        "name": "JP",
+        "flag": "jp"
+      },
+      {
+        "code": "zh-CN",
+        "name": "CN",
+        "flag": "cn"
+      },
+      {
+        "code": "en-IN",
+        "name": "IN",
+        "flag": "in"
+      }
+    ],
+    "titles": {
+      "en-ww": "Wrapped in lights. The Dome restaurant in Edinburgh, Scotland",
       "en-US": "Wrapped in lights. The Dome restaurant in Edinburgh, Scotland",
       "en-GB": "Wrapped in lights. The Dome restaurant in Edinburgh, Scotland",
       "en-CA": "Wrapped in lights. The Dome restaurant in Edinburgh, Scotland",
@@ -75,6 +236,7 @@
       "en-IN": "Wrapped in lights. The Dome restaurant in Edinburgh, Scotland"
     },
     "copyrights": {
+      "en-ww": "The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)",
       "en-US": "The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)",
       "en-GB": "The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)",
       "en-CA": "The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)",
@@ -88,6 +250,7 @@
       "en-IN": "The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)"
     },
     "descs": {
+      "en-ww": "Thousands of twinkling lights spiral around the towering columns of Edinburgh’s The Dome, transforming its stately façade into the holiday spectacle seen in today's image. Formerly a bank headquarters, the landmark also features gilded balusters, arched ceilings, and a central dome, its design evoking a classical Greek temple in the middle of the bustling city. Today, the historic building has entered the hospitality world, now home to The Dome, a popular restaurant and bar well known for its elaborate holiday display. Each year, thousands of lights, garlands, and ornaments transform the grand building into one of the Scottish capital's most distinctive festive sights. The decorations are on display this season until January 10.",
       "en-US": "Thousands of twinkling lights spiral around the towering columns of Edinburgh’s The Dome, transforming its stately façade into the holiday spectacle seen in today's image. Formerly a bank headquarters, the landmark also features gilded balusters, arched ceilings, and a central dome, its design evoking a classical Greek temple in the middle of the bustling city. Today, the historic building has entered the hospitality world, now home to The Dome, a popular restaurant and bar well known for its elaborate holiday display. Each year, thousands of lights, garlands, and ornaments transform the grand building into one of the Scottish capital's most distinctive festive sights. The decorations are on display this season until January 10.",
       "en-GB": "Thousands of twinkling lights spiral around the towering columns of Edinburgh’s The Dome, transforming its stately façade into the festive spectacle pictured here. Once the headquarters of a bank, the landmark features gilded balusters, arched ceilings and an impressive central domed roof, with its architecture evoking a classical Greek temple in the heart of the bustling city. Today, the historic building houses a popular restaurant and bar, renowned for its elaborate festive display. Each year, thousands of lights, garlands and ornaments transform the grand building into one of the Scottish capital’s most distinctive festive sights. The decorations remain on display until 10 January.",
       "en-CA": "Thousands of twinkling lights spiral around the towering columns of Edinburgh's The Dome, transforming its stately façade into the holiday spectacle seen in today's image. Formerly a bank headquarters, the landmark also features gilded balusters, arched ceilings and a central dome, its design evoking a classical Greek temple in the middle of the bustling city. Today, the historic building has entered the hospitality world and is now home to The Dome, a popular restaurant and bar well known for its elaborate holiday display. Each year, thousands of lights, garlands and ornaments transform the grand building into one of the Scottish capital's most distinctive festive sights. The decorations are on display this season until January 10.",
@@ -104,6 +267,7 @@
       "zh-CN": "爱丁堡穹顶于1996年在乔治街14号开业；该址曾是医师会馆和苏格兰商业银行所在地。"
     },
     "captions": {
+      "en-ww": "The Dome restaurant in Edinburgh, Scotland",
       "en-US": "The Dome restaurant in Edinburgh, Scotland",
       "en-GB": "The Dome restaurant in Edinburgh, Scotland",
       "en-CA": "The Dome restaurant in Edinburgh, Scotland",
@@ -117,6 +281,7 @@
       "en-IN": "The Dome restaurant in Edinburgh, Scotland"
     },
     "copyrightlinks": {
+      "en-ww": "https://www.bing.com/search?q=the+dome+edinburgh+christmas&form=hpcapt&filters=HpDate%3a%2220261223_0800%22",
       "en-US": "https://www.bing.com/search?q=the+dome+edinburgh+christmas&form=hpcapt&filters=HpDate%3a%2220261223_0800%22",
       "en-GB": "https://www.bing.com/search?q=the+dome+edinburgh+christmas&form=hpcapt&filters=HpDate%3a%2220261223_0000%22",
       "en-CA": "https://www.bing.com/search?q=the+dome+edinburgh+christmas&form=hpcapt&filters=HpDate%3a%2220261223_0500%22",
@@ -130,6 +295,7 @@
       "en-IN": "https://www.bing.com/search?q=the+dome+edinburgh+christmas&form=hpcapt&filters=HpDate%3a%2220261222_1830%22"
     },
     "urlbases": {
+      "en-ww": "/th?id=OHR.EdinburghHoliday_EN-US6050853867",
       "en-US": "/th?id=OHR.EdinburghHoliday_EN-US6050853867",
       "en-GB": "/th?id=OHR.EdinburghHoliday_EN-GB3777281512",
       "en-CA": "/th?id=OHR.EdinburghHoliday_EN-CA5313966107",
@@ -150,6 +316,11 @@
     "dateFormatted": "December 22, 2026",
     "markets": [
       {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
+      {
         "code": "en-US",
         "name": "US",
         "flag": "us"
@@ -201,6 +372,7 @@
       }
     ],
     "titles": {
+      "en-ww": "A nub of holiday magic. Holiday lights on Nubble Light, York, Maine",
       "en-US": "A nub of holiday magic. Holiday lights on Nubble Light, York, Maine",
       "en-GB": "A nub of festive magic. Festive lights on Nubble Light, York, Maine, USA",
       "en-CA": "A nub of holiday magic. Holiday lights on Nubble Light, York, Maine",
@@ -213,6 +385,7 @@
       "en-IN": "A nub of festive magic. Cape Neddick Light in York, Maine, USA"
     },
     "copyrights": {
+      "en-ww": "Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)",
       "en-US": "Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)",
       "en-GB": "Festive lights on Cape Neddick Light in York, Maine, USA (© DenisTangneyJr/Getty Images)",
       "en-CA": "Holiday lights on Cape Neddick Light in York, Maine, USA (© DenisTangneyJr/Getty Images)",
@@ -225,6 +398,7 @@
       "en-IN": "Holiday lights on Cape Neddick Light in York, Maine, USA (© DenisTangneyJr/Getty Images)"
     },
     "descs": {
+      "en-ww": "Cape Neddick Light shines a little brighter for the holidays in today's image, with festive lights tracing the lighthouse and keeper's house above Maine's snowy coastline. Better known as Nubble Light or the Nubble, the lighthouse—one of 65 across the state—was built on this rocky granite \"nub\" of an island just offshore from York and has guided sailors along the coast since 1879. While the lighthouse and grounds aren't currently open to the public, the Nubble continues to shine over the Atlantic today, and each holiday season, thousands of twinkling lights transform the beloved landmark into a scene fit for a holiday card.",
       "en-US": "Cape Neddick Light shines a little brighter for the holidays in today's image, with festive lights tracing the lighthouse and keeper's house above Maine's snowy coastline. Better known as Nubble Light or the Nubble, the lighthouse—one of 65 across the state—was built on this rocky granite \"nub\" of an island just offshore from York and has guided sailors along the coast since 1879. While the lighthouse and grounds aren't currently open to the public, the Nubble continues to shine over the Atlantic today, and each holiday season, thousands of twinkling lights transform the beloved landmark into a scene fit for a holiday card.",
       "en-GB": "Cape Neddick Light shines a little brighter during December in today's image, with festive lights tracing the lighthouse and keeper's house above Maine's snowy coastline. Better known as Nubble Light or simply the Nubble, the lighthouse – one of 65 in the state – was built on this rocky granite outcrop just off the coast from York and has guided sailors along the coast since 1879. While the lighthouse and grounds aren't currently open to the public, the Nubble continues to shine over the Atlantic today. Each Christmas, thousands of twinkling lights transform the beloved landmark into a scene worthy of a greetings card.",
       "en-CA": "Cape Neddick Light shines a little brighter for the holidays in today's image, with festive lights tracing the lighthouse and keeper's house above Maine's snowy coastline. Better known as Nubble Light or the Nubble, the lighthouse, one of 65 across the state, was built on this rocky granite \"nub\" of an island just offshore from York and has guided sailors along the coast since 1879. While the lighthouse and grounds aren't currently open to the public, the Nubble continues to shine over the Atlantic today, and each holiday season, thousands of twinkling lights transform the beloved landmark into a scene fit for a holiday card.",
@@ -238,6 +412,7 @@
     },
     "quickFacts": {},
     "captions": {
+      "en-ww": "Holiday lights on Nubble Light, York, Maine",
       "en-US": "Holiday lights on Nubble Light, York, Maine",
       "en-GB": "Festive lights on Nubble Light, York, Maine, USA",
       "en-CA": "Holiday lights on Nubble Light, York, Maine",
@@ -250,6 +425,7 @@
       "en-IN": "Cape Neddick Light in York, Maine, USA"
     },
     "copyrightlinks": {
+      "en-ww": "https://www.bing.com/search?q=nubble+lighthouse+maine&form=hpcapt&filters=HpDate%3a%2220261222_0800%22",
       "en-US": "https://www.bing.com/search?q=nubble+lighthouse+maine&form=hpcapt&filters=HpDate%3a%2220261222_0800%22",
       "en-GB": "https://www.bing.com/search?q=nubble+lighthouse+maine&form=hpcapt&filters=HpDate%3a%2220261222_0000%22",
       "en-CA": "https://www.bing.com/search?q=nubble+lighthouse+maine&form=hpcapt&filters=HpDate%3a%2220261222_0500%22",
@@ -262,6 +438,7 @@
       "en-IN": "https://www.bing.com/search?q=nubble+lighthouse+maine&form=hpcapt&filters=HpDate%3a%2220261221_1830%22"
     },
     "urlbases": {
+      "en-ww": "/th?id=OHR.HolidayNeddick_EN-US2663088849",
       "en-US": "/th?id=OHR.HolidayNeddick_EN-US2663088849",
       "en-GB": "/th?id=OHR.HolidayNeddick_EN-GB3925885170",
       "en-CA": "/th?id=OHR.HolidayNeddick_EN-CA5142157903",
@@ -281,6 +458,11 @@
     "dateFormatted": "December 21, 2026",
     "markets": [
       {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
+      {
         "code": "en-US",
         "name": "US",
         "flag": "us"
@@ -332,6 +514,7 @@
       }
     ],
     "titles": {
+      "en-ww": "Golden light on the longest night. Winter solstice, Seventeen-Arch Bridge, China",
       "en-US": "Golden light on the longest night. Winter solstice, Seventeen-Arch Bridge, China",
       "en-GB": "Golden light on the longest night. Winter solstice, Seventeen-Arch Bridge, China",
       "en-CA": "Golden light on the longest night. Winter solstice, Seventeen-Arch Bridge, China",
@@ -344,6 +527,7 @@
       "en-IN": "Golden light on the longest night. Winter solstice, Seventeen-Arch Bridge, China"
     },
     "copyrights": {
+      "en-ww": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)",
       "en-US": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)",
       "en-GB": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)",
       "en-CA": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)",
@@ -356,6 +540,7 @@
       "en-IN": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)"
     },
     "descs": {
+      "en-ww": "Built in 1750 during the Qing dynasty, the Seventeen-Arch Bridge in Beijing Summer Palace connects popular tourist site Nanhu Island to the eastern shore of Kunming Lake and features 17 arches carved from gray-green granite. Hundreds of white marble posts across the 150-meter-long bridge are decorated with stone lions. Some appear to be on patrol; others seem to be playing a game of hide-and-seek—but all were built as protective symbols to ward off evil spirits. The bridge is famous for the \"Golden Light Through the Arches\" winter sunset phenomenon, visible from November to January, with the peak viewing period around the winter solstice. The setting sun aligns with the bridge, sending golden light through its arches and creating the luminous effect seen in today's image.",
       "en-US": "Built in 1750 during the Qing dynasty, the Seventeen-Arch Bridge in Beijing Summer Palace connects popular tourist site Nanhu Island to the eastern shore of Kunming Lake and features 17 arches carved from gray-green granite. Hundreds of white marble posts across the 150-meter-long bridge are decorated with stone lions. Some appear to be on patrol; others seem to be playing a game of hide-and-seek—but all were built as protective symbols to ward off evil spirits. The bridge is famous for the \"Golden Light Through the Arches\" winter sunset phenomenon, visible from November to January, with the peak viewing period around the winter solstice. The setting sun aligns with the bridge, sending golden light through its arches and creating the luminous effect seen in today's image.",
       "en-GB": "Built in 1750 during the Qing dynasty, the Seventeen-Arch Bridge in Beijing's Summer Palace links Nanhu Island, a popular visitor attraction, with the eastern shore of Kunming Lake. It features 17 arches carved from grey-green granite. Hundreds of white marble pillars line the 150-metre-long bridge, decorated with stone lions. Some appear to be on patrol; others seem to be playing a game of hide-and-seek. All were intended to ward off evil spirits. The bridge is famous for a winter sunset phenomenon known as \"Golden Light Through the Arches\", visible from November to January, with the best viewing period around the winter solstice. As the setting sun aligns with the bridge, golden light streams through its arches, creating the luminous effect seen in today's image.",
       "en-CA": "Built in 1750 during the Qing dynasty, the Seventeen-Arch Bridge in Beijing's Summer Palace connects the popular tourist site of Nanhu Island to the eastern shore of Kunming Lake and features 17 arches carved from grey-green granite. Hundreds of white marble posts along the 150-metre-long bridge are decorated with stone lions. Some appear to be on patrol, while others seem to be playing a game of hide-and-seek, but all were built as protective symbols to ward off evil spirits. The bridge is famous for the \"Golden Light Through the Arches\" winter sunset phenomenon, visible from November to January, with the peak viewing period around the winter solstice. The setting sun aligns with the bridge, sending golden light through its arches and creating the luminous effect seen in today's image.",
@@ -371,6 +556,7 @@
       "zh-CN": "北京颐和园内坐落着十七孔桥；颐和园于1998年被列入联合国教科文组织《世界遗产名录》。"
     },
     "captions": {
+      "en-ww": "Winter solstice, Seventeen-Arch Bridge, China",
       "en-US": "Winter solstice, Seventeen-Arch Bridge, China",
       "en-GB": "Winter solstice, Seventeen-Arch Bridge, China",
       "en-CA": "Winter solstice, Seventeen-Arch Bridge, China",
@@ -383,6 +569,7 @@
       "en-IN": "Winter solstice, Seventeen-Arch Bridge, China"
     },
     "copyrightlinks": {
+      "en-ww": "https://www.bing.com/search?q=winter+solstice&form=hpcapt&filters=HpDate%3a%2220261221_0800%22",
       "en-US": "https://www.bing.com/search?q=winter+solstice&form=hpcapt&filters=HpDate%3a%2220261221_0800%22",
       "en-GB": "https://www.bing.com/search?q=winter+solstice&form=hpcapt&filters=HpDate%3a%2220261221_0000%22",
       "en-CA": "https://www.bing.com/search?q=winter+solstice&form=hpcapt&filters=HpDate%3a%2220261221_0500%22",
@@ -395,6 +582,7 @@
       "en-IN": "https://www.bing.com/search?q=winter+solstice&form=hpcapt&filters=HpDate%3a%2220261220_1830%22"
     },
     "urlbases": {
+      "en-ww": "/th?id=OHR.KunmingSolstice_EN-US5747347508",
       "en-US": "/th?id=OHR.KunmingSolstice_EN-US5747347508",
       "en-GB": "/th?id=OHR.KunmingSolstice_EN-GB2331509568",
       "en-CA": "/th?id=OHR.KunmingSolstice_EN-CA4958077309",
@@ -413,6 +601,11 @@
     "date": "20261220",
     "dateFormatted": "December 20, 2026",
     "markets": [
+      {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
       {
         "code": "en-US",
         "name": "US",
@@ -470,6 +663,7 @@
       }
     ],
     "titles": {
+      "en-ww": "Warming up the polar night. Aurora borealis over Hamnøy in Norway",
       "en-US": "Warming up the polar night. Aurora borealis over Hamnøy in Norway",
       "en-GB": "Warming up the polar night. Aurora borealis over Hamnøy in Norway",
       "en-CA": "Warming up the polar night. Aurora borealis over Hamnøy in Norway",
@@ -483,6 +677,7 @@
       "en-IN": "Warming up the polar night. Aurora borealis over Hamnøy in Norway"
     },
     "copyrights": {
+      "en-ww": "Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)",
       "en-US": "Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)",
       "en-GB": "Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)",
       "en-CA": "Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)",
@@ -496,6 +691,7 @@
       "en-IN": "Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)"
     },
     "descs": {
+      "en-ww": "Green ribbons of light dance above Norway's Lofoten Islands, illuminating the fishing village of Hamnøy among snow-covered peaks and dark coastal waters. Traditional fishermen's cabins, or rorbuer, brighten the shoreline in today's image, reflecting a way of life shaped over centuries by the region's fishing heritage. Around the winter solstice, the islands experience polar night, when the sun remains below the horizon for several weeks. While the Northern Lights may appear in the night sky, hours of soft twilight also glow across the landscape in shades of blue, pink, orange, and purple. Beneath the steep mountains and colorful aurora, the fishing village reflects the enduring connection between Lofoten Islands' communities and the sea.",
       "en-US": "Green ribbons of light dance above Norway's Lofoten Islands, illuminating the fishing village of Hamnøy among snow-covered peaks and dark coastal waters. Traditional fishermen's cabins, or rorbuer, brighten the shoreline in today's image, reflecting a way of life shaped over centuries by the region's fishing heritage. Around the winter solstice, the islands experience polar night, when the sun remains below the horizon for several weeks. While the Northern Lights may appear in the night sky, hours of soft twilight also glow across the landscape in shades of blue, pink, orange, and purple. Beneath the steep mountains and colorful aurora, the fishing village reflects the enduring connection between Lofoten Islands' communities and the sea.",
       "en-GB": "Green ribbons of light dance above Norway's Lofoten Islands, illuminating the fishing village of Hamnøy among snow-covered peaks and dark coastal waters. Traditional fishing cabins, known as rorbuer, light up the shoreline in today's image, reflecting a way of life shaped over centuries by the region's fishing heritage. Around the winter solstice, the islands experience polar night, when the sun remains below the horizon for several weeks. While the Northern Lights may appear in the night sky, hours of soft twilight also glow across the landscape in shades of blue, pink, orange and purple. Beneath the steep mountains and colourful aurora, the fishing village reflects the enduring connection between the communities of the Lofoten Islands and the sea.",
       "en-CA": "Green ribbons of light dance above Norway's Lofoten Islands, illuminating the fishing village of Hamnøy among snow-covered peaks and dark coastal waters. Traditional fishermen's cabins, or rorbuer, brighten the shoreline in today's image, reflecting a way of life shaped over centuries by the region's fishing heritage. Around the winter solstice, the islands experience polar night, when the sun remains below the horizon for several weeks. While the Northern Lights may appear in the night sky, hours of soft twilight also glow across the landscape in shades of blue, pink, orange and purple. Beneath the steep mountains and colourful aurora, the fishing village reflects the enduring connection between the Lofoten Islands' communities and the sea.",
@@ -512,6 +708,7 @@
       "zh-CN": "极光的绿色光芒来自地球高层大气中的氧；来自太空的带电粒子使氧受激发光。"
     },
     "captions": {
+      "en-ww": "Aurora borealis over Hamnøy in Norway",
       "en-US": "Aurora borealis over Hamnøy in Norway",
       "en-GB": "Aurora borealis over Hamnøy in Norway",
       "en-CA": "Aurora borealis over Hamnøy in Norway",
@@ -525,6 +722,7 @@
       "en-IN": "Aurora borealis over Hamnøy in Norway"
     },
     "copyrightlinks": {
+      "en-ww": "https://www.bing.com/search?q=Hamnoy+Norway&form=hpcapt&filters=HpDate%3a%2220261220_0800%22",
       "en-US": "https://www.bing.com/search?q=Hamnoy+Norway&form=hpcapt&filters=HpDate%3a%2220261220_0800%22",
       "en-GB": "https://www.bing.com/search?q=Hamnoy+Norway&form=hpcapt&filters=HpDate%3a%2220261220_0000%22",
       "en-CA": "https://www.bing.com/search?q=Hamnoy+Norway&form=hpcapt&filters=HpDate%3a%2220261220_0500%22",
@@ -538,6 +736,7 @@
       "en-IN": "https://www.bing.com/search?q=Hamnoy+Norway&form=hpcapt&filters=HpDate%3a%2220261219_1830%22"
     },
     "urlbases": {
+      "en-ww": "/th?id=OHR.Hamnoy_EN-US3177203529",
       "en-US": "/th?id=OHR.Hamnoy_EN-US3177203529",
       "en-GB": "/th?id=OHR.Hamnoy_EN-GB4018996810",
       "en-CA": "/th?id=OHR.Hamnoy_EN-CA3155196649",
@@ -558,6 +757,11 @@
     "dateFormatted": "December 19, 2026",
     "markets": [
       {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
+      {
         "code": "en-US",
         "name": "US",
         "flag": "us"
@@ -614,6 +818,7 @@
       }
     ],
     "titles": {
+      "en-ww": "A black and white winter. Two giant pandas climbing a tree, Sichuan, China",
       "en-US": "A black and white winter. Two giant pandas climbing a tree, Sichuan, China",
       "en-GB": "A black and white winter. Two giant pandas climbing a tree, Sichuan, China",
       "en-CA": "A black and white winter. Two giant pandas climbing a tree, Sichuan, China",
@@ -627,6 +832,7 @@
       "en-IN": "A black and white winter. Two giant pandas climbing a tree, Sichuan, China"
     },
     "copyrights": {
+      "en-ww": "Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)",
       "en-US": "Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)",
       "en-GB": "Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)",
       "en-CA": "Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)",
@@ -640,6 +846,7 @@
       "en-IN": "Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)"
     },
     "descs": {
+      "en-ww": "It's a winter wonderland for the two giant pandas in today's image, their distinctive black-and-white coats standing out against the snow flurries around them. For years, the giant panda's place in the bear family tree puzzled scientists. Similarities in facial markings, behavior, and other traits once raised questions about whether giant pandas were more closely related to raccoons, but genetic research confirmed they are true bears, belonging to the family Ursidae alongside polar bears, brown bears, and black bears. Unlike some of their bear cousins, pandas don't hibernate, remaining active year-round. Native to the mountain forests of central China, these iconic bears are also skilled climbers, using powerful limbs and sharp claws to navigate the trees.",
       "en-US": "It's a winter wonderland for the two giant pandas in today's image, their distinctive black-and-white coats standing out against the snow flurries around them. For years, the giant panda's place in the bear family tree puzzled scientists. Similarities in facial markings, behavior, and other traits once raised questions about whether giant pandas were more closely related to raccoons, but genetic research confirmed they are true bears, belonging to the family Ursidae alongside polar bears, brown bears, and black bears. Unlike some of their bear cousins, pandas don't hibernate, remaining active year-round. Native to the mountain forests of central China, these iconic bears are also skilled climbers, using powerful limbs and sharp claws to navigate the trees.",
       "en-GB": "It's a winter wonderland for the two giant pandas in today's image, their distinctive black-and-white coats standing out against the falling snow. For years, the giant panda's place in the bear family tree puzzled scientists. Similarities in facial markings, behaviour and other traits once raised questions about whether giant pandas were more closely related to raccoons. However, genetic research confirmed that they are true bears, belonging to the family Ursidae, which also includes polar bears, brown bears and black bears. Unlike some of their bear cousins, pandas don't hibernate, remaining active throughout the year. Native to the mountain forests of central China, these iconic bears are also skilled climbers, using their powerful limbs and sharp claws to climb among the trees.",
       "en-CA": "It's a winter wonderland for the two giant pandas in today's image, their distinctive black-and-white coats standing out against the snow flurries around them. For years, the giant panda's place in the bear family tree puzzled scientists. Similarities in facial markings, behaviour and other traits once raised questions about whether giant pandas were more closely related to raccoons, but genetic research confirmed they are true bears, belonging to the family Ursidae alongside polar bears, brown bears and black bears. Unlike some of their bear cousins, pandas don't hibernate, remaining active year-round. Native to the mountain forests of central China, these iconic bears are also skilled climbers, using powerful limbs and sharp claws to navigate the trees.",
@@ -656,6 +863,7 @@
       "zh-CN": "大熊猫增大的腕骨像可对握的拇指一样发挥作用，帮助它抓握每天食用的竹子。"
     },
     "captions": {
+      "en-ww": "Two giant pandas climbing a tree, Sichuan, China",
       "en-US": "Two giant pandas climbing a tree, Sichuan, China",
       "en-GB": "Two giant pandas climbing a tree, Sichuan, China",
       "en-CA": "Two giant pandas climbing a tree, Sichuan, China",
@@ -669,6 +877,7 @@
       "en-IN": "Two giant pandas climbing a tree, Sichuan, China"
     },
     "copyrightlinks": {
+      "en-ww": "https://www.bing.com/search?q=giant+pandas&form=hpcapt&filters=HpDate%3a%2220261219_0800%22",
       "en-US": "https://www.bing.com/search?q=giant+pandas&form=hpcapt&filters=HpDate%3a%2220261219_0800%22",
       "en-GB": "https://www.bing.com/search?q=giant+pandas&form=hpcapt&filters=HpDate%3a%2220261219_0000%22",
       "en-CA": "https://www.bing.com/search?q=giant+pandas&form=hpcapt&filters=HpDate%3a%2220261219_0500%22",
@@ -682,6 +891,7 @@
       "en-IN": "https://www.bing.com/search?q=giant+pandas&form=hpcapt&filters=HpDate%3a%2220261218_1830%22"
     },
     "urlbases": {
+      "en-ww": "/th?id=OHR.Ailuropoda_EN-US5507875214",
       "en-US": "/th?id=OHR.Ailuropoda_EN-US5507875214",
       "en-GB": "/th?id=OHR.Ailuropoda_EN-GB1188226248",
       "en-CA": "/th?id=OHR.Ailuropoda_EN-CA4552764510",
@@ -702,6 +912,11 @@
     "dateFormatted": "December 18, 2026",
     "markets": [
       {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
+      {
         "code": "en-US",
         "name": "US",
         "flag": "us"
@@ -758,6 +973,7 @@
       }
     ],
     "titles": {
+      "en-ww": "The glow of inspiration. Porto Venere, La Spezia, Italy",
       "en-US": "The glow of inspiration. Porto Venere, La Spezia, Italy",
       "en-GB": "The glow of inspiration. Porto Venere, La Spezia, Italy",
       "en-CA": "The glow of inspiration. Porto Venere, La Spezia, Italy",
@@ -771,6 +987,7 @@
       "en-IN": "The glow of inspiration. Porto Venere, La Spezia, Italy"
     },
     "copyrights": {
+      "en-ww": "Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)",
       "en-US": "Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)",
       "en-GB": "Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)",
       "en-CA": "Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)",
@@ -784,6 +1001,7 @@
       "en-IN": "Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)"
     },
     "descs": {
+      "en-ww": "Nestled along the coast in northwestern Italy, the colorful waterfront buildings of Porto Venere shine with festive lights in today's image. The Church of San Pietro overlooks the Ligurian Sea while the historic Doria Castle stands watch over the village, as its reflection shimmers across the harbor among rows of moored boats. Porto Venere sits at the edge of the Gulf of Poets, named for the writers and artists long inspired by this picturesque stretch of coastline. For centuries, the seaside village has drawn much of its character from the Mediterranean, blending its natural beauty and coastal culture. In December, the holiday season adds a little extra sparkle to the coast.",
       "en-US": "Nestled along the coast in northwestern Italy, the colorful waterfront buildings of Porto Venere shine with festive lights in today's image. The Church of San Pietro overlooks the Ligurian Sea while the historic Doria Castle stands watch over the village, as its reflection shimmers across the harbor among rows of moored boats. Porto Venere sits at the edge of the Gulf of Poets, named for the writers and artists long inspired by this picturesque stretch of coastline. For centuries, the seaside village has drawn much of its character from the Mediterranean, blending its natural beauty and coastal culture. In December, the holiday season adds a little extra sparkle to the coast.",
       "en-GB": "Nestled along the coast in north-west Italy, the colourful waterfront buildings of Porto Venere glow with festive lights in today's image. The Church of San Pietro overlooks the Ligurian Sea, while historic Doria Castle stands watch over the village. Its reflection shimmers across the harbour, among rows of moored boats. Porto Venere sits at the edge of the Gulf of Poets, named after the writers and artists who have long drawn inspiration from this picturesque stretch of coastline. For centuries, the seaside village has been shaped by its Mediterranean setting, blending natural beauty with coastal culture. In December, the festive season adds a little extra sparkle to the coast.",
       "en-CA": "Nestled along the coast of northwestern Italy, the colourful waterfront buildings of Porto Venere shine with festive lights in today's image. The Church of San Pietro overlooks the Ligurian Sea while the historic Doria Castle stands watch over the village, its reflection shimmering across the harbour among rows of moored boats. Porto Venere sits at the edge of the Gulf of Poets, named for the writers and artists long inspired by this picturesque stretch of coastline. For centuries, the seaside village has drawn much of its character from the Mediterranean, blending natural beauty with coastal culture. In December, the holiday season adds a little extra sparkle to the shore.",
@@ -800,6 +1018,7 @@
       "zh-CN": "韦内雷港与附近的五渔村同属一处联合国教科文组织世界遗产文化景观，于1997年列入《世界遗产名录》。"
     },
     "captions": {
+      "en-ww": "Porto Venere, La Spezia, Italy",
       "en-US": "Porto Venere, La Spezia, Italy",
       "en-GB": "Porto Venere, La Spezia, Italy",
       "en-CA": "Porto Venere, La Spezia, Italy",
@@ -813,6 +1032,7 @@
       "en-IN": "Porto Venere, La Spezia, Italy"
     },
     "copyrightlinks": {
+      "en-ww": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italy&form=hpcapt&filters=HpDate%3a%2220261218_0800%22",
       "en-US": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italy&form=hpcapt&filters=HpDate%3a%2220261218_0800%22",
       "en-GB": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italy&form=hpcapt&filters=HpDate%3a%2220261218_0000%22",
       "en-CA": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italy&form=hpcapt&filters=HpDate%3a%2220261218_0500%22",
@@ -826,6 +1046,7 @@
       "en-IN": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italy&form=hpcapt&filters=HpDate%3a%2220261217_1830%22"
     },
     "urlbases": {
+      "en-ww": "/th?id=OHR.PortoVenere_EN-US4168711770",
       "en-US": "/th?id=OHR.PortoVenere_EN-US4168711770",
       "en-GB": "/th?id=OHR.PortoVenere_EN-GB4163386040",
       "en-CA": "/th?id=OHR.PortoVenere_EN-CA4367846440",
@@ -846,6 +1067,11 @@
     "dateFormatted": "December 17, 2026",
     "markets": [
       {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
+      {
         "code": "en-US",
         "name": "US",
         "flag": "us"
@@ -902,6 +1128,7 @@
       }
     ],
     "titles": {
+      "en-ww": "Taking the scenic route. First Tadami River Bridge, Japan",
       "en-US": "Taking the scenic route. First Tadami River Bridge, Japan",
       "en-GB": "Taking the scenic route. First Tadami River Bridge, Japan",
       "en-CA": "Taking the scenic route. First Tadami River Bridge, Japan",
@@ -915,6 +1142,7 @@
       "en-IN": "Taking the scenic route. First Tadami River Bridge, Japan"
     },
     "copyrights": {
+      "en-ww": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)",
       "en-US": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)",
       "en-GB": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)",
       "en-CA": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)",
@@ -928,6 +1156,7 @@
       "en-IN": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)"
     },
     "descs": {
+      "en-ww": "Welcome to one of Japan's snowiest regions, where this little train carries passengers across 84 miles of rugged, mountainous landscapes. The Tadami Line runs through some of the most rural parts of Fukushima Prefecture before crossing into its neighbor, Niigata, on the country's biggest island, Honshu.",
       "en-US": "Welcome to one of Japan's snowiest regions, where this little train carries passengers across 84 miles of rugged, mountainous landscapes. The Tadami Line runs through some of the most rural parts of Fukushima Prefecture before crossing into its neighbor, Niigata, on the country's biggest island, Honshu.",
       "en-GB": "Welcome to one of Japan's snowiest regions, where this little train carries passengers along 135 kilometres of rugged mountain scenery. The Tadami Line runs through some of the most rural parts of Fukushima Prefecture before crossing into neighbouring Niigata Prefecture, on Honshu, Japan's largest island.",
       "en-CA": "Welcome to one of Japan’s snowiest regions, where a small train carries passengers across 135 kilometres of rugged mountain scenery. The Tadami Line passes through some of the most remote parts of Fukushima Prefecture before crossing into neighbouring Niigata on Honshu, Japan’s largest island. Winding alongside the Tadami River, the railway travels through tunnels, over bridges and past forested mountains, offering striking views in every season. One of its most famous landmarks is the First Tadami River Bridge, shown in today’s image spanning a wooded valley with its iron framework reflected in the waters below. For photographers hoping to capture the perfect shot, timing is everything as the distinctive green train makes its way between stations near the town of Mishima.",
@@ -944,6 +1173,7 @@
       "zh-CN": "2011年7月的暴雨导致只见线部分路段停运；2022年10月1日，该线恢复全线运行。"
     },
     "captions": {
+      "en-ww": "First Tadami River Bridge, Japan",
       "en-US": "First Tadami River Bridge, Japan",
       "en-GB": "First Tadami River Bridge, Japan",
       "en-CA": "First Tadami River Bridge, Japan",
@@ -957,6 +1187,7 @@
       "en-IN": "First Tadami River Bridge, Japan"
     },
     "copyrightlinks": {
+      "en-ww": "https://www.bing.com/search?q=Tadami+Line+Japan&form=hpcapt&filters=HpDate%3a%2220261217_0800%22",
       "en-US": "https://www.bing.com/search?q=Tadami+Line+Japan&form=hpcapt&filters=HpDate%3a%2220261217_0800%22",
       "en-GB": "https://www.bing.com/search?q=Tadami+Line+Japan&form=hpcapt&filters=HpDate%3a%2220261217_0000%22",
       "en-CA": "https://www.bing.com/search?q=Tadami+Line+Japan&form=hpcapt&filters=HpDate%3a%2220261217_0500%22",
@@ -970,6 +1201,7 @@
       "en-IN": "https://www.bing.com/search?q=Tadami+Line+Japan&form=hpcapt&filters=HpDate%3a%2220261216_1830%22"
     },
     "urlbases": {
+      "en-ww": "/th?id=OHR.TadamiLineTrain_EN-US7961115982",
       "en-US": "/th?id=OHR.TadamiLineTrain_EN-US7961115982",
       "en-GB": "/th?id=OHR.TadamiLineTrain_EN-GB9947420568",
       "en-CA": "/th?id=OHR.TadamiLineTrain_EN-CA7571627233",
@@ -990,6 +1222,11 @@
     "dateFormatted": "December 16, 2026",
     "markets": [
       {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
+      {
         "code": "en-US",
         "name": "US",
         "flag": "us"
@@ -1046,6 +1283,7 @@
       }
     ],
     "titles": {
+      "en-ww": "Snow and alpenglow. Spruce forest, Pokljuka, Slovenia",
       "en-US": "Snow and alpenglow. Spruce forest, Pokljuka, Slovenia",
       "en-GB": "Snow and alpenglow. Spruce forest, Pokljuka, Slovenia",
       "en-CA": "Snow and alpenglow. Spruce forest, Pokljuka, Slovenia",
@@ -1059,6 +1297,7 @@
       "en-IN": "Snow and alpenglow. Spruce forest, Pokljuka, Slovenia"
     },
     "copyrights": {
+      "en-ww": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)",
       "en-US": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)",
       "en-GB": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)",
       "en-CA": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)",
@@ -1072,6 +1311,7 @@
       "en-IN": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)"
     },
     "descs": {
+      "en-ww": "At the southeastern tip of the Alps, Mount Triglav rises to 9,396 feet, the highest point in Slovenia. Scaling this national icon is a rite of passage in a country where hiking and mountaineering are considered part of its heritage. The Triglav massif is pictured here, towering above the sprawling spruce forests of Pokljuka, a high plateau stretching across this section of the Julian Alps. More than half of Slovenia is covered by forest.",
       "en-US": "At the southeastern tip of the Alps, Mount Triglav rises to 9,396 feet, the highest point in Slovenia. Scaling this national icon is a rite of passage in a country where hiking and mountaineering are considered part of its heritage. The Triglav massif is pictured here, towering above the sprawling spruce forests of Pokljuka, a high plateau stretching across this section of the Julian Alps. More than half of Slovenia is covered by forest.",
       "en-GB": "At the south-east edge of the Alps, Mount Triglav rises to 2,864 metres, making it the highest point in Slovenia. Climbing this national icon is a rite of passage in a country where hiking and mountaineering are considered part of its heritage. Pictured here is the Triglav massif, towering above the sprawling spruce forests of Pokljuka, a high plateau stretching across this section of the Julian Alps. More than half of Slovenia is covered by forest.",
       "en-CA": "At the southeastern edge of the Alps, Mount Triglav rises to 2,864 metres, making it Slovenia’s highest peak and a powerful national symbol. Towering above the vast spruce forests of the Pokljuka Plateau in the Julian Alps, the Triglav massif is at the heart of a landscape where hiking and mountaineering are deeply rooted traditions. This part of Triglav National Park is popular year-round, attracting cross-country skiers, biathletes and hikers heading into the high alpine terrain. In today’s image, the first light of a cold winter morning bathes the peaks of the Triglav massif in alpenglow, the soft pink hue that illuminates mountain summits at sunrise and sunset, especially during the colder months.",
@@ -1088,6 +1328,7 @@
       "zh-CN": "在波克柳卡高原，戈雷列克泥炭沼泽步道长约1公里，设有五处信息点，并在湿地段铺设木质栈道。"
     },
     "captions": {
+      "en-ww": "Spruce forest, Pokljuka, Slovenia",
       "en-US": "Spruce forest, Pokljuka, Slovenia",
       "en-GB": "Spruce forest, Pokljuka, Slovenia",
       "en-CA": "Spruce forest, Pokljuka, Slovenia",
@@ -1101,6 +1342,7 @@
       "en-IN": "Spruce forest, Pokljuka, Slovenia"
     },
     "copyrightlinks": {
+      "en-ww": "https://www.bing.com/search?q=Pokljuka&form=hpcapt&filters=HpDate%3a%2220261216_0800%22",
       "en-US": "https://www.bing.com/search?q=Pokljuka&form=hpcapt&filters=HpDate%3a%2220261216_0800%22",
       "en-GB": "https://www.bing.com/search?q=Pokljuka&form=hpcapt&filters=HpDate%3a%2220261216_0000%22",
       "en-CA": "https://www.bing.com/search?q=Pokljuka&form=hpcapt&filters=HpDate%3a%2220261216_0500%22",
@@ -1114,6 +1356,7 @@
       "en-IN": "https://www.bing.com/search?q=Pokljuka&form=hpcapt&filters=HpDate%3a%2220261215_1830%22"
     },
     "urlbases": {
+      "en-ww": "/th?id=OHR.Pokljuka_EN-US7749486814",
       "en-US": "/th?id=OHR.Pokljuka_EN-US7749486814",
       "en-GB": "/th?id=OHR.Pokljuka_EN-GB4286241229",
       "en-CA": "/th?id=OHR.Pokljuka_EN-CA7289460482",
@@ -1134,6 +1377,11 @@
     "dateFormatted": "December 15, 2026",
     "markets": [
       {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
+      {
         "code": "en-US",
         "name": "US",
         "flag": "us"
@@ -1190,6 +1438,7 @@
       }
     ],
     "titles": {
+      "en-ww": "Aglow in the Black Forest. Christmas market in Germany’s Ravenna Gorge",
       "en-US": "Aglow in the Black Forest. Christmas market in Germany’s Ravenna Gorge",
       "en-GB": "Aglow in the Black Forest. Christmas market in Germany's Ravenna Gorge",
       "en-CA": "Aglow in the Black Forest. Christmas market in Germany’s Ravenna Gorge",
@@ -1203,6 +1452,7 @@
       "en-IN": "Aglow in the Black Forest. Christmas market in Germany's Ravenna Gorge"
     },
     "copyrights": {
+      "en-ww": "Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)",
       "en-US": "Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)",
       "en-GB": "Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)",
       "en-CA": "Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)",
@@ -1216,6 +1466,7 @@
       "en-IN": "Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)"
     },
     "descs": {
+      "en-ww": "While other Christmas markets favor town squares lined with shops and churches, the one featured in today's image embraces the steep, wooded hills of the Ravenna Gorge in Baden-Württemberg, southwest Germany. Huddled beneath the arches of a towering viaduct in the heart of the Black Forest, this small market features merchants selling wooden toys, cuckoo clocks, and other local crafts. Foodies can follow their noses to stalls packed with Black Forest delicacies to savor, washed down with mulled wine, hot chocolate, or apple cider. To frame this festive scene, the Ravenna Bridge's arches light up in different colors after dark, while train whistles echo down the gorge, announcing their arrival before they rumble overhead.",
       "en-US": "While other Christmas markets favor town squares lined with shops and churches, the one featured in today's image embraces the steep, wooded hills of the Ravenna Gorge in Baden-Württemberg, southwest Germany. Huddled beneath the arches of a towering viaduct in the heart of the Black Forest, this small market features merchants selling wooden toys, cuckoo clocks, and other local crafts. Foodies can follow their noses to stalls packed with Black Forest delicacies to savor, washed down with mulled wine, hot chocolate, or apple cider. To frame this festive scene, the Ravenna Bridge's arches light up in different colors after dark, while train whistles echo down the gorge, announcing their arrival before they rumble overhead.",
       "en-GB": "While many Christmas markets favour town squares lined with shops and churches, the market pictured here embraces the steep, wooded hills of the Ravenna Gorge in Baden-Württemberg, south-west Germany. Huddled beneath the arches of a towering viaduct in the heart of the Black Forest, this small market features stallholders selling wooden toys, cuckoo clocks and other local crafts. Food lovers can follow their noses to stalls packed with Black Forest delicacies to warm themselves up, washed down with mulled wine, hot chocolate or warm spiced apple juice. To complete the festive scene, the arches of the Ravenna Bridge light up in different colours after dark, while train whistles echo through the gorge, announcing their arrival before they rumble overhead.",
       "en-CA": "While other Christmas markets favour town squares lined with shops and churches, the one featured in today's image embraces the steep, wooded hills of the Ravenna Gorge in Baden-Württemberg, southwestern Germany. Nestled beneath the arches of a towering viaduct in the heart of the Black Forest, this charming market features merchants selling wooden toys, cuckoo clocks and other local crafts. Food lovers can follow their noses to stalls filled with Black Forest delicacies to warm their spirits, washed down with mulled wine, hot chocolate or apple cider. Framing this festive scene, the Ravenna Bridge's arches glow in different colours after dark, while train whistles echo through the gorge, announcing their arrival before they rumble overhead.",
@@ -1232,6 +1483,7 @@
       "zh-CN": "德国黑森林的拉文纳峡谷圣诞集市旁，是一座高40米、属于地狱谷铁路的铁路高架桥。"
     },
     "captions": {
+      "en-ww": "Christmas market in Germany’s Ravenna Gorge",
       "en-US": "Christmas market in Germany’s Ravenna Gorge",
       "en-GB": "Christmas market in Germany's Ravenna Gorge",
       "en-CA": "Christmas market in Germany’s Ravenna Gorge",
@@ -1245,6 +1497,7 @@
       "en-IN": "Christmas market in Germany's Ravenna Gorge"
     },
     "copyrightlinks": {
+      "en-ww": "https://www.bing.com/search?q=Ravenna+Gorge+Christmas+Market&form=hpcapt&filters=HpDate%3a%2220261215_0800%22",
       "en-US": "https://www.bing.com/search?q=Ravenna+Gorge+Christmas+Market&form=hpcapt&filters=HpDate%3a%2220261215_0800%22",
       "en-GB": "https://www.bing.com/search?q=Ravenna+Gorge+Christmas+Market&form=hpcapt&filters=HpDate%3a%2220261215_0000%22",
       "en-CA": "https://www.bing.com/search?q=Ravenna+Gorge+Christmas+Market&form=hpcapt&filters=HpDate%3a%2220261215_0500%22",
@@ -1258,6 +1511,7 @@
       "en-IN": "https://www.bing.com/search?q=Ravenna+Gorge+Christmas+Market&form=hpcapt&filters=HpDate%3a%2220261214_1830%22"
     },
     "urlbases": {
+      "en-ww": "/th?id=OHR.BlackForest_EN-US3776423690",
       "en-US": "/th?id=OHR.BlackForest_EN-US3776423690",
       "en-GB": "/th?id=OHR.BlackForest_EN-GB4434009711",
       "en-CA": "/th?id=OHR.BlackForest_EN-CA3793679813",
@@ -1278,6 +1532,11 @@
     "dateFormatted": "December 14, 2026",
     "markets": [
       {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
+      {
         "code": "en-US",
         "name": "US",
         "flag": "us"
@@ -1334,6 +1593,7 @@
       }
     ],
     "titles": {
+      "en-ww": "Birdwatchers assemble! Common redpoll perched in alder, New York",
       "en-US": "Birdwatchers assemble! Common redpoll perched in alder, New York",
       "en-GB": "Birdwatchers assemble! Common redpoll perched in alder, New York, USA",
       "en-CA": "Birdwatchers assemble! Common redpoll perched in alder, New York",
@@ -1347,6 +1607,7 @@
       "en-IN": "Birdwatchers assemble! Common redpoll perched in alder, New York"
     },
     "copyrights": {
+      "en-ww": "Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)",
       "en-US": "Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)",
       "en-GB": "Common redpoll perched in alder during a snowstorm in New York, USA (© Marie Read/Minden Pictures)",
       "en-CA": "Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)",
@@ -1360,6 +1621,7 @@
       "en-IN": "Common redpoll perched in alder during a snowstorm in New York, USA (© Marie Read/Minden Pictures)"
     },
     "descs": {
+      "en-ww": "Brightening this winter scene, a common redpoll settles on an alder stem in search of a snack. These small winter finches arrive across Canada and the northern US in large flocks some years, when food is scarce further north. They can be spotted at backyard birdfeeders and are one of hundreds of species tracked by eagle-eyed birdwatchers during the Audubon Christmas Bird Count, which starts today.",
       "en-US": "Brightening this winter scene, a common redpoll settles on an alder stem in search of a snack. These small winter finches arrive across Canada and the northern US in large flocks some years, when food is scarce further north. They can be spotted at backyard birdfeeders and are one of hundreds of species tracked by eagle-eyed birdwatchers during the Audubon Christmas Bird Count, which starts today.",
       "en-GB": "Brightening this winter scene, a common redpoll settles on an alder stem in search of a snack. Named for the red patch, or 'poll', on their foreheads, these small finches breed across the Arctic and subarctic, from North America to northern Europe and Asia. In years when seeds are scarce, they sweep further south in large flocks, a movement known as an irruption.",
       "en-CA": "Perched on an alder branch in a winter landscape, a common redpoll searches for seeds among the frost-covered stems. These small finches are familiar visitors across Canada during some winters, especially when food supplies become scarce farther north and large flocks move southward in search of nourishment. They are among the many species counted during the annual Audubon Christmas Bird Count, one of the world's longest-running community science projects. Since 1900, volunteers across the Americas have recorded the birds they see and hear each winter, helping researchers track population trends, migration patterns and the health of bird species across the continent.",
@@ -1386,6 +1648,7 @@
       "en-IN": "Common redpolls nest in the Arctic but arrive in large numbers in Canada and the northern US during irruption years linked to population booms or food shortages."
     },
     "captions": {
+      "en-ww": "Common redpoll perched in alder, New York",
       "en-US": "Common redpoll perched in alder, New York",
       "en-GB": "Common redpoll perched in alder, New York, USA",
       "en-CA": "Common redpoll perched in alder, New York",
@@ -1399,6 +1662,7 @@
       "en-IN": "Common redpoll perched in alder, New York"
     },
     "copyrightlinks": {
+      "en-ww": "https://www.bing.com/search?q=redpoll&form=hpcapt&filters=HpDate%3a%2220261214_0800%22",
       "en-US": "https://www.bing.com/search?q=redpoll&form=hpcapt&filters=HpDate%3a%2220261214_0800%22",
       "en-GB": "https://www.bing.com/search?q=redpoll&form=hpcapt&filters=HpDate%3a%2220261214_0000%22",
       "en-CA": "https://www.bing.com/search?q=redpoll&form=hpcapt&filters=HpDate%3a%2220261214_0500%22",
@@ -1412,6 +1676,7 @@
       "en-IN": "https://www.bing.com/search?q=redpoll&form=hpcapt&filters=HpDate%3a%2220261213_1830%22"
     },
     "urlbases": {
+      "en-ww": "/th?id=OHR.CarduelisFlammea_EN-US3173535785",
       "en-US": "/th?id=OHR.CarduelisFlammea_EN-US3173535785",
       "en-GB": "/th?id=OHR.CarduelisFlammea_EN-GB5914540584",
       "en-CA": "/th?id=OHR.CarduelisFlammea_EN-CA3616305370",
@@ -1431,6 +1696,11 @@
     "date": "20261213",
     "dateFormatted": "December 13, 2026",
     "markets": [
+      {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
       {
         "code": "en-US",
         "name": "US",
@@ -1488,6 +1758,7 @@
       }
     ],
     "titles": {
+      "en-ww": "Small but sturdy. Icelandic horses at sunset",
       "en-US": "Small but sturdy. Icelandic horses at sunset",
       "en-GB": "Small but sturdy. Icelandic horses at sunset",
       "en-CA": "Small but sturdy. Icelandic horses at sunset",
@@ -1501,6 +1772,7 @@
       "en-IN": "Small but sturdy. Icelandic horses at sunset"
     },
     "copyrights": {
+      "en-ww": "Icelandic horses at sunset (© Jude Limage/Getty Images)",
       "en-US": "Icelandic horses at sunset (© Jude Limage/Getty Images)",
       "en-GB": "Icelandic horses at sunset (© Jude Limage/Getty Images)",
       "en-CA": "Icelandic horses at sunset (© Jude Limage/Getty Images)",
@@ -1514,6 +1786,7 @@
       "en-IN": "Icelandic horses at sunset (© Jude Limage/Getty Images)"
     },
     "descs": {
+      "en-ww": "As winter rolls in, these Icelandic horses take the chill in their short stride. Their thick coats and compact build have helped them to shrug off centuries of high winds and snowstorms in their homeland. Their sure-footedness allows them to navigate tricky terrain, from wading through glacial rivers to carrying riders across Iceland's lava fields and highland valleys.",
       "en-US": "As winter rolls in, these Icelandic horses take the chill in their short stride. Their thick coats and compact build have helped them to shrug off centuries of high winds and snowstorms in their homeland. Their sure-footedness allows them to navigate tricky terrain, from wading through glacial rivers to carrying riders across Iceland's lava fields and highland valleys.",
       "en-GB": "As winter rolls in, these Icelandic horses take the chill in their short stride. Their thick coats and compact build have helped them shrug off centuries of high winds and snowstorms in their homeland. Their sure-footedness allows them to navigate tricky terrain, from wading through glacial rivers to carrying riders across Iceland's lava fields and highland valleys.",
       "en-CA": "With their thick winter coats and sturdy build, Icelandic horses are perfectly adapted to life in one of the world's harshest climates. For more than a thousand years, they have weathered Iceland's fierce winds, snowstorms and rugged landscapes, earning a reputation for resilience and sure-footedness. Descended from horses brought by Viking settlers, the breed has remained remarkably pure thanks to strict breeding protections that prevent exported horses from ever returning to Iceland. Friendly, intelligent and versatile, Icelandic horses are now found around the world, from northern regions such as Greenland and Alaska to far warmer destinations, where they continue to win admirers with their distinctive gait and gentle temperament.",
@@ -1540,6 +1813,7 @@
       "en-IN": "Iceland banned the importation of other horse breeds in 982 CE."
     },
     "captions": {
+      "en-ww": "Icelandic horses at sunset",
       "en-US": "Icelandic horses at sunset",
       "en-GB": "Icelandic horses at sunset",
       "en-CA": "Icelandic horses at sunset",
@@ -1553,6 +1827,7 @@
       "en-IN": "Icelandic horses at sunset"
     },
     "copyrightlinks": {
+      "en-ww": "https://www.bing.com/search?q=Icelandic+horses&form=hpcapt&filters=HpDate%3a%2220261213_0800%22",
       "en-US": "https://www.bing.com/search?q=Icelandic+horses&form=hpcapt&filters=HpDate%3a%2220261213_0800%22",
       "en-GB": "https://www.bing.com/search?q=Icelandic+horses&form=hpcapt&filters=HpDate%3a%2220261213_0000%22",
       "en-CA": "https://www.bing.com/search?q=Icelandic+horses&form=hpcapt&filters=HpDate%3a%2220261213_0500%22",
@@ -1566,6 +1841,7 @@
       "en-IN": "https://www.bing.com/search?q=Icelandic+horses&form=hpcapt&filters=HpDate%3a%2220261212_1830%22"
     },
     "urlbases": {
+      "en-ww": "/th?id=OHR.FourGait_EN-US3037551528",
       "en-US": "/th?id=OHR.FourGait_EN-US3037551528",
       "en-GB": "/th?id=OHR.FourGait_EN-GB6155029168",
       "en-CA": "/th?id=OHR.FourGait_EN-CA3451376310",
@@ -1585,6 +1861,11 @@
     "date": "20261212",
     "dateFormatted": "December 12, 2026",
     "markets": [
+      {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
       {
         "code": "en-US",
         "name": "US",
@@ -1642,6 +1923,7 @@
       }
     ],
     "titles": {
+      "en-ww": "Hailing a holiday favorite. National Poinsettia Day",
       "en-US": "Hailing a holiday favorite. National Poinsettia Day",
       "en-GB": "Hailing a festive favourite. Poinsettia plant",
       "en-CA": "Hailing a holiday favourite. Poinsettia",
@@ -1655,6 +1937,7 @@
       "en-IN": "A splash of seasonal red. Poinsettia plant"
     },
     "copyrights": {
+      "en-ww": "Poinsettia plant (© egiadone/Getty Images)",
       "en-US": "Poinsettia plant (© egiadone/Getty Images)",
       "en-GB": "Poinsettia plant (© egiadone/Getty Images)",
       "en-CA": "Poinsettia plant (© egiadone/Getty Images)",
@@ -1668,6 +1951,7 @@
       "en-IN": "Poinsettia plant (© egiadone/Getty Images)"
     },
     "descs": {
+      "en-ww": "It might look like we're peering into the heart of an enormous red flower, but this cheery pot plant isn't quite what it seems. The poinsettia's red petals are actually special leaves called bracts, surrounding the tiny flowers in the center.",
       "en-US": "It might look like we're peering into the heart of an enormous red flower, but this cheery pot plant isn't quite what it seems. The poinsettia's red petals are actually special leaves called bracts, surrounding the tiny flowers in the center.",
       "en-GB": "It might look like we're peering into the heart of an enormous red flower, but this cheerful potted plant isn't quite what it seems. The poinsettia's red leaves are actually special structures called bracts, surrounding the tiny flowers in the centre.",
       "en-CA": "What looks like a giant red flower is one of the season’s most recognizable plants. The poinsettia’s vibrant red “petals” are modified leaves called bracts, which surround the plant’s small yellow flowers at the centre. Native to Mexico and Central America, the poinsettia was introduced to North America in the 19th century and has since become a holiday favourite. Known in Mexico as flor de Nochebuena (Christmas Eve flower), it naturally blooms during the winter months, its festive red and green colours making it a familiar sight in homes, offices and holiday displays across Canada.",
@@ -1694,6 +1978,7 @@
       "en-IN": "Poinsettias were used by the Aztecs as a red dye and fever-reducing medicine."
     },
     "captions": {
+      "en-ww": "National Poinsettia Day",
       "en-US": "National Poinsettia Day",
       "en-GB": "Poinsettia plant",
       "en-CA": "Poinsettia",
@@ -1707,6 +1992,7 @@
       "en-IN": "Poinsettia plant"
     },
     "copyrightlinks": {
+      "en-ww": "https://www.bing.com/search?q=National+Poinsettia+Day&form=hpcapt&filters=HpDate%3a%2220261212_0800%22",
       "en-US": "https://www.bing.com/search?q=National+Poinsettia+Day&form=hpcapt&filters=HpDate%3a%2220261212_0800%22",
       "en-GB": "https://www.bing.com/search?q=Poinsettia&form=hpcapt&filters=HpDate%3a%2220261212_0000%22",
       "en-CA": "https://www.bing.com/search?q=Poinsettia&form=hpcapt&filters=HpDate%3a%2220261212_0500%22",
@@ -1720,6 +2006,7 @@
       "en-IN": "https://www.bing.com/search?q=Poinsettia&form=hpcapt&filters=HpDate%3a%2220261211_1830%22"
     },
     "urlbases": {
+      "en-ww": "/th?id=OHR.PoinsettiaSparkle_EN-US2807284454",
       "en-US": "/th?id=OHR.PoinsettiaSparkle_EN-US2807284454",
       "en-GB": "/th?id=OHR.PoinsettiaSparkle_EN-GB5331787987",
       "en-CA": "/th?id=OHR.PoinsettiaSparkle_EN-CA3231349347",
@@ -1740,6 +2027,11 @@
     "dateFormatted": "December 11, 2026",
     "markets": [
       {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
+      {
         "code": "en-US",
         "name": "US",
         "flag": "us"
@@ -1796,6 +2088,7 @@
       }
     ],
     "titles": {
+      "en-ww": "Celebrating nature's giants. International Mountain Day",
       "en-US": "Celebrating nature's giants. International Mountain Day",
       "en-GB": "Celebrating nature's giants. International Mountain Day",
       "en-CA": "Celebrating nature's giants. International Mountain Day",
@@ -1809,6 +2102,7 @@
       "en-IN": "Celebrating nature's giants. International Mountain Day"
     },
     "copyrights": {
+      "en-ww": "Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)",
       "en-US": "Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)",
       "en-GB": "Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)",
       "en-CA": "Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)",
@@ -1822,6 +2116,7 @@
       "en-IN": "Panoramic view of Himalayan peaks from Chopta, Uttarakhand (© anand purohit/Getty Images)"
     },
     "descs": {
+      "en-ww": "Welcome to the Himalayas, home to some of the world's highest peaks, and more than 50 million people. Stretching roughly 1,500 miles across five countries, temperatures range from tropical climates in their foothills to the hostile frozen peaks of Everest and K2. This spectacular range is also the source of major rivers and thousands of glaciers. But with climate change, the glaciers are melting and glacial lakes are growing more unstable, bringing new dangers to mountain communities.",
       "en-US": "Welcome to the Himalayas, home to some of the world's highest peaks, and more than 50 million people. Stretching roughly 1,500 miles across five countries, temperatures range from tropical climates in their foothills to the hostile frozen peaks of Everest and K2. This spectacular range is also the source of major rivers and thousands of glaciers. But with climate change, the glaciers are melting and glacial lakes are growing more unstable, bringing new dangers to mountain communities.",
       "en-GB": "Welcome to the Himalayas, home to some of the world's highest peaks and more than 50 million people. Stretching roughly 1,500 miles across five countries, temperatures range from tropical climates in their foothills to the harsh, frozen peaks of Everest and K2. This spectacular range is also the source of major rivers and thousands of glaciers. But with climate change, the glaciers are melting and glacial lakes are growing more unstable, bringing new dangers to mountain communities.",
       "en-CA": "The Himalayas, stretching about 2,400 kilometres across Asia, are home to some of the world's highest peaks and support the lives of more than 50 million people. These mountains feed major river systems and contain thousands of glaciers, making them vital to communities both near and far. However, rising temperatures are accelerating glacier melt and increasing the risk of unstable glacial lakes, posing growing challenges for mountain regions. On International Mountain Day, we celebrate the beauty and importance of these remarkable peaks while recognizing the need to protect them. Today's image captures the final rays of sunlight illuminating the Garhwal Himalayas near Chopta, in the northern Indian state of Uttarakhand.",
@@ -1838,6 +2133,7 @@
       "zh-CN": "联合国自2003年以来每年于12月11日纪念国际山岳日，以唤起人们对山区社区和生态系统的关注。"
     },
     "captions": {
+      "en-ww": "International Mountain Day",
       "en-US": "International Mountain Day",
       "en-GB": "International Mountain Day",
       "en-CA": "International Mountain Day",
@@ -1851,6 +2147,7 @@
       "en-IN": "International Mountain Day"
     },
     "copyrightlinks": {
+      "en-ww": "https://www.bing.com/search?q=international+mountain+day&form=hpcapt&filters=HpDate%3a%2220261211_0800%22",
       "en-US": "https://www.bing.com/search?q=international+mountain+day&form=hpcapt&filters=HpDate%3a%2220261211_0800%22",
       "en-GB": "https://www.bing.com/search?q=international+mountain+day&form=hpcapt&filters=HpDate%3a%2220261211_0000%22",
       "en-CA": "https://www.bing.com/search?q=international+mountain+day&form=hpcapt&filters=HpDate%3a%2220261211_0500%22",
@@ -1864,6 +2161,7 @@
       "en-IN": "https://www.bing.com/search?q=international+mountain+day&form=hpcapt&filters=HpDate%3a%2220261210_1830%22"
     },
     "urlbases": {
+      "en-ww": "/th?id=OHR.ChoptaTrek_EN-US2628208207",
       "en-US": "/th?id=OHR.ChoptaTrek_EN-US2628208207",
       "en-GB": "/th?id=OHR.ChoptaTrek_EN-GB2533391902",
       "en-CA": "/th?id=OHR.ChoptaTrek_EN-CA2992250070",
@@ -1875,206 +2173,6 @@
       "ja-JP": "/th?id=OHR.ChoptaTrek_JA-JP4158556928",
       "zh-CN": "/th?id=OHR.ChoptaTrek_ZH-CN8677683769",
       "en-IN": "/th?id=OHR.ChoptaTrek_EN-IN9978785543"
-    }
-  },
-  "CheshireDeer": {
-    "name": "CheshireDeer",
-    "urlbase": "/th?id=OHR.CheshireDeer_EN-US3821670690",
-    "date": "20261210",
-    "dateFormatted": "December 10, 2026",
-    "markets": [
-      {
-        "code": "en-US",
-        "name": "US",
-        "flag": "us"
-      },
-      {
-        "code": "en-CA",
-        "name": "CA",
-        "flag": "ca"
-      }
-    ],
-    "titles": {
-      "en-US": "Breath of the wild. Fallow deer at dawn, Cheshire, England",
-      "en-CA": "Breath of the wild. Fallow deer at dawn, Cheshire, England",
-      "en-GB": "Breath of the wild. Fallow deer at dawn, Cheshire, England",
-      "de-DE": "Ein Hauch von Wildnis. Damhirsch im Morgengrauen, Cheshire, England",
-      "fr-FR": "Instant pour souffler. Daim à l’aube, Cheshire, Angleterre",
-      "it-IT": "Il respiro della natura",
-      "es-ES": "El aliento de lo salvaje. Gamo al amanecer, Cheshire, Inglaterra",
-      "pt-BR": "A natureza deu bom dia",
-      "ja-JP": "森に漂う白い息. 夜明けのダマジカ、チェシャー州、イングランド",
-      "zh-CN": "荒野的呼吸",
-      "en-IN": "Breath of the wild. Fallow deer at dawn, Cheshire, England"
-    },
-    "copyrights": {
-      "en-US": "Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)",
-      "en-CA": "Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)",
-      "en-GB": "Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)",
-      "de-DE": "Damhirsch im Morgengrauen, Cheshire, England (© Ben Hall/Nature Picture Library)",
-      "fr-FR": "Daim à l’aube, Cheshire, Angleterre (© Ben Hall/Nature Picture Library)",
-      "it-IT": "Un daino all’alba, Cheshire, Inghilterra (© Ben Hall/Nature Picture Library)",
-      "es-ES": "Gamo al amanecer, Cheshire, Inglaterra (© Ben Hall/Nature Picture Library)",
-      "pt-BR": "Gamo ao amanhecer, Cheshire, Inglaterra (© Ben Hall/Nature Picture Library)",
-      "ja-JP": "夜明けのダマジカ、チェシャー州、イングランド (© Ben Hall/Nature Picture Library)",
-      "zh-CN": "黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)",
-      "en-IN": "Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)"
-    },
-    "descs": {
-      "en-US": "Tucked among the woodlands of northwest England, a fallow deer emerges in today's image, its breath visible as golden sunlight streams between the trees, transforming its morning stroll into an enchanting scene. Fallow deer are easily recognized by their graceful build and distinctive antlers, which grow into a broad and flattened shape in mature bucks. Their coats can vary in color, from the familiar speckled chestnut to much darker or nearly white shades. Seen roaming freely across forests and countrysides for centuries, fallow deer are a familiar sight in British woodlands, grasslands, and parks.",
-      "en-CA": "Tucked among the woodlands of northwest England, a fallow deer emerges in today's image, its breath visible as golden sunlight streams between the trees, transforming its morning stroll into an enchanting scene. Fallow deer are easily recognized by their graceful build and distinctive antlers, which grow into a broad and flattened shape in mature bucks. Their coats can vary in colour, from the familiar speckled chestnut to much darker or nearly white shades. Seen roaming freely across forests and countrysides for centuries, fallow deer are a familiar sight in British woodlands, grasslands and parks.",
-      "en-GB": "Tucked among the woodlands of north-west England, a fallow deer steps into view in today's image, its breath visible as golden sunlight streams between the trees, casting an enchanting glow over its morning stroll. Fallow deer are easily recognised by their graceful build and distinctive antlers, which develop into a broad, flattened shape in mature males. Their coats can vary in colour, from the familiar speckled chestnut to much darker or almost white shades. With a long history in Britain, fallow deer are now a familiar sight roaming freely through woodlands, grasslands and parks across the country.",
-      "de-DE": "Versteckt in den Wäldern im Nordwesten Englands taucht auf dem heutigen Bild ein Damhirsch auf; sein Atem ist sichtbar, während goldenes Sonnenlicht zwischen den Bäumen hindurchströmt und seinen morgendlichen Spaziergang in eine märchenhafte Szene verwandelt. Damhirsche sind leicht an ihrem anmutigen Körperbau und ihrem charakteristischen Geweih zu erkennen, das bei ausgewachsenen Männchen eine breite und abgeflachte Form annimmt. Die Farbe ihres Fellkleids kann variieren, vom bekannten fleckigen Kastanienbraun bis hin zu deutlich dunkleren oder fast weißen Farbtönen. Seit Jahrhunderten streifen Damhirsche frei durch die Landschaft und sind ein vertrauter Anblick in britischen Wäldern, Wiesen und Parks.",
-      "fr-FR": "Niché au cœur des forêts du nord-ouest de l'Angleterre, ce daim apparaît sous les rayons dorés du soleil, transformant sa promenade matinale en une scène enchanteresse. Les daims se reconnaissent facilement à leur silhouette gracieuse et à leurs bois larges et plus aplatis chez les mâles adultes.",
-      "es-ES": "Entre los bosques del noroeste de Inglaterra, un gamo aparece en la imagen de hoy con el aliento visible mientras la luz dorada del sol se cuela entre los árboles y convierte su paseo matutino en una escena encantadora. Los gamos se reconocen fácilmente por su porte elegante y sus características astas, que en los machos adultos crecen hasta adoptar una forma ancha y aplanada. El color de su pelaje puede variar, desde el familiar castaño moteado hasta tonos mucho más oscuros o casi blancos. Vistos desde hace siglos recorriendo libremente bosques y campos, los gamos son una imagen habitual en los bosques, pastizales y parques británicos.",
-      "ja-JP": "イングランド北西部の森では、朝日を浴びながら歩くダマジカが姿を現します。冷たい朝の空気の中、白い息がふわりと浮かび上がり、幻想的な景色をつくり出しています。ダマジカは、オスの角が手のひらのように平たく広がるのが特徴です。毛の色もさまざまで、白い斑点のある茶色から、黒に近い色や白っぽいものまで見られます。イギリスの森や草原、公園などで長く親しまれてきたシカです。",
-      "en-IN": "Tucked among the woodlands of north-west England, a fallow deer emerges in today's image, its breath visible as golden sunlight streams between the trees, transforming its morning stroll into an enchanting scene. Fallow deer are easily recognised by their graceful build and distinctive antlers, which grow into a broad and flattened shape in mature bucks. Their coats can vary in colour, from the familiar speckled chestnut to much darker or nearly white shades. Seen roaming freely across forests and countrysides for centuries, fallow deer are a familiar sight in British woodlands, grasslands and parks.",
-      "it-IT": "Tra i boschi del Cheshire, nel nord-ovest dell’Inghilterra, un daino fa capolino nella luce dell’alba. I raggi dorati del sole filtrano tra gli alberi, illuminando il suo respiro a forma di nuvola, nell’aria fresca dell’autunno. Le caratteristiche corna, nei maschi adulti, si trasformano in palchi larghi e appiattiti mentre il colore del mantello può variare da castano a maculato, con tonalità scure o sorprendentemente chiare. Vivendo liberamente nei boschi, prati e parchi della Gran Bretagna, i daini sono diventanti nei secoli una presenza familiare per gli abitanti del luogo.",
-      "pt-BR": "Entre as matas do noroeste da Inglaterra, um gamo surge na imagem de hoje, com a respiração visível enquanto a luz dourada do sol se filtra por entre as árvores, transformando seu passeio matinal em uma cena encantadora. Os gamos são facilmente reconhecidos pelo porte elegante e pelas galhadas características, que, nos machos adultos, assumem uma forma larga e achatada. Sua pelagem pode variar de cor, desde o conhecido tom castanho com manchas claras até tonalidades muito mais escuras ou quase brancas. Há séculos circulando livremente por florestas e áreas rurais, os gamos são uma presença comum em matas, campos e parques britânicos.",
-      "zh-CN": "在英格兰西北部的树林间，今天图片中的一只黇鹿缓缓现身。金色阳光穿过树木，映出它呼出的白气，让清晨的漫步化作迷人的景象。黇鹿身形优雅，鹿角独具特色，很容易辨认；成年雄鹿的鹿角会长得宽大而扁平。它们的毛色各异，既有常见的带斑点栗色，也有深色甚至近乎白色。几个世纪以来，黇鹿一直在林野间自由活动，在英国的林地、草原和公园中都很常见。"
-    },
-    "quickFacts": {
-      "zh-CN": "黇鹿并非英国原生物种：罗马人将它们引入英国，诺曼征服之前它们又被重新引入。"
-    },
-    "captions": {
-      "en-US": "Fallow deer at dawn, Cheshire, England",
-      "en-CA": "Fallow deer at dawn, Cheshire, England"
-    },
-    "copyrightlinks": {
-      "en-US": "https://www.bing.com/search?q=fallow+deer&form=hpcapt&filters=HpDate%3a%2220261210_0800%22",
-      "en-CA": "https://www.bing.com/search?q=fallow+deer&form=hpcapt&filters=HpDate%3a%2220261210_0500%22"
-    },
-    "urlbases": {
-      "en-US": "/th?id=OHR.CheshireDeer_EN-US3821670690",
-      "en-CA": "/th?id=OHR.CheshireDeer_EN-CA9994677172"
-    }
-  },
-  "SantaStockings": {
-    "name": "SantaStockings",
-    "urlbase": "/th?id=OHR.SantaStockings_EN-GB3689320023",
-    "date": "20261224",
-    "dateFormatted": "December 24, 2026",
-    "markets": [
-      {
-        "code": "en-GB",
-        "name": "UK",
-        "flag": "gb"
-      },
-      {
-        "code": "de-DE",
-        "name": "DE",
-        "flag": "de"
-      },
-      {
-        "code": "fr-FR",
-        "name": "FR",
-        "flag": "fr"
-      },
-      {
-        "code": "it-IT",
-        "name": "IT",
-        "flag": "it"
-      },
-      {
-        "code": "es-ES",
-        "name": "ES",
-        "flag": "es"
-      },
-      {
-        "code": "pt-BR",
-        "name": "BR",
-        "flag": "br"
-      },
-      {
-        "code": "ja-JP",
-        "name": "JP",
-        "flag": "jp"
-      },
-      {
-        "code": "zh-CN",
-        "name": "CN",
-        "flag": "cn"
-      },
-      {
-        "code": "en-IN",
-        "name": "IN",
-        "flag": "in"
-      }
-    ],
-    "titles": {
-      "en-GB": "'Twas the night before Christmas. Christmas Eve",
-      "de-DE": "Stille Nacht. Heiliger Abend",
-      "fr-FR": "La nuit la plus longue. Réveillon de Noël",
-      "it-IT": "La magia del Natale",
-      "es-ES": "Era la noche antes de Navidad. Nochebuena",
-      "pt-BR": "Magia na véspera de Natal",
-      "ja-JP": "クリスマスを待つ夜. クリスマスイブ",
-      "zh-CN": "圣诞集市上的雪花球，萨尔茨堡，奥地利",
-      "en-IN": "'Twas the night before Christmas. Christmas Eve",
-      "en-US": "'Twas the night before Christmas. Snow globes at a Christmas market in Salzburg, Austria",
-      "en-CA": "'Twas the night before Christmas. Snow globes at a Christmas market in Salzburg, Austria"
-    },
-    "copyrights": {
-      "en-GB": "Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)",
-      "de-DE": "Schneekugeln auf einem Weihnachtsmarkt in Salzburg, Österreich (© George Pachantouris/Getty Images)",
-      "fr-FR": "Boules à neige sur un marché de Noël à Salzbourg, Autriche (© George Pachantouris/Getty Images)",
-      "it-IT": "Sfere di neve in un mercatino di Natale, Salisburgo, Austria (© George Pachantouris/Getty Images)",
-      "es-ES": "Bolas de nieve en un mercadillo navideño de Salzburgo, Austria (© George Pachantouris/Getty Images)",
-      "pt-BR": "Globos de neve em um mercado de Natal em Salzburgo, Áustria (© George Pachantouris/Getty Images)",
-      "ja-JP": "ザルツブルクのクリスマスマーケットに並ぶスノードーム、オーストリア (© George Pachantouris/Getty Images)",
-      "zh-CN": "圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images)",
-      "en-IN": "Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)",
-      "en-US": "© George Pachantouris/Getty Images",
-      "en-CA": "© George Pachantouris/Getty Images"
-    },
-    "descs": {
-      "en-GB": "For many families, Christmas Eve is shaped by familiar traditions: traditional meals, favourite music and films, exchanging presents or storytelling. At Christmas markets in Austria, festive stalls filled with decorations, treats and snow globes like those seen in today's image capture that spirit of tradition and help preserve a little of the season's magic every year. In the miniature festive scene here, Santa Claus fills stockings with small gifts and treats, a tradition famously described in Clement C Moore's 1823 poem, A Visit from St Nicholas. With Christmas morning just hours away, there's still time to hang your own stockings, leave out a mince pie and a drink, and put on your nightcap before settling down for a good night's sleep. After all, Santa's on his way.",
-      "de-DE": "Wenn am 24. Dezember die Dämmerung hereinbricht, kehrt in vielen Häusern eine festliche Ruhe ein. Der Duft von Weihnachtsbäckerei liegt in der Luft und im Wohnzimmer erstrahlt der Weihnachtsbaum. Immergrüne Zweige galten bereits in der Antike als Zeichen für Leben und Hoffnung in der dunklen Jahreszeit. Ursprünglich wurden Weihnachtsbäume mit roten Äpfeln geschmückt, bis Glasbläser im thüringischen Lauscha im 19. Jahrhundert begannen, gläserne Kugeln herzustellen, die die echten Früchte nach und nach ersetzten. Von Deutschland aus begann der festlich geschmückte Baum seinen Siegeszug um die ganze Welt und ist heute eines der bekanntesten Symbole des Weihnachtsfestes.",
-      "fr-FR": "La veillée de Noël est marquée par les traditions : dîner prolongé, musique d’ambiance, films familiers, échange de cadeaux et lecture de contes. Sur les marchés de Noël autrichiens, les stands festifs regorgent de décorations et de friandises, comme cette boule à neige qui contribue à sa façon à préserver la magie de cette période. Cette scène de Noël en miniature représente le Père Noël remplissant des chaussettes de petits cadeaux et de friandises. Une longue nuit l’attend à sillonner les pays pour déposer les cadeaux rêvés. Pensez à déposer quelques biscuits, un verre de lait sans oublier les carottes pour les neuf rennes, ces fidèles compagnons de route.",
-      "es-ES": "Para muchas familias, la Nochebuena está marcada por tradiciones anuales: comidas clásicas, música y películas conocidas, intercambio de regalos o cuentos. En los mercadillos navideños de Austria, los puestos festivos repletos de adornos, dulces y bolas de nieve como las de la imagen de hoy mantienen ese espíritu de tradición y ayudan a conservar cada año un poco de la magia de estas fechas.",
-      "ja-JP": "クリスマスイブには、家族で食事を楽しんだり、プレゼントを交換したりと、さまざまな過ごし方があります。オーストリアのクリスマスマーケットには、華やかな飾りやお菓子、スノードームなどが並び、街は温かな雰囲気に包まれます。写真のスノードームには、サンタクロースが靴下にプレゼントを入れる様子が描かれています。靴下を飾る習慣は、1823年に発表された詩「聖ニコラスの訪問」にも登場します。クリスマスの朝を楽しみに待つ、心温まる冬の風景です。",
-      "en-IN": "At Christmas markets in Austria, festive stalls filled with ornaments, treats and snow globes, like those seen in today's image, carry that spirit of tradition and help preserve a bit of the season's magic every year. In the miniature festive scene here, Santa Claus fills stockings with small gifts and treats, a tradition famously described in Clement C Moore's 1823 poem, 'A Visit from St. Nicholas'. With Christmas morning just hours away, there's still time to hang your own stockings. After all, Santa's on his way.",
-      "en-US": "Christmas Eve is shaped for many families by annual traditions: classic meals, familiar music and movies, gift exchanges, or storytelling. At Christmas markets in Austria, festive stalls filled with ornaments, treats, and snow globes like those seen in today's image carry that spirit of tradition and help preserve a bit of the season's magic every year. In the miniature holiday scene here, Santa Claus fills stockings with small gifts and treats, a tradition famously described in Clement Clarke Moore's 1823 poem, \"A Visit from St. Nicholas.\" With Christmas morning just hours away, there's still time to hang your own stockings, leave out some cookies and milk, and don your nightcap for tonight's winter's nap. After all, Santa's on his way.",
-      "en-CA": "Christmas Eve is shaped for many families by annual traditions: classic meals, familiar music and movies, gift exchanges or storytelling. At Christmas markets in Austria, festive stalls filled with ornaments, treats and snow globes like those seen in today's image carry that spirit of tradition and help preserve a bit of the season's magic every year. In the miniature holiday scene here, Santa Claus fills stockings with small gifts and treats, a tradition famously described in Clement C. Moore's 1823 poem, \"A Visit from St. Nicholas.\" With Christmas morning just hours away, there's still time to hang your own stockings, leave out some cookies and milk and don your nightcap for tonight's winter's nap. After all, Santa's on his way.",
-      "it-IT": "La Vigilia di Natale è ricca di tradizioni tra cene, regali, canzoni e classici film da godersi in famiglia. Nei mercatini austriaci, bancarelle colme di decorazioni, dolci e sfere di neve, come quella nell’immagine, creano l’atmosfera magica delle feste. In questa miniatura, Babbo Natale riempie le calze di piccoli doni e dolcetti, un’usanza raccontata nella celebre poesia del 1823 di Clement C. Moore, “Una visita di San Nicola”. A poche ore dalla mezzanotte, c’è ancora tempo per appendere la calza, preparare latte e biscotti per Babbo Natale, e regalarsi una notte di sogni…",
-      "pt-BR": "Para muitas famílias, a véspera de Natal é marcada por tradições transmitidas de geração em geração: refeições festivas, músicas conhecidas, decorações típicas da época, troca de presentes e momentos em família. Em toda a Europa, os mercados de Natal dão vida a muitas dessas tradições, enchendo praças históricas de luzes, enfeites, doces, presentes artesanais e do clima acolhedor desta época do ano.",
-      "zh-CN": "对许多家庭而言，平安夜离不开一年一度的传统：享用经典佳肴、聆听熟悉的音乐和观看电影、交换礼物，或讲述故事。在奥地利的圣诞集市上，节日摊位摆满了装饰品、美食和今天图片中这样的雪花球，延续着传统的气息，也年复一年地留住了一丝节日的魔力。在这里的微型节日场景中，圣诞老人正把小礼物和糖果装进长袜。这一传统曾在克莱门特·克拉克·摩尔1823年的诗作《圣尼古拉的造访》中得到著名描写。距离圣诞节的早晨只剩几个小时，你仍有时间挂起自己的长袜，留下些饼干和牛奶，并戴上睡帽，准备今夜的冬日好眠。毕竟，圣诞老人正在赶来的路上。"
-    },
-    "quickFacts": {
-      "zh-CN": "萨尔茨堡的圣诞集市传统可追溯至15世纪末在大教堂广场举办的“坦德尔集市”（Tandlmarkt）。"
-    },
-    "captions": {
-      "en-GB": "Christmas Eve",
-      "de-DE": "Heiliger Abend",
-      "fr-FR": "Réveillon de Noël",
-      "it-IT": "",
-      "es-ES": "Nochebuena",
-      "pt-BR": "",
-      "ja-JP": "クリスマスイブ",
-      "zh-CN": "",
-      "en-IN": "Christmas Eve"
-    },
-    "copyrightlinks": {
-      "en-GB": "https://www.bing.com/search?q=Christmas+Eve&form=hpcapt&filters=HpDate%3a%2220261224_0000%22",
-      "de-DE": "https://www.bing.com/search?q=Heiliger+Abend&form=hpcapt&filters=HpDate%3a%2220261223_2300%22",
-      "fr-FR": "https://www.bing.com/search?q=R%c3%a9veillon+de+No%c3%abl&form=hpcapt&filters=HpDate%3a%2220261223_2300%22",
-      "it-IT": "https://www.bing.com/search?q=Vigilia+di+Natale&form=hpcapt",
-      "es-ES": "https://www.bing.com/search?q=Nochebuena&form=hpcapt&filters=HpDate%3a%2220261223_2300%22",
-      "pt-BR": "https://www.bing.com/search?q=V%c3%a9spera+de+Natal&form=hpcapt&mkt=pt-br",
-      "ja-JP": "https://www.bing.com/search?q=%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%82%a4%e3%83%96&form=hpcapt&filters=HpDate%3a%2220261223_1500%22",
-      "zh-CN": "https://www.bing.com/search?q=%e5%b9%b3%e5%ae%89%e5%a4%9c&form=hpcapt&mkt=zh-cn",
-      "en-IN": "https://www.bing.com/search?q=Christmas+Eve&form=hpcapt&filters=HpDate%3a%2220261223_1830%22"
-    },
-    "urlbases": {
-      "en-GB": "/th?id=OHR.SantaStockings_EN-GB3689320023",
-      "de-DE": "/th?id=OHR.SantaStockings_DE-DE3974923242",
-      "fr-FR": "/th?id=OHR.SantaStockings_FR-FR7903278032",
-      "it-IT": "/th?id=OHR.SantaStockings_IT-IT5704234745",
-      "es-ES": "/th?id=OHR.SantaStockings_ES-ES9105881802",
-      "pt-BR": "/th?id=OHR.SantaStockings_PT-BR6414774662",
-      "ja-JP": "/th?id=OHR.SantaStockings_JA-JP7101901944",
-      "zh-CN": "/th?id=OHR.SantaStockings_ZH-CN9883648008",
-      "en-IN": "/th?id=OHR.SantaStockings_EN-IN4694279533"
     }
   },
   "Campeche": {
@@ -2168,6 +2266,78 @@
     },
     "urlbases": {
       "zh-CN": "/th?id=OHR.BNPsunrise_ZH-CN2905271043"
+    }
+  },
+  "CheshireDeer": {
+    "name": "CheshireDeer",
+    "urlbase": "/th?id=OHR.CheshireDeer_EN-US3821670690",
+    "date": "20261210",
+    "dateFormatted": "December 10, 2026",
+    "markets": [
+      {
+        "code": "en-US",
+        "name": "US",
+        "flag": "us"
+      },
+      {
+        "code": "en-CA",
+        "name": "CA",
+        "flag": "ca"
+      }
+    ],
+    "titles": {
+      "en-US": "Breath of the wild. Fallow deer at dawn, Cheshire, England",
+      "en-CA": "Breath of the wild. Fallow deer at dawn, Cheshire, England",
+      "en-GB": "Breath of the wild. Fallow deer at dawn, Cheshire, England",
+      "de-DE": "Ein Hauch von Wildnis. Damhirsch im Morgengrauen, Cheshire, England",
+      "fr-FR": "Instant pour souffler. Daim à l’aube, Cheshire, Angleterre",
+      "it-IT": "Il respiro della natura",
+      "es-ES": "El aliento de lo salvaje. Gamo al amanecer, Cheshire, Inglaterra",
+      "pt-BR": "A natureza deu bom dia",
+      "ja-JP": "森に漂う白い息. 夜明けのダマジカ、チェシャー州、イングランド",
+      "zh-CN": "荒野的呼吸",
+      "en-IN": "Breath of the wild. Fallow deer at dawn, Cheshire, England"
+    },
+    "copyrights": {
+      "en-US": "Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)",
+      "en-CA": "Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)",
+      "en-GB": "Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)",
+      "de-DE": "Damhirsch im Morgengrauen, Cheshire, England (© Ben Hall/Nature Picture Library)",
+      "fr-FR": "Daim à l’aube, Cheshire, Angleterre (© Ben Hall/Nature Picture Library)",
+      "it-IT": "Un daino all’alba, Cheshire, Inghilterra (© Ben Hall/Nature Picture Library)",
+      "es-ES": "Gamo al amanecer, Cheshire, Inglaterra (© Ben Hall/Nature Picture Library)",
+      "pt-BR": "Gamo ao amanhecer, Cheshire, Inglaterra (© Ben Hall/Nature Picture Library)",
+      "ja-JP": "夜明けのダマジカ、チェシャー州、イングランド (© Ben Hall/Nature Picture Library)",
+      "zh-CN": "黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)",
+      "en-IN": "Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)"
+    },
+    "descs": {
+      "en-US": "Tucked among the woodlands of northwest England, a fallow deer emerges in today's image, its breath visible as golden sunlight streams between the trees, transforming its morning stroll into an enchanting scene. Fallow deer are easily recognized by their graceful build and distinctive antlers, which grow into a broad and flattened shape in mature bucks. Their coats can vary in color, from the familiar speckled chestnut to much darker or nearly white shades. Seen roaming freely across forests and countrysides for centuries, fallow deer are a familiar sight in British woodlands, grasslands, and parks.",
+      "en-CA": "Tucked among the woodlands of northwest England, a fallow deer emerges in today's image, its breath visible as golden sunlight streams between the trees, transforming its morning stroll into an enchanting scene. Fallow deer are easily recognized by their graceful build and distinctive antlers, which grow into a broad and flattened shape in mature bucks. Their coats can vary in colour, from the familiar speckled chestnut to much darker or nearly white shades. Seen roaming freely across forests and countrysides for centuries, fallow deer are a familiar sight in British woodlands, grasslands and parks.",
+      "en-GB": "Tucked among the woodlands of north-west England, a fallow deer steps into view in today's image, its breath visible as golden sunlight streams between the trees, casting an enchanting glow over its morning stroll. Fallow deer are easily recognised by their graceful build and distinctive antlers, which develop into a broad, flattened shape in mature males. Their coats can vary in colour, from the familiar speckled chestnut to much darker or almost white shades. With a long history in Britain, fallow deer are now a familiar sight roaming freely through woodlands, grasslands and parks across the country.",
+      "de-DE": "Versteckt in den Wäldern im Nordwesten Englands taucht auf dem heutigen Bild ein Damhirsch auf; sein Atem ist sichtbar, während goldenes Sonnenlicht zwischen den Bäumen hindurchströmt und seinen morgendlichen Spaziergang in eine märchenhafte Szene verwandelt. Damhirsche sind leicht an ihrem anmutigen Körperbau und ihrem charakteristischen Geweih zu erkennen, das bei ausgewachsenen Männchen eine breite und abgeflachte Form annimmt. Die Farbe ihres Fellkleids kann variieren, vom bekannten fleckigen Kastanienbraun bis hin zu deutlich dunkleren oder fast weißen Farbtönen. Seit Jahrhunderten streifen Damhirsche frei durch die Landschaft und sind ein vertrauter Anblick in britischen Wäldern, Wiesen und Parks.",
+      "fr-FR": "Niché au cœur des forêts du nord-ouest de l'Angleterre, ce daim apparaît sous les rayons dorés du soleil, transformant sa promenade matinale en une scène enchanteresse. Les daims se reconnaissent facilement à leur silhouette gracieuse et à leurs bois larges et plus aplatis chez les mâles adultes.",
+      "es-ES": "Entre los bosques del noroeste de Inglaterra, un gamo aparece en la imagen de hoy con el aliento visible mientras la luz dorada del sol se cuela entre los árboles y convierte su paseo matutino en una escena encantadora. Los gamos se reconocen fácilmente por su porte elegante y sus características astas, que en los machos adultos crecen hasta adoptar una forma ancha y aplanada. El color de su pelaje puede variar, desde el familiar castaño moteado hasta tonos mucho más oscuros o casi blancos. Vistos desde hace siglos recorriendo libremente bosques y campos, los gamos son una imagen habitual en los bosques, pastizales y parques británicos.",
+      "ja-JP": "イングランド北西部の森では、朝日を浴びながら歩くダマジカが姿を現します。冷たい朝の空気の中、白い息がふわりと浮かび上がり、幻想的な景色をつくり出しています。ダマジカは、オスの角が手のひらのように平たく広がるのが特徴です。毛の色もさまざまで、白い斑点のある茶色から、黒に近い色や白っぽいものまで見られます。イギリスの森や草原、公園などで長く親しまれてきたシカです。",
+      "en-IN": "Tucked among the woodlands of north-west England, a fallow deer emerges in today's image, its breath visible as golden sunlight streams between the trees, transforming its morning stroll into an enchanting scene. Fallow deer are easily recognised by their graceful build and distinctive antlers, which grow into a broad and flattened shape in mature bucks. Their coats can vary in colour, from the familiar speckled chestnut to much darker or nearly white shades. Seen roaming freely across forests and countrysides for centuries, fallow deer are a familiar sight in British woodlands, grasslands and parks.",
+      "it-IT": "Tra i boschi del Cheshire, nel nord-ovest dell’Inghilterra, un daino fa capolino nella luce dell’alba. I raggi dorati del sole filtrano tra gli alberi, illuminando il suo respiro a forma di nuvola, nell’aria fresca dell’autunno. Le caratteristiche corna, nei maschi adulti, si trasformano in palchi larghi e appiattiti mentre il colore del mantello può variare da castano a maculato, con tonalità scure o sorprendentemente chiare. Vivendo liberamente nei boschi, prati e parchi della Gran Bretagna, i daini sono diventanti nei secoli una presenza familiare per gli abitanti del luogo.",
+      "pt-BR": "Entre as matas do noroeste da Inglaterra, um gamo surge na imagem de hoje, com a respiração visível enquanto a luz dourada do sol se filtra por entre as árvores, transformando seu passeio matinal em uma cena encantadora. Os gamos são facilmente reconhecidos pelo porte elegante e pelas galhadas características, que, nos machos adultos, assumem uma forma larga e achatada. Sua pelagem pode variar de cor, desde o conhecido tom castanho com manchas claras até tonalidades muito mais escuras ou quase brancas. Há séculos circulando livremente por florestas e áreas rurais, os gamos são uma presença comum em matas, campos e parques britânicos.",
+      "zh-CN": "在英格兰西北部的树林间，今天图片中的一只黇鹿缓缓现身。金色阳光穿过树木，映出它呼出的白气，让清晨的漫步化作迷人的景象。黇鹿身形优雅，鹿角独具特色，很容易辨认；成年雄鹿的鹿角会长得宽大而扁平。它们的毛色各异，既有常见的带斑点栗色，也有深色甚至近乎白色。几个世纪以来，黇鹿一直在林野间自由活动，在英国的林地、草原和公园中都很常见。"
+    },
+    "quickFacts": {
+      "zh-CN": "黇鹿并非英国原生物种：罗马人将它们引入英国，诺曼征服之前它们又被重新引入。"
+    },
+    "captions": {
+      "en-US": "Fallow deer at dawn, Cheshire, England",
+      "en-CA": "Fallow deer at dawn, Cheshire, England"
+    },
+    "copyrightlinks": {
+      "en-US": "https://www.bing.com/search?q=fallow+deer&form=hpcapt&filters=HpDate%3a%2220261210_0800%22",
+      "en-CA": "https://www.bing.com/search?q=fallow+deer&form=hpcapt&filters=HpDate%3a%2220261210_0500%22"
+    },
+    "urlbases": {
+      "en-US": "/th?id=OHR.CheshireDeer_EN-US3821670690",
+      "en-CA": "/th?id=OHR.CheshireDeer_EN-CA9994677172"
     }
   },
   "TempleApollo": {

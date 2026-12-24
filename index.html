@@ -346,8 +346,11 @@ body.dark-mode .page-btn:hover:not(:disabled) { border-color: #4caf50; color: #4
 body.dark-mode .page-btn.active { background: #4caf50; color: white; border-color: #4caf50; }
 
 .fi { display: inline-block; width: 1.2em; height: 1.2em; border-radius: 2px; vertical-align: middle; margin-right: 2px; }
+.international-flag { display: inline-block; width: 1.2em; height: 1.2em; object-fit: contain; vertical-align: middle; margin-right: 2px; }
 .stream-markets .fi, .card-markets .fi { width: 1.4em; height: 1em; margin: 1px 2px; }
 .detail-market-tag .fi { width: 1.4em; height: 1em; margin-right: 4px; }
+.stream-markets .international-flag, .card-markets .international-flag { width: 1.4em; height: 1em; margin: 1px 2px; }
+.detail-market-tag .international-flag { width: 1.4em; height: 1em; margin-right: 4px; }
 
 .dl-btn {
     display: inline-flex; align-items: center; padding: 4px 10px;
@@ -395,7 +398,7 @@ body.dark-mode .page-btn.active { background: #4caf50; color: white; border-colo
     <div class="tabs" id="tabsBar"></div>
 </div>
 
-<div class="update-time">Last updated: 2026-12-24 04:31:35 UTC | v5.8.6-github</div>
+<div class="update-time">Last updated: 2026-12-24 09:17:32 UTC | v5.8.6-github</div>
 
 <div class="main view-container" id="streamView">
     <div id="streamList"></div>
@@ -419,9 +422,24 @@ var ALL_IMAGES = [
     "dateFormatted": "December 24, 2026",
     "markets": [
       {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
+      {
+        "code": "en-US",
+        "name": "US",
+        "flag": "us"
+      },
+      {
         "code": "en-GB",
         "name": "UK",
         "flag": "gb"
+      },
+      {
+        "code": "en-CA",
+        "name": "CA",
+        "flag": "ca"
       },
       {
         "code": "de-DE",
@@ -465,10 +483,10 @@ var ALL_IMAGES = [
       }
     ],
     "hasEnglish": true,
-    "title": "'Twas the night before Christmas. Snow globes at a Christmas market in Salzburg, Austria",
-    "copyright": "© George Pachantouris/Getty Images",
-    "copyrightlink": "https://www.bing.com/search?q=Christmas+Eve&form=hpcapt&filters=HpDate%3a%2220261224_0000%22",
-    "sourceMarket": "en-GB",
+    "title": "'Twas the night before Christmas. Christmas Eve",
+    "copyright": "Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)",
+    "copyrightlink": "https://www.bing.com/search?q=Christmas+Eve&form=hpcapt&filters=HpDate%3a%2220261224_0800%22",
+    "sourceMarket": "en-US",
     "desc": "Christmas Eve is shaped for many families by annual traditions: classic meals, familiar music and movies, gift exchanges, or storytelling. At Christmas markets in Austria, festive stalls filled with ornaments, treats, and snow globes like those seen in today's image carry that spirit of tradition and help preserve a bit of the season's magic every year. In the miniature holiday scene here, Santa Claus fills stockings with small gifts and treats, a tradition famously described in Clement Clarke Moore's 1823 poem, \"A Visit from St. Nicholas.\" With Christmas morning just hours away, there's still time to hang your own stockings, leave out some cookies and milk, and don your nightcap for tonight's winter's nap. After all, Santa's on his way.",
     "titleZh": "圣诞集市上的雪花球，萨尔茨堡，奥地利",
     "descZh": "对许多家庭而言，平安夜离不开一年一度的传统：享用经典佳肴、聆听熟悉的音乐和观看电影、交换礼物，或讲述故事。在奥地利的圣诞集市上，节日摊位摆满了装饰品、美食和今天图片中这样的雪花球，延续着传统的气息，也年复一年地留住了一丝节日的魔力。在这里的微型节日场景中，圣诞老人正把小礼物和糖果装进长袜。这一传统曾在克莱门特·克拉克·摩尔1823年的诗作《圣尼古拉的造访》中得到著名描写。距离圣诞节的早晨只剩几个小时，你仍有时间挂起自己的长袜，留下些饼干和牛奶，并戴上睡帽，准备今夜的冬日好眠。毕竟，圣诞老人正在赶来的路上。",
@@ -477,16 +495,21 @@ var ALL_IMAGES = [
     "descLang": "",
     "quickFact": "",
     "quickFactZh": "萨尔茨堡的圣诞集市传统可追溯至15世纪末在大教堂广场举办的“坦德尔集市”（Tandlmarkt）。",
-    "thumb": "https://www.bing.com/th?id=OHR.SantaStockings_EN-GB3689320023_1920x1080.jpg",
-    "uhd": "https://www.bing.com/th?id=OHR.SantaStockings_EN-GB3689320023_UHD.jpg",
-    "h1200": "https://www.bing.com/th?id=OHR.SantaStockings_EN-GB3689320023_1920x1200.jpg",
-    "h1080": "https://www.bing.com/th?id=OHR.SantaStockings_EN-GB3689320023_1920x1080.jpg"
+    "thumb": "https://www.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_1920x1080.jpg",
+    "uhd": "https://www.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_UHD.jpg",
+    "h1200": "https://www.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_1920x1200.jpg",
+    "h1080": "https://www.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_1920x1080.jpg"
   },
   {
     "name": "EdinburghHoliday",
     "date": "20261223",
     "dateFormatted": "December 23, 2026",
     "markets": [
+      {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
       {
         "code": "en-US",
         "name": "US",
@@ -567,6 +590,11 @@ var ALL_IMAGES = [
     "dateFormatted": "December 22, 2026",
     "markets": [
       {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
+      {
         "code": "en-US",
         "name": "US",
         "flag": "us"
@@ -640,6 +668,11 @@ var ALL_IMAGES = [
     "date": "20261221",
     "dateFormatted": "December 21, 2026",
     "markets": [
+      {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
       {
         "code": "en-US",
         "name": "US",
@@ -743,6 +776,11 @@ var ALL_IMAGES = [
     "date": "20261220",
     "dateFormatted": "December 20, 2026",
     "markets": [
+      {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
       {
         "code": "en-US",
         "name": "US",
@@ -852,6 +890,11 @@ var ALL_IMAGES = [
     "dateFormatted": "December 19, 2026",
     "markets": [
       {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
+      {
         "code": "en-US",
         "name": "US",
         "flag": "us"
@@ -930,6 +973,11 @@ var ALL_IMAGES = [
     "date": "20261218",
     "dateFormatted": "December 18, 2026",
     "markets": [
+      {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
       {
         "code": "en-US",
         "name": "US",
@@ -1010,6 +1058,11 @@ var ALL_IMAGES = [
     "dateFormatted": "December 17, 2026",
     "markets": [
       {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
+      {
         "code": "en-US",
         "name": "US",
         "flag": "us"
@@ -1088,6 +1141,11 @@ var ALL_IMAGES = [
     "date": "20261216",
     "dateFormatted": "December 16, 2026",
     "markets": [
+      {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
       {
         "code": "en-US",
         "name": "US",
@@ -1168,6 +1226,11 @@ var ALL_IMAGES = [
     "dateFormatted": "December 15, 2026",
     "markets": [
       {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
+      {
         "code": "en-US",
         "name": "US",
         "flag": "us"
@@ -1246,6 +1309,11 @@ var ALL_IMAGES = [
     "date": "20261214",
     "dateFormatted": "December 14, 2026",
     "markets": [
+      {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
       {
         "code": "en-US",
         "name": "US",
@@ -1326,6 +1394,11 @@ var ALL_IMAGES = [
     "dateFormatted": "December 13, 2026",
     "markets": [
       {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
+      {
         "code": "en-US",
         "name": "US",
         "flag": "us"
@@ -1405,6 +1478,11 @@ var ALL_IMAGES = [
     "dateFormatted": "December 12, 2026",
     "markets": [
       {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
+      {
         "code": "en-US",
         "name": "US",
         "flag": "us"
@@ -1483,6 +1561,11 @@ var ALL_IMAGES = [
     "date": "20261211",
     "dateFormatted": "December 11, 2026",
     "markets": [
+      {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
       {
         "code": "en-US",
         "name": "US",
@@ -1733,7 +1816,7 @@ var ALL_IMAGES = [
     "copyright": "喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)",
     "copyrightlink": "https://www.bing.com/search?q=%e5%a4%a7%e9%9b%aa%e8%8a%82%e6%b0%94&form=hpcapt&mkt=zh-cn",
     "sourceMarket": "zh-CN",
-    "desc": "在中国传统文化中，大雪意味着仲冬时节正式拉开序幕。随着气温逐渐下降，雪花纷纷飘落，大地也进入静谧的休养时节。中国各地延续着丰富的冬日习俗：北方人家忙着腌制肉食、储藏冬菜，为寒冬做好准备；人们也会围坐一桌，品尝温热滋补的时令美食，在团聚中感受冬日的温情。从迎接初雪到围炉共享家常滋味，这些传统习俗承载着中国人顺应时节、珍惜生活的朴素智慧。",
+    "desc": "",
     "titleZh": "冬日的静谧雪境",
     "descZh": "在中国传统文化中，大雪意味着仲冬时节正式拉开序幕。随着气温逐渐下降，雪花纷纷飘落，大地也进入静谧的休养时节。中国各地延续着丰富的冬日习俗：北方人家忙着腌制肉食、储藏冬菜，为寒冬做好准备；人们也会围坐一桌，品尝温热滋补的时令美食，在团聚中感受冬日的温情。从迎接初雪到围炉共享家常滋味，这些传统习俗承载着中国人顺应时节、珍惜生活的朴素智慧。",
     "localDesc": "",
@@ -6359,7 +6442,7 @@ var ALL_IMAGES = [
     "copyright": "地坛公园秋日美景，北京，中国 (© by Wei/Adobestock)",
     "copyrightlink": "https://www.bing.com/search?q=%e7%a7%8b%e5%88%86&form=hpcapt&mkt=zh-cn",
     "sourceMarket": "zh-CN",
-    "desc": "金色地毯通常只出现在童话世界里，但在金秋时节的北京，它们却铺展在你的脚下。地坛公园（方泽坛）著名的银杏大道汇聚了200多株历史悠久的银杏树。每当秋风掠过，数以万计的扇形金叶翩翩飘落，将这座古老的皇家坛庙铺垫成一片如梦似幻的金黄海洋。",
+    "desc": "",
     "titleZh": "金秋平分，地坛染黄",
     "descZh": "金色地毯通常只出现在童话世界里，但在金秋时节的北京，它们却铺展在你的脚下。地坛公园（方泽坛）著名的银杏大道汇聚了200多株历史悠久的银杏树。每当秋风掠过，数以万计的扇形金叶翩翩飘落，将这座古老的皇家坛庙铺垫成一片如梦似幻的金黄海洋。",
     "localDesc": "",
@@ -8332,7 +8415,7 @@ var ALL_IMAGES = [
     "copyright": "在处暑时节的村庄田野与寺庙佛塔，江阴市，江苏省，中国 (© jia yu/Getty Images)",
     "copyrightlink": "https://www.bing.com/search?q=%e5%a4%84%e6%9a%91%e8%8a%82%e6%b0%94&form=hpcapt&mkt=zh-cn",
     "sourceMarket": "zh-CN",
-    "desc": "处暑时节将至，航拍视角下的古塔迎着晨雾耸立于渐染秋色的林木之间，生动呈现了暑气消退、金秋将至的自然韵律，以及中国传统文化景观的悠久魅力 。这一时节的传统习俗包括放河灯、迎秋赏景以及饮用中草药煎剂（如凉茶/防暑汤），以调和四季交替时的身体平衡 。",
+    "desc": "",
     "titleZh": "暑气渐消，金秋已至",
     "descZh": "处暑时节将至，航拍视角下的古塔迎着晨雾耸立于渐染秋色的林木之间，生动呈现了暑气消退、金秋将至的自然韵律，以及中国传统文化景观的悠久魅力 。这一时节的传统习俗包括放河灯、迎秋赏景以及饮用中草药煎剂（如凉茶/防暑汤），以调和四季交替时的身体平衡 。",
     "localDesc": "",
@@ -14847,6 +14930,11 @@ var ALL_IMAGES = [
 
 var ALL_MARKETS = [
   {
+    "code": "en-ww",
+    "name": "GB",
+    "flag": "ww"
+  },
+  {
     "code": "en-US",
     "name": "US",
     "flag": "us"
@@ -14924,18 +15012,24 @@ function getFilteredImages() {
 }
 
 function buildMarketFlags(markets) {
-    return markets.map(function(m) { return '<span class="fi fi-' + m.flag + '" title="' + m.name + '"></span>'; }).join(' ');
+    return markets.map(function(m) { return marketIconHtml(m); }).join(' ');
+}
+function marketIconHtml(m) {
+    if (m.code === 'en-ww') {
+        return '<img class="international-flag" src="http://binghomepagewallpapers.x10host.com/images/flags/en-ww.png" alt="' + m.name + '" title="' + m.name + '">';
+    }
+    return '<span class="fi fi-' + m.flag + '" title="' + m.name + '"></span>';
 }
 function buildMarketTagsHtml(markets) {
     return markets.map(function(m) {
-        return '<span class="detail-market-tag"><span class="fi fi-' + m.flag + '" title="' + m.name + '"></span> ' + m.name + '</span>';
+        return '<span class="detail-market-tag">' + marketIconHtml(m) + ' ' + m.name + '</span>';
     }).join('');
 }
 
 function renderTabs() {
     var h = '<button class="tab-btn' + (app.currentMarket === 'all' ? ' active' : '') + '" data-market="all">All</button>';
     ALL_MARKETS.forEach(function(m) {
-        h += '<button class="tab-btn' + (app.currentMarket === m.code ? ' active' : '') + '" data-market="' + m.code + '"><span class="fi fi-' + m.flag + '"></span> ' + m.name + '</button>';
+        h += '<button class="tab-btn' + (app.currentMarket === m.code ? ' active' : '') + '" data-market="' + m.code + '">' + marketIconHtml(m) + ' ' + m.name + '</button>';
     });
     document.getElementById('tabsBar').innerHTML = h;
     document.querySelectorAll('.tab-btn').forEach(function(t) {
