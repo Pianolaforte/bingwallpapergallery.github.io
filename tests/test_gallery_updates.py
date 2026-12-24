@@ -55,13 +55,16 @@ class GalleryUpdateTests(unittest.TestCase):
         )
         self.assertIn("en-ww", gallery.ENGLISH_MARKETS)
 
-    def test_generated_template_includes_international_flag(self):
+    def test_generated_template_uses_css_background_for_sized_flag(self):
         html = gallery.generate_html([])
         self.assertIn(
             "http://binghomepagewallpapers.x10host.com/images/flags/en-ww.png",
             html,
         )
         self.assertIn("function marketIconHtml(m)", html)
+        self.assertIn('class="international-flag" role="img"', html)
+        self.assertNotIn('<img class="international-flag"', html)
+        self.assertIn("background-size: cover", html)
 
 
 if __name__ == "__main__":

@@ -928,7 +928,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-
 .stream-copyright { font-size: 11px; color: #aaa; }
 .stream-downloads { display: flex; gap: 8px; margin-top: 4px; }
 .stream-markets { font-size: 16px; }
-.international-flag { display: inline-block; width: 1.2em; height: 1.2em; object-fit: contain; vertical-align: middle; margin-right: 2px; }
+.international-flag { display: inline-block; width: 1.2em; height: 1.2em; border-radius: 2px; vertical-align: middle; margin-right: 2px; background-position: center; background-repeat: no-repeat; background-size: cover; }
 .stream-markets .international-flag, .card-markets .international-flag { width: 1.4em; height: 1em; margin: 1px 2px; }
 .detail-market-tag .international-flag { width: 1.4em; height: 1em; margin-right: 4px; }
 .dl-btn { padding: 4px 10px; border-radius: 4px; font-size: 12px; text-decoration: none; color: white; }
@@ -1052,7 +1052,7 @@ function getFilteredImages() {
         return true;
     });
 }
-function marketIconHtml(m) { return m.code === 'en-ww' ? '<img class="international-flag" src="http://binghomepagewallpapers.x10host.com/images/flags/en-ww.png" alt="' + m.name + '" title="' + m.name + '">' : '<span class="fi fi-' + m.flag + '" title="' + m.name + '"></span>'; }
+function marketIconHtml(m) { return m.code === 'en-ww' ? '<span class="international-flag" role="img" aria-label="' + m.name + '" title="' + m.name + '" style="background-image:url(http://binghomepagewallpapers.x10host.com/images/flags/en-ww.png)"></span>' : '<span class="fi fi-' + m.flag + '" title="' + m.name + '"></span>'; }
 function buildMarketFlags(markets) { return markets.map(function(m) { return marketIconHtml(m); }).join(' '); }
 function buildMarketTagsHtml(markets) { return markets.map(function(m) { return '<span class="detail-market-tag">' + marketIconHtml(m) + ' ' + m.name + '</span>'; }).join(''); }
 function renderTabs() {
