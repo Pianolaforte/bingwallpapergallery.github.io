@@ -365,7 +365,7 @@ body.dark-mode .page-btn:hover:not(:disabled) { border-color: #4caf50; color: #4
 body.dark-mode .page-btn.active { background: #4caf50; color: white; border-color: #4caf50; }
 
 .fi { display: inline-block; width: 1.2em; height: 1.2em; border-radius: 2px; vertical-align: middle; margin-right: 2px; }
-.international-flag { display: inline-block; width: 1.2em; height: 1.2em; border-radius: 2px; vertical-align: middle; margin-right: 2px; background-position: center; background-repeat: no-repeat; background-size: cover; }
+.international-flag { display: inline-block; width: 1.2em; height: 1.2em; object-fit: contain; vertical-align: middle; margin-right: 2px; }
 .stream-markets .fi, .card-markets .fi { width: 1.4em; height: 1em; margin: 1px 2px; }
 .detail-market-tag .fi { width: 1.4em; height: 1em; margin-right: 4px; }
 .stream-markets .international-flag, .card-markets .international-flag { width: 1.4em; height: 1em; margin: 1px 2px; }
@@ -465,7 +465,7 @@ function buildMarketFlags(markets) {
 }
 function marketIconHtml(m) {
     if (m.code === 'en-ww') {
-        return '<span class="international-flag" role="img" aria-label="' + m.name + '" title="' + m.name + '" style="background-image:url(http://binghomepagewallpapers.x10host.com/images/flags/en-ww.png)"></span>';
+        return '<img class="international-flag" src="http://binghomepagewallpapers.x10host.com/images/flags/en-ww.png" alt="' + m.name + '" title="' + m.name + '">';
     }
     return '<span class="fi fi-' + m.flag + '" title="' + m.name + '"></span>';
 }
