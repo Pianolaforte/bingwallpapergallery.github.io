@@ -928,7 +928,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-
 .stream-copyright { font-size: 11px; color: #aaa; }
 .stream-downloads { display: flex; gap: 8px; margin-top: 4px; }
 .stream-markets { font-size: 16px; }
-.international-flag { display: inline-block; width: 1.2em; height: 1.2em; border-radius: 2px; vertical-align: middle; margin-right: 2px; background-position: center; background-repeat: no-repeat; background-size: cover; }
+.international-flag { display: inline-block; width: 1.2em; height: 1.2em; border-radius: 2px; vertical-align: middle; margin-right: 2px; background-position: center; background-repeat: no-repeat; background-size: contain; }
 .stream-markets .international-flag, .card-markets .international-flag { width: 1.4em; height: 1em; margin: 1px 2px; }
 .detail-market-tag .international-flag { width: 1.4em; height: 1em; margin-right: 4px; }
 .dl-btn { padding: 4px 10px; border-radius: 4px; font-size: 12px; text-decoration: none; color: white; }

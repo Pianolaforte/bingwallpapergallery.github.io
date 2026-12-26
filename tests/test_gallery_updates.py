@@ -64,7 +64,8 @@ class GalleryUpdateTests(unittest.TestCase):
         self.assertIn("function marketIconHtml(m)", html)
         self.assertIn('class="international-flag" role="img"', html)
         self.assertNotIn('<img class="international-flag"', html)
-        self.assertIn("background-size: cover", html)
+        self.assertIn("background-size: contain", html)
+        self.assertNotIn("background-size: cover", html)
 
 
 if __name__ == "__main__":
