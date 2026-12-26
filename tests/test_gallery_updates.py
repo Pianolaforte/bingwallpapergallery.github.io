@@ -58,14 +58,13 @@ class GalleryUpdateTests(unittest.TestCase):
     def test_generated_template_uses_css_background_for_sized_flag(self):
         html = gallery.generate_html([])
         self.assertIn(
-            "http://binghomepagewallpapers.x10host.com/images/flags/en-ww.png",
+            "https://binghomepagewallpapers.x10host.com/images/flags/en-ww.png",
             html,
         )
         self.assertIn("function marketIconHtml(m)", html)
         self.assertIn('class="international-flag" role="img"', html)
-        self.assertNotIn('<img class="international-flag"', html)
-        self.assertIn("background-size: contain", html)
-        self.assertNotIn("background-size: cover", html)
+        self.assertIn("onerror=\"this.hidden=true;this.nextElementSibling.hidden=false\"", html)
+        self.assertIn('class="flag-fallback"', html)
 
     def test_card_metadata_precedes_description_preview(self):
         html = gallery.generate_html([])
@@ -80,6 +79,14 @@ class GalleryUpdateTests(unittest.TestCase):
             card_markup.index("class=\"card-copyright\""),
         )
         self.assertLess(card_markup.index("class=\"card-copyright\""), card_markup.index("+ dp +"))
+        self.assertIn("(img.desc.length > 120 ? '&hellip;' : '')", card_renderer)
+
+    def test_card_snippets_are_subtler_and_market_flags_do_not_wrap(self):
+        html = gallery.generate_html([])
+        self.assertRegex(html, r"\.card-desc\s*\{\s*font-size: 12px; color: #aaa;")
+        self.assertIn(".card-date { font-size: 12px; color: #777;", html)
+        self.assertIn("font-size: 11px; color: #888; line-height: 1.3; margin-top: 2px;", html)
+        self.assertIn(".card-markets { display: flex; flex-wrap: nowrap;", html)
 
     def test_gallery_view_is_saved_and_restored_after_detail(self):
         html = gallery.generate_html([])

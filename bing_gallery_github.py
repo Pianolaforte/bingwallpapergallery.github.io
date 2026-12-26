@@ -928,9 +928,11 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-
 .stream-copyright { font-size: 11px; color: #aaa; }
 .stream-downloads { display: flex; gap: 8px; margin-top: 4px; }
 .stream-markets { font-size: 16px; }
-.international-flag { display: inline-block; width: 1.2em; height: 1.2em; border-radius: 2px; vertical-align: middle; margin-right: 2px; background-position: center; background-repeat: no-repeat; background-size: contain; }
-.stream-markets .international-flag, .card-markets .international-flag { width: 1.4em; height: 1em; margin: 1px 2px; }
-.detail-market-tag .international-flag { width: 1.4em; height: 1em; margin-right: 4px; }
+.international-flag { display: inline-flex; flex: 0 0 auto; align-items: center; justify-content: center; width: 1.4em; height: 1em; border-radius: 2px; vertical-align: middle; margin: 1px 2px; }
+.international-flag img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.international-flag .flag-fallback { width: 100%; height: 100%; }
+.international-flag [hidden] { display: none !important; }
+.detail-market-tag .international-flag { margin-right: 4px; }
 .dl-btn { padding: 4px 10px; border-radius: 4px; font-size: 12px; text-decoration: none; color: white; }
 .uhd-btn { background: #4caf50; }
 .h1200-btn { background: #2196f3; }
@@ -943,11 +945,11 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-
 .card:hover .card-image img { transform: scale(1.05); }
 .card-body { padding: 12px; }
 .card-title { font-size: 14px; font-weight: 600; color: #1a2744; margin-bottom: 4px; cursor: pointer; }
-.card-desc { font-size: 12px; color: #666; line-height: 1.4; margin-bottom: 4px; }
-.card-date { font-size: 11px; color: #999; }
-.card-copyright { font-size: 11px; color: #aaa; }
+.card-desc { font-size: 12px; color: #aaa; line-height: 1.4; margin-bottom: 4px; }
+.card-date { font-size: 11px; color: #777; }
+.card-copyright { font-size: 11px; color: #888; }
 .card-downloads { display: flex; gap: 6px; margin-top: 6px; }
-.card-markets { font-size: 14px; margin-top: 4px; }
+.card-markets { display: flex; flex-wrap: nowrap; align-items: center; gap: 2px; overflow-x: auto; white-space: nowrap; font-size: 14px; margin-top: 4px; }
 .view-container { min-height: 60vh; }
 .view-hidden { display: none; }
 .no-results { text-align: center; padding: 60px; color: #999; font-size: 16px; }
@@ -996,6 +998,9 @@ body.dark-mode .stream-item { background: #16213e; }
 body.dark-mode .stream-title { color: #e0e0e0; }
 body.dark-mode .card { background: #16213e; }
 body.dark-mode .card-title { color: #e0e0e0; }
+body.dark-mode .card-desc { color: #777; }
+body.dark-mode .card-date { color: #aaa; }
+body.dark-mode .card-copyright { color: #999; }
 body.dark-mode .detail-info { background: #16213e; }
 body.dark-mode .detail-title { color: #e0e0e0; }
 body.dark-mode .desc-text, body.dark-mode .desc-text-zh { color: #ccc; }
@@ -1052,7 +1057,7 @@ function getFilteredImages() {
         return true;
     });
 }
-function marketIconHtml(m) { return m.code === 'en-ww' ? '<span class="international-flag" role="img" aria-label="' + m.name + '" title="' + m.name + '" style="background-image:url(http://binghomepagewallpapers.x10host.com/images/flags/en-ww.png)"></span>' : '<span class="fi fi-' + m.flag + '" title="' + m.name + '"></span>'; }
+function marketIconHtml(m) { return m.code === 'en-ww' ? '<span class="international-flag" role="img" aria-label="' + m.name + '" title="' + m.name + '"><img src="https://binghomepagewallpapers.x10host.com/images/flags/en-ww.png" alt="' + m.name + '" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><svg class="flag-fallback" viewBox="0 0 24 16" aria-hidden="true" hidden><circle cx="12" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="12" cy="8" rx="2.8" ry="6" fill="none" stroke="currentColor" stroke-width="1"/><path d="M6.4 6h11.2M6.4 10h11.2" fill="none" stroke="currentColor" stroke-width="1"/></svg></span>' : '<span class="fi fi-' + m.flag + '" title="' + m.name + '"></span>'; }
 function buildMarketFlags(markets) { return markets.map(function(m) { return marketIconHtml(m); }).join(' '); }
 function buildMarketTagsHtml(markets) { return markets.map(function(m) { return '<span class="detail-market-tag">' + marketIconHtml(m) + ' ' + m.name + '</span>'; }).join(''); }
 function renderTabs() {
@@ -1114,7 +1119,7 @@ function renderCardView() {
     var pageItems = imgs.slice(start, start + app.itemsPerPage);
     var h = '';
     pageItems.forEach(function(img) {
-        var dp = img.desc ? '<div class="card-desc">' + escapeHtml(img.desc.substring(0, 120)) + '</div>' : '';
+        var dp = img.desc ? '<div class="card-desc">' + escapeHtml(img.desc.substring(0, 120)) + (img.desc.length > 120 ? '&hellip;' : '') + '</div>' : '';
         h += '<div class="card" data-name="' + img.name + '"><div class="card-image" onclick="app.navigate(`#/image/' + img.name + '`)"><img src="' + img.thumb + '" alt="' + escapeHtml(img.title) + '" loading="lazy" /></div><div class="card-body"><div class="card-title" onclick="app.navigate(`#/image/' + img.name + '`)">' + escapeHtml(img.title) + '</div><div class="card-date">' + img.dateFormatted + '</div><div class="card-copyright">' + escapeHtml(img.copyright) + '</div>' + dp + '<div class="card-downloads"><a href="' + img.uhd + '" class="dl-btn uhd-btn" target="_blank" onclick="event.stopPropagation()">UHD</a><a href="' + img.h1200 + '" class="dl-btn h1200-btn" target="_blank" onclick="event.stopPropagation()">1920x1200</a></div><div class="card-markets">' + buildMarketFlags(img.markets) + '</div></div></div>';
     });
     c.innerHTML = h;

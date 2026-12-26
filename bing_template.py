@@ -155,17 +155,17 @@ body {
 }
 .card-title:hover { color: #4caf50; }
 .card-desc {
-    font-size: 12px; color: #999; line-height: 1.4; margin-top: 4px;
+    font-size: 12px; color: #aaa; line-height: 1.4; margin-top: 4px;
     display: -webkit-box; -webkit-line-clamp: 2;
     -webkit-box-orient: vertical; overflow: hidden;
 }
-.card-date { font-size: 12px; color: #bbb; margin-top: 6px; }
+.card-date { font-size: 12px; color: #777; margin-top: 6px; }
 .card-copyright {
-    font-size: 11px; color: #ccc; line-height: 1.3; margin-top: 2px;
+    font-size: 11px; color: #888; line-height: 1.3; margin-top: 2px;
     overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
 }
 .card-downloads { display: flex; gap: 8px; margin-top: 8px; }
-.card-markets { font-size: 16px; margin-top: 6px; }
+.card-markets { display: flex; flex-wrap: nowrap; align-items: center; gap: 2px; overflow-x: auto; white-space: nowrap; font-size: 16px; margin-top: 6px; }
 
 /* Detail View */
 .detail-container { max-width: 1200px; margin: 0 auto; padding: 24px 16px; }
@@ -334,9 +334,9 @@ body.dark-mode .card { background: #16213e; box-shadow: 0 1px 3px rgba(0,0,0,0.3
 body.dark-mode .card:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.5); }
 body.dark-mode .card-title { color: #e0e0e0; }
 body.dark-mode .card-title:hover { color: #4caf50; }
-body.dark-mode .card-desc { color: #aaa; }
-body.dark-mode .card-date { color: #666; }
-body.dark-mode .card-copyright { color: #555; }
+body.dark-mode .card-desc { color: #777; }
+body.dark-mode .card-date { color: #aaa; }
+body.dark-mode .card-copyright { color: #999; }
 body.dark-mode .detail-info { background: #16213e; box-shadow: 0 1px 3px rgba(0,0,0,0.3); }
 body.dark-mode .detail-image-wrap { box-shadow: 0 4px 20px rgba(0,0,0,0.4); }
 body.dark-mode .detail-title { color: #e0e0e0; }
@@ -365,11 +365,13 @@ body.dark-mode .page-btn:hover:not(:disabled) { border-color: #4caf50; color: #4
 body.dark-mode .page-btn.active { background: #4caf50; color: white; border-color: #4caf50; }
 
 .fi { display: inline-block; width: 1.2em; height: 1.2em; border-radius: 2px; vertical-align: middle; margin-right: 2px; }
-.international-flag { display: inline-block; width: 1.2em; height: 1.2em; border-radius: 2px; vertical-align: middle; margin-right: 2px; background-position: center; background-repeat: no-repeat; background-size: contain; }
+.international-flag { display: inline-flex; flex: 0 0 auto; align-items: center; justify-content: center; width: 1.4em; height: 1em; border-radius: 2px; vertical-align: middle; margin: 1px 2px; }
+.international-flag img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.international-flag .flag-fallback { width: 100%; height: 100%; }
+.international-flag [hidden] { display: none !important; }
 .stream-markets .fi, .card-markets .fi { width: 1.4em; height: 1em; margin: 1px 2px; }
 .detail-market-tag .fi { width: 1.4em; height: 1em; margin-right: 4px; }
-.stream-markets .international-flag, .card-markets .international-flag { width: 1.4em; height: 1em; margin: 1px 2px; }
-.detail-market-tag .international-flag { width: 1.4em; height: 1em; margin-right: 4px; }
+.detail-market-tag .international-flag { margin-right: 4px; }
 
 .dl-btn {
     display: inline-flex; align-items: center; padding: 4px 10px;
@@ -465,7 +467,7 @@ function buildMarketFlags(markets) {
 }
 function marketIconHtml(m) {
     if (m.code === 'en-ww') {
-        return '<span class="international-flag" role="img" aria-label="' + m.name + '" title="' + m.name + '" style="background-image:url(http://binghomepagewallpapers.x10host.com/images/flags/en-ww.png)"></span>';
+        return '<span class="international-flag" role="img" aria-label="' + m.name + '" title="' + m.name + '"><img src="https://binghomepagewallpapers.x10host.com/images/flags/en-ww.png" alt="' + m.name + '" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><svg class="flag-fallback" viewBox="0 0 24 16" aria-hidden="true" hidden><circle cx="12" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="12" cy="8" rx="2.8" ry="6" fill="none" stroke="currentColor" stroke-width="1"/><path d="M6.4 6h11.2M6.4 10h11.2" fill="none" stroke="currentColor" stroke-width="1"/></svg></span>';
     }
     return '<span class="fi fi-' + m.flag + '" title="' + m.name + '"></span>';
 }
@@ -547,7 +549,7 @@ function renderCardView() {
     var pageItems = imgs.slice(start, start + app.itemsPerPage);
     var h = '';
     pageItems.forEach(function(img) {
-        var dp = img.desc ? '<div class="card-desc">' + escapeHtml(img.desc.substring(0, 120)) + '</div>' : '';
+        var dp = img.desc ? '<div class="card-desc">' + escapeHtml(img.desc.substring(0, 120)) + (img.desc.length > 120 ? '&hellip;' : '') + '</div>' : '';
         h += '<div class="card" data-name="' + img.name + '">' +
             '<div class="card-image" onclick="app.navigate(`#/image/' + img.name + '`)"><img src="' + img.thumb + '" alt="' + escapeHtml(img.title) + '" loading="lazy" /></div>' +
             '<div class="card-body"><div class="card-title" onclick="app.navigate(`#/image/' + img.name + '`)">' + escapeHtml(img.title) + '</div>' +
