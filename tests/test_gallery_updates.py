@@ -66,6 +66,27 @@ class GalleryUpdateTests(unittest.TestCase):
         self.assertNotIn('<img class="international-flag"', html)
         self.assertIn("background-size: cover", html)
 
+    def test_card_metadata_precedes_description_preview(self):
+        html = gallery.generate_html([])
+        card_renderer = html[html.index("function renderCardView()"):html.index("function renderDetailView(")]
+        card_markup = card_renderer[card_renderer.index("h +="):]
+        self.assertLess(
+            card_markup.index("class=\"card-title\""),
+            card_markup.index("class=\"card-date\""),
+        )
+        self.assertLess(
+            card_markup.index("class=\"card-date\""),
+            card_markup.index("class=\"card-copyright\""),
+        )
+        self.assertLess(card_markup.index("class=\"card-copyright\""), card_markup.index("+ dp +"))
+
+    def test_gallery_view_is_saved_and_restored_after_detail(self):
+        html = gallery.generate_html([])
+        self.assertIn("localStorage.getItem('bing-gallery-view')", html)
+        self.assertIn("localStorage.setItem('bing-gallery-view', 'card')", html)
+        self.assertIn("showView(wasDetail ? app.galleryView : app.currentView)", html)
+        self.assertIn("app.currentView = app.galleryView;", html)
+
 
 if __name__ == "__main__":
     unittest.main()
