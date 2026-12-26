@@ -440,7 +440,7 @@ var ALL_MARKETS = __ALL_MARKETS__;
 '''
 
 TEMPLATE_TAIL = r'''
-var app = { currentView: 'stream', currentMarket: 'all', searchQuery: '', currentImageName: null, savedScrollPos: 0, currentPage: 1, itemsPerPage: 30 };
+var app = { currentView: 'stream', galleryView: 'stream', currentMarket: 'all', searchQuery: '', currentImageName: null, savedScrollPos: 0, currentPage: 1, itemsPerPage: 30 };
 
 function escapeHtml(s) { if (!s) return ''; return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
 
@@ -551,7 +551,7 @@ function renderCardView() {
         h += '<div class="card" data-name="' + img.name + '">' +
             '<div class="card-image" onclick="app.navigate(`#/image/' + img.name + '`)"><img src="' + img.thumb + '" alt="' + escapeHtml(img.title) + '" loading="lazy" /></div>' +
             '<div class="card-body"><div class="card-title" onclick="app.navigate(`#/image/' + img.name + '`)">' + escapeHtml(img.title) + '</div>' +
-            dp + '<div class="card-date">' + img.dateFormatted + '</div><div class="card-copyright">' + escapeHtml(img.copyright) + '</div>' +
+            '<div class="card-date">' + img.dateFormatted + '</div><div class="card-copyright">' + escapeHtml(img.copyright) + '</div>' + dp +
             '<div class="card-downloads"><a href="' + img.uhd + '" class="dl-btn uhd-btn" target="_blank" onclick="event.stopPropagation()">UHD</a><a href="' + img.h1200 + '" class="dl-btn h1200-btn" target="_blank" onclick="event.stopPropagation()">1920x1200</a></div>' +
             '<div class="card-markets">' + buildMarketFlags(img.markets) + '</div></div></div>';
     });
@@ -644,6 +644,10 @@ function showView(v) {
     document.querySelector('.update-time').style.display = s ? '' : 'none';
     document.getElementById('viewToggle').style.display = s ? '' : 'none';
     app.currentView = v;
+    if (v !== 'detail') {
+        app.galleryView = v;
+        try { localStorage.setItem('bing-gallery-view', v); } catch(e) {}
+    }
 }
 function renderCurrentView() {
     if (app.currentView === 'stream') renderStreamView();
@@ -662,7 +666,7 @@ function handleRoute() {
     } else {
         var wasDetail = app.currentView === 'detail';
         app.currentImageName = null;
-        showView(wasDetail ? 'stream' : app.currentView);
+        showView(wasDetail ? app.galleryView : app.currentView);
         renderCurrentView();
         // Restore scroll position when returning from detail view
         if (wasDetail && app.savedScrollPos) {
@@ -677,14 +681,23 @@ function handleRoute() {
 }
 
 (function init() {
+    try {
+        var savedView = localStorage.getItem('bing-gallery-view');
+        if (savedView === 'stream' || savedView === 'card') app.galleryView = savedView;
+    } catch(e) {}
+    app.currentView = app.galleryView;
+    document.getElementById('streamBtn').classList.toggle('active', app.galleryView === 'stream');
+    document.getElementById('cardBtn').classList.toggle('active', app.galleryView === 'card');
     renderTabs();
     document.getElementById('streamBtn').addEventListener('click', function() {
-        app.currentView = 'stream'; app.currentPage = 1; this.classList.add('active');
+        app.currentView = 'stream'; app.galleryView = 'stream'; app.currentPage = 1; this.classList.add('active');
+        try { localStorage.setItem('bing-gallery-view', 'stream'); } catch(e) {}
         document.getElementById('cardBtn').classList.remove('active');
         showView('stream'); renderStreamView();
     });
     document.getElementById('cardBtn').addEventListener('click', function() {
-        app.currentView = 'card'; app.currentPage = 1; this.classList.add('active');
+        app.currentView = 'card'; app.galleryView = 'card'; app.currentPage = 1; this.classList.add('active');
+        try { localStorage.setItem('bing-gallery-view', 'card'); } catch(e) {}
         document.getElementById('streamBtn').classList.remove('active');
         showView('card'); renderCardView();
     });
