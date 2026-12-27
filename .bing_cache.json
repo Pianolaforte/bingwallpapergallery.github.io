@@ -994,7 +994,7 @@
       "es-ES": "Calentando la noche polar. Aurora boreal sobre Hamnoy, en Noruega",
       "pt-BR": "O céu esquentou o clima",
       "ja-JP": "極夜を彩る温かな光. ノルウェーのハムノイ上空に広がるオーロラ",
-      "zh-CN": "哈姆诺伊上空的北极光，挪威",
+      "zh-CN": "温暖极夜",
       "en-IN": "Warming up the polar night. Aurora borealis over Hamnøy in Norway"
     },
     "copyrights": {
@@ -2028,14 +2028,92 @@
         "flag": "us"
       },
       {
-        "code": "en-GB",
-        "name": "UK",
-        "flag": "gb"
-      },
-      {
         "code": "en-CA",
         "name": "CA",
         "flag": "ca"
+      }
+    ],
+    "titles": {
+      "en-ww": "Small but sturdy. Icelandic horses at sunset",
+      "en-US": "Small but sturdy. Icelandic horses at sunset",
+      "en-CA": "Small but sturdy. Icelandic horses at sunset",
+      "en-GB": "Small but sturdy. Icelandic horses at sunset",
+      "de-DE": "Klein, aber oho! Islandpferde bei Sonnenuntergang",
+      "fr-FR": "Petit mais robuste. Chevaux islandais au coucher du soleil",
+      "it-IT": "Piccoli ma instancabili",
+      "es-ES": "Pequeños pero robustos. Caballos islandeses al atardecer",
+      "pt-BR": "Baixinhos, mas valentes",
+      "ja-JP": "小さくてもたくましい. 夕暮れのアイスランドホース",
+      "zh-CN": "身形虽小，强健坚韧",
+      "en-IN": "Small but sturdy. Icelandic horses at sunset"
+    },
+    "copyrights": {
+      "en-ww": "Icelandic horses at sunset (© Jude Limage/Getty Images)",
+      "en-US": "Icelandic horses at sunset (© Jude Limage/Getty Images)",
+      "en-CA": "Icelandic horses at sunset (© Jude Limage/Getty Images)",
+      "en-GB": "Icelandic horses at sunset (© Jude Limage/Getty Images)",
+      "de-DE": "Islandpferde bei Sonnenuntergang (© Jude Limage/Getty Images)",
+      "fr-FR": "Chevaux islandais au coucher de soleil (© Jude Limage/Getty Images)",
+      "it-IT": "Cavalli islandesi al tramonto (© Jude Limage/Getty Images)",
+      "es-ES": "Caballos islandeses al atardecer (© Jude Limage/Getty Images)",
+      "pt-BR": "Cavalos islandeses ao pôr do sol (© Jude Limage/Getty Images)",
+      "ja-JP": "夕暮れのアイスランドホース (© Jude Limage/Getty Images)",
+      "zh-CN": "夕阳下的冰岛马 (© Jude Limage/Getty Images)",
+      "en-IN": "Icelandic horses at sunset (© Jude Limage/Getty Images)"
+    },
+    "descs": {
+      "en-ww": "As winter rolls in, these Icelandic horses take the chill in their short stride. Their thick coats and compact build have helped them to shrug off centuries of high winds and snowstorms in their homeland. Their sure-footedness allows them to navigate tricky terrain, from wading through glacial rivers to carrying riders across Iceland's lava fields and highland valleys.",
+      "en-US": "As winter rolls in, these Icelandic horses take the chill in their short stride. Their thick coats and compact build have helped them to shrug off centuries of high winds and snowstorms in their homeland. Their sure-footedness allows them to navigate tricky terrain, from wading through glacial rivers to carrying riders across Iceland's lava fields and highland valleys.",
+      "en-CA": "With their thick winter coats and sturdy build, Icelandic horses are perfectly adapted to life in one of the world's harshest climates. For more than a thousand years, they have weathered Iceland's fierce winds, snowstorms and rugged landscapes, earning a reputation for resilience and sure-footedness. Descended from horses brought by Viking settlers, the breed has remained remarkably pure thanks to strict breeding protections that prevent exported horses from ever returning to Iceland. Friendly, intelligent and versatile, Icelandic horses are now found around the world, from northern regions such as Greenland and Alaska to far warmer destinations, where they continue to win admirers with their distinctive gait and gentle temperament.",
+      "en-GB": "As winter rolls in, these Icelandic horses take the chill in their short stride. Their thick coats and compact build have helped them shrug off centuries of high winds and snowstorms in their homeland. Their sure-footedness allows them to navigate tricky terrain, from wading through glacial rivers to carrying riders across Iceland's lava fields and highland valleys.",
+      "de-DE": "Der Winter hält Einzug, doch diese Islandpferde nehmen die Kälte gelassen hin. Mit ihrem dichten Fell und ihrem kräftigen Körperbau haben sie in ihrer Heimat jahrhundertelang starken Winden und Schneestürmen getrotzt. Dank ihrer Trittsicherheit meistern sie auch schwieriges Gelände – vom Durchwaten eisiger Flüsse bis hin zum Transport von Reitern über Islands Lavafelder und Hochebenen.",
+      "fr-FR": "Ces chevaux islandais affrontent le froid avec aisance. Leur pelage épais et leur constitution robuste leur permettent de résister aux vents violents et aux tempêtes de neige de l’Islande. Grâce à leur pied sûr, ils se frayent un chemin sur des terrains difficiles pour transporter leurs cavaliers à travers les champs de lave et les vallées des hautes terres islandaises.",
+      "es-ES": "Con la llegada del invierno, estos caballos islandeses afrontan el frío con su paso corto. Su pelaje espeso y su complexión compacta les han permitido resistir durante siglos los fuertes vientos y las tormentas de nieve de su tierra natal. Su paso seguro les permite desenvolverse en terrenos difíciles, desde vadear ríos glaciares hasta llevar a jinetes por los campos de lava y los valles de las tierras altas de Islandia.",
+      "ja-JP": "冬が近づいても、アイスランドホースたちは寒さをものともしません。厚い毛とがっしりした体つきのおかげで、何世紀ものあいだ強風や吹雪に耐えてきました。足取りが確かなので、氷河の川を渡ったり、溶岩原や高地の谷で人を乗せたりと、険しい道も得意です。ヴァイキングの船で渡ってきた馬の子孫で、1000年以上ほかの品種と交わらずに受け継がれています。純血を守るため、一度アイスランドを出た馬は二度と戻れませんが、穏やかで賢い性格から世界各地で愛されています。",
+      "en-IN": "As winter rolls in, these Icelandic horses take the chill in their short stride. Their thick coats and compact build have helped them to shrug off centuries of high winds and snowstorms in their homeland. Their sure-footedness allows them to navigate tricky terrain, from wading through glacial rivers to carrying riders across Iceland's lava fields and highland valleys.",
+      "it-IT": "Da secoli, i cavalli islandesi sfidano il gelido inverno senza alcun timore, grazie al folto mantello e alla corporatura robusta. Agili e sicuri nei movimenti, sono in grado di attraversare fiumi glaciali, distese laviche e impervie valli montane. Portati in Islanda dai Vichinghi oltre mille anni fa, questi piccoli ma instancabili animali aiutarono i primi coloni ad affrontare la natura inospitale del luogo. Per preservarne la purezza e le peculiarità, gli esemplari che lasciano l’isola non possono più farvi ritorno. Grazie all'indole docile e alla grande intelligenza, i cavalli islandesi hanno conquistato il cuore degli appassionati di tutto il mondo.",
+      "pt-BR": "Com a chegada do inverno, estes cavalos islandeses enfrentam o frio com naturalidade. Sua pelagem espessa e o corpo compacto os ajudaram, ao longo dos séculos, a resistir aos ventos fortes e às tempestades de neve de sua terra natal. Graças à sua passada firme e segura, conseguem atravessar terrenos difíceis, desde rios glaciais até campos de lava e vales das terras altas da Islândia, transportando cavaleiros pelo caminho. Considerados uma das raças de cavalos mais puras do mundo, permanecem isolados de outras raças há mais de mil anos.",
+      "zh-CN": "冬天来临，这些冰岛马凭借短小却有力的步伐从容应对寒意。厚实的被毛和紧凑的体型，让它们在故乡经受住了数百年的强风与暴风雪。它们步履稳健，能穿越险峻地形：既能涉过冰川河流，也能驮着骑手走过冰岛的熔岩原和高地山谷。"
+    },
+    "quickFacts": {
+      "en-US": "Iceland banned the importation of other horse breeds in 982 CE.",
+      "en-GB": "Iceland banned the importation of other horse breeds in 982 CE.",
+      "en-CA": "Iceland banned the importation of other horse breeds in 982 CE.",
+      "de-DE": "Island hat bereits im Jahr 982 die Einfuhr anderer Pferderassen verboten.",
+      "fr-FR": "Pour préserver la race, l'Islande a interdit l'importation d'autres chevaux en 982.",
+      "it-IT": "Dal 982 d.C., in Islanda è vietato importare cavalli di altre razze.",
+      "es-ES": "Islandia prohibió en el año 982 d. C. la importación de otras razas de caballos.",
+      "pt-BR": "A Islândia proibiu a importação de outras raças de cavalos no ano 982 d.C.",
+      "ja-JP": "アイスランドでは982年に、ほかの品種の馬を持ち込むことが禁止されました。",
+      "zh-CN": "公元982年，冰岛禁止进口其他品种的马。",
+      "en-IN": "Iceland banned the importation of other horse breeds in 982 CE."
+    },
+    "captions": {
+      "en-ww": "Icelandic horses at sunset",
+      "en-US": "Icelandic horses at sunset",
+      "en-CA": "Icelandic horses at sunset"
+    },
+    "copyrightlinks": {
+      "en-ww": "https://www.bing.com/search?q=Icelandic+horses&form=hpcapt&filters=HpDate%3a%2220261213_0800%22",
+      "en-US": "https://www.bing.com/search?q=Icelandic+horses&form=hpcapt&filters=HpDate%3a%2220261213_0800%22",
+      "en-CA": "https://www.bing.com/search?q=Icelandic+horses&form=hpcapt&filters=HpDate%3a%2220261213_0500%22"
+    },
+    "urlbases": {
+      "en-ww": "/th?id=OHR.FourGait_EN-US3037551528",
+      "en-US": "/th?id=OHR.FourGait_EN-US3037551528",
+      "en-CA": "/th?id=OHR.FourGait_EN-CA3451376310"
+    }
+  },
+  "GreenlandAurora": {
+    "name": "GreenlandAurora",
+    "urlbase": "/th?id=OHR.GreenlandAurora_EN-GB4085300570",
+    "date": "20261227",
+    "dateFormatted": "December 27, 2026",
+    "markets": [
+      {
+        "code": "en-GB",
+        "name": "UK",
+        "flag": "gb"
       },
       {
         "code": "de-DE",
@@ -2079,101 +2157,82 @@
       }
     ],
     "titles": {
-      "en-ww": "Small but sturdy. Icelandic horses at sunset",
-      "en-US": "Small but sturdy. Icelandic horses at sunset",
-      "en-GB": "Small but sturdy. Icelandic horses at sunset",
-      "en-CA": "Small but sturdy. Icelandic horses at sunset",
-      "de-DE": "Klein, aber oho! Islandpferde bei Sonnenuntergang",
-      "fr-FR": "Petit mais robuste. Chevaux islandais au coucher du soleil",
-      "it-IT": "Piccoli ma instancabili",
-      "es-ES": "Pequeños pero robustos. Caballos islandeses al atardecer",
-      "pt-BR": "Baixinhos, mas valentes",
-      "ja-JP": "小さくてもたくましい. 夕暮れのアイスランドホース",
-      "zh-CN": "身形虽小，强健坚韧",
-      "en-IN": "Small but sturdy. Icelandic horses at sunset"
+      "en-GB": "Where icebergs are born. Aurora borealis over Ilulissat, Greenland",
+      "de-DE": "Wo Eisberge entstehen. Nordlicht über Ilulissat, Grönland",
+      "fr-FR": "Là où naissent les icebergs. Aurore boréale sur Ilulissat, Groenland",
+      "it-IT": "Dove nascono gli iceberg",
+      "es-ES": "Donde nacen los icebergs. Aurora boreal sobre Ilulissat, Groenlandia",
+      "pt-BR": "Onde nascem os icebergs",
+      "ja-JP": "巨大な氷山が生まれる場所. イルリサット上空に広がるオーロラ",
+      "zh-CN": "北极光，伊卢利萨特上空，格陵兰岛",
+      "en-IN": "Where icebergs are born. Aurora borealis over Ilulissat, Greenland",
+      "en-ww": "Where icebergs are born. Aurora borealis over Ilulissat, Greenland",
+      "en-US": "Where icebergs are born. Aurora borealis over Ilulissat, Greenland",
+      "en-CA": "Where icebergs are born. Aurora borealis over Ilulissat, Greenland"
     },
     "copyrights": {
-      "en-ww": "Icelandic horses at sunset (© Jude Limage/Getty Images)",
-      "en-US": "Icelandic horses at sunset (© Jude Limage/Getty Images)",
-      "en-GB": "Icelandic horses at sunset (© Jude Limage/Getty Images)",
-      "en-CA": "Icelandic horses at sunset (© Jude Limage/Getty Images)",
-      "de-DE": "Islandpferde bei Sonnenuntergang (© Jude Limage/Getty Images)",
-      "fr-FR": "Chevaux islandais au coucher de soleil (© Jude Limage/Getty Images)",
-      "it-IT": "Cavalli islandesi al tramonto (© Jude Limage/Getty Images)",
-      "es-ES": "Caballos islandeses al atardecer (© Jude Limage/Getty Images)",
-      "pt-BR": "Cavalos islandeses ao pôr do sol (© Jude Limage/Getty Images)",
-      "ja-JP": "夕暮れのアイスランドホース (© Jude Limage/Getty Images)",
-      "zh-CN": "夕阳下的冰岛马 (© Jude Limage/Getty Images)",
-      "en-IN": "Icelandic horses at sunset (© Jude Limage/Getty Images)"
+      "en-GB": "Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)",
+      "de-DE": "Nordlicht über Ilulissat, Grönland (© nevereverro/Getty Images)",
+      "fr-FR": "Aurore boréale au-dessus d'Ilulissat, Groenland (© nevereverro/Getty Images)",
+      "it-IT": "Aurora boreale su Ilulissat, Groenlandia (© nevereverro/Getty Images)",
+      "es-ES": "Aurora boreal sobre Ilulissat, Groenlandia (© nevereverro/Getty Images)",
+      "pt-BR": "Aurora boreal sobre Ilulissat, Groenlândia (© nevereverro/Getty Images)",
+      "ja-JP": "イルリサット上空に広がるオーロラ、グリーンランド (© nevereverro/Getty Images)",
+      "zh-CN": "北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)",
+      "en-IN": "Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)",
+      "en-ww": "© nevereverro/Getty Images",
+      "en-US": "© nevereverro/Getty Images",
+      "en-CA": "© nevereverro/Getty Images"
     },
     "descs": {
-      "en-ww": "As winter rolls in, these Icelandic horses take the chill in their short stride. Their thick coats and compact build have helped them to shrug off centuries of high winds and snowstorms in their homeland. Their sure-footedness allows them to navigate tricky terrain, from wading through glacial rivers to carrying riders across Iceland's lava fields and highland valleys.",
-      "en-US": "As winter rolls in, these Icelandic horses take the chill in their short stride. Their thick coats and compact build have helped them to shrug off centuries of high winds and snowstorms in their homeland. Their sure-footedness allows them to navigate tricky terrain, from wading through glacial rivers to carrying riders across Iceland's lava fields and highland valleys.",
-      "en-GB": "As winter rolls in, these Icelandic horses take the chill in their short stride. Their thick coats and compact build have helped them shrug off centuries of high winds and snowstorms in their homeland. Their sure-footedness allows them to navigate tricky terrain, from wading through glacial rivers to carrying riders across Iceland's lava fields and highland valleys.",
-      "en-CA": "With their thick winter coats and sturdy build, Icelandic horses are perfectly adapted to life in one of the world's harshest climates. For more than a thousand years, they have weathered Iceland's fierce winds, snowstorms and rugged landscapes, earning a reputation for resilience and sure-footedness. Descended from horses brought by Viking settlers, the breed has remained remarkably pure thanks to strict breeding protections that prevent exported horses from ever returning to Iceland. Friendly, intelligent and versatile, Icelandic horses are now found around the world, from northern regions such as Greenland and Alaska to far warmer destinations, where they continue to win admirers with their distinctive gait and gentle temperament.",
-      "de-DE": "Der Winter hält Einzug, doch diese Islandpferde nehmen die Kälte gelassen hin. Mit ihrem dichten Fell und ihrem kräftigen Körperbau haben sie in ihrer Heimat jahrhundertelang starken Winden und Schneestürmen getrotzt. Dank ihrer Trittsicherheit meistern sie auch schwieriges Gelände – vom Durchwaten eisiger Flüsse bis hin zum Transport von Reitern über Islands Lavafelder und Hochebenen.",
-      "fr-FR": "Ces chevaux islandais affrontent le froid avec aisance. Leur pelage épais et leur constitution robuste leur permettent de résister aux vents violents et aux tempêtes de neige de l’Islande. Grâce à leur pied sûr, ils se frayent un chemin sur des terrains difficiles pour transporter leurs cavaliers à travers les champs de lave et les vallées des hautes terres islandaises.",
-      "es-ES": "Con la llegada del invierno, estos caballos islandeses afrontan el frío con su paso corto. Su pelaje espeso y su complexión compacta les han permitido resistir durante siglos los fuertes vientos y las tormentas de nieve de su tierra natal. Su paso seguro les permite desenvolverse en terrenos difíciles, desde vadear ríos glaciares hasta llevar a jinetes por los campos de lava y los valles de las tierras altas de Islandia.",
-      "ja-JP": "冬が近づいても、アイスランドホースたちは寒さをものともしません。厚い毛とがっしりした体つきのおかげで、何世紀ものあいだ強風や吹雪に耐えてきました。足取りが確かなので、氷河の川を渡ったり、溶岩原や高地の谷で人を乗せたりと、険しい道も得意です。ヴァイキングの船で渡ってきた馬の子孫で、1000年以上ほかの品種と交わらずに受け継がれています。純血を守るため、一度アイスランドを出た馬は二度と戻れませんが、穏やかで賢い性格から世界各地で愛されています。",
-      "en-IN": "As winter rolls in, these Icelandic horses take the chill in their short stride. Their thick coats and compact build have helped them to shrug off centuries of high winds and snowstorms in their homeland. Their sure-footedness allows them to navigate tricky terrain, from wading through glacial rivers to carrying riders across Iceland's lava fields and highland valleys.",
-      "it-IT": "Da secoli, i cavalli islandesi sfidano il gelido inverno senza alcun timore, grazie al folto mantello e alla corporatura robusta. Agili e sicuri nei movimenti, sono in grado di attraversare fiumi glaciali, distese laviche e impervie valli montane. Portati in Islanda dai Vichinghi oltre mille anni fa, questi piccoli ma instancabili animali aiutarono i primi coloni ad affrontare la natura inospitale del luogo. Per preservarne la purezza e le peculiarità, gli esemplari che lasciano l’isola non possono più farvi ritorno. Grazie all'indole docile e alla grande intelligenza, i cavalli islandesi hanno conquistato il cuore degli appassionati di tutto il mondo.",
-      "pt-BR": "Com a chegada do inverno, estes cavalos islandeses enfrentam o frio com naturalidade. Sua pelagem espessa e o corpo compacto os ajudaram, ao longo dos séculos, a resistir aos ventos fortes e às tempestades de neve de sua terra natal. Graças à sua passada firme e segura, conseguem atravessar terrenos difíceis, desde rios glaciais até campos de lava e vales das terras altas da Islândia, transportando cavaleiros pelo caminho. Considerados uma das raças de cavalos mais puras do mundo, permanecem isolados de outras raças há mais de mil anos.",
-      "zh-CN": "冬天来临，这些冰岛马凭借短小却有力的步伐从容应对寒意。厚实的被毛和紧凑的体型，让它们在故乡经受住了数百年的强风与暴风雪。它们步履稳健，能穿越险峻地形：既能涉过冰川河流，也能驮着骑手走过冰岛的熔岩原和高地山谷。"
+      "en-GB": "This Arctic scene captures night-time in Ilulissat, on Greenland's west coast. This small city is home to roughly 5,000 people and nearly as many sled dogs. Although everything may look tranquil, Ilulissat has a front-row seat to one of the world's most dynamic and dramatic landscapes. The city is perched at the edge of the Ilulissat Icefjord, a vast river of ice where enormous icebergs float towards the sea after breaking away from one of the world's most active glaciers. Some are so big they become stuck in the fjord for years, towering above passing boats or flipping over in dramatic fashion – a spectacular natural sight to witness up close. All this is on the doorstep of this small city, sleeping beneath the northern lights.",
+      "de-DE": "Diese arktische Szene zeigt die Nacht in Ilulissat an der Westküste Grönlands. In dieser kleinen Stadt leben etwa 5.000 Menschen und fast ebenso viele Schlittenhunde. Auch wenn alles friedlich wirkt, hat Ilulissat einen Logenplatz inmitten einer der dynamischsten und dramatischsten Landschaften der Welt. Die Stadt liegt am Rande des Ilulissat-Eisfjords, einem riesigen Eisfluss, auf dem gigantische Eisberge auf ihrem Weg ins Meer treiben, nachdem sie von einem der aktivsten Gletscher der Welt abgebrochen sind. Manche sind so groß, dass sie jahrelang im Fjord festsitzen, sich über passierenden Schiffen auftürmen oder auf dramatische Weise umkippen – ein beeindruckendes Naturschauspiel, das man aus nächster Nähe miterleben kann. All das direkt vor der Haustür dieser kleinen Stadt, die friedlich unter den Nordlichtern vor sich hin schlummert.",
+      "fr-FR": "Ilulissat, troisième ville du Groenland située sur la côte ouest, compte environ 5.000 habitants et presque autant de chiens de traîneau. Si tout semble paisible la nuit sous les aurores boréales, Ilulissat bénéficie aussi en journée d’une vue imprenable sur l’un des paysages les plus spectaculaires au monde. La ville, dont le nom signifie « iceberg » en Groenlandais, surplombe un fjord glaciaire, classé au patrimoine mondial de l’Unesco. D’énormes icebergs dérivent sur ce fleuve de glace vers la mer après s’être détachés de l’un des glaciers les plus actifs au monde, le Sermeq Kujalleq. Certains sont si imposants qu’ils restent coincés dans le fjord pendant des années, dominant les bateaux qui passent. D’autres se renversent soudainement, offrant aux visiteurs un spectacle naturel impressionnant.",
+      "es-ES": "Esta escena ártica capta la noche en Ilulissat, en la costa occidental de Groenlandia. Esta pequeña ciudad alberga a unas 5000 personas y a casi tantos perros de trineo. Aunque todo parezca tranquilo, Ilulissat tiene un asiento de primera fila ante uno de los paisajes más dinámicos y espectaculares del mundo.",
+      "ja-JP": "グリーンランド西海岸にあるイルリサットでは、夜空に美しいオーロラが広がります。人口約5,000人の小さな町ですが、犬ぞりを引く犬たちもほぼ同じ数だけ暮らしています。一見穏やかな町ですが、すぐそばには世界でも有数のダイナミックな景色が広がっています。町に面したイルリサット・アイスフィヨルドでは、世界で最も活発な氷河のひとつから崩れ落ちた巨大な氷山が、ゆっくりと海へ流れていきます。なかには何年もフィヨルドにとどまるほど大きなものもあり、行き交う船を見下ろすようにそびえ立ったり、突然ひっくり返ったりすることもあります。オーロラの下で静かに眠る町のすぐそばで、そんな迫力ある自然の営みが繰り広げられています。",
+      "en-IN": "This Arctic scene captures nighttime at Ilulissat, on Greenland's west coast. This small city is home to roughly 5,000 people, and nearly as many sled dogs. While all may look tranquil, Ilulissat has a front row seat on one of the world's most dynamic and dramatic landscapes. The city is perched at the edge of the Ilulissat Icefjord, a huge river of ice that gargantuan icebergs float down on their way out to sea, after breaking off from one of the world's most active glaciers. Some are so big they get stuck in the fjord for years, towering above passing boats or flipping over in dramatic fashion – an awesome natural spectacle to witness up close. All on the doorstep of this small city, snoozing beneath the northern lights.",
+      "en-ww": "This Arctic scene captures nighttime at Ilulissat, on Greenland's west coast. This small city is home to roughly 5,000 people, and nearly as many sled dogs. While all may look tranquil, Ilulissat has a front row seat to one of the world's most dynamic and dramatic landscapes. The city is perched at the edge of the Ilulissat Icefjord, a huge river of ice that gargantuan icebergs float down on their way out to sea, after breaking off from one of the world's most active glaciers. Some are so big they get stuck in the fjord for years, towering above passing boats or flipping over in dramatic fashion—an awesome natural spectacle to witness up close. All on the doorstep of this small city, snoozing beneath the northern lights.",
+      "en-US": "This Arctic scene captures nighttime at Ilulissat, on Greenland's west coast. This small city is home to roughly 5,000 people, and nearly as many sled dogs. While all may look tranquil, Ilulissat has a front row seat to one of the world's most dynamic and dramatic landscapes. The city is perched at the edge of the Ilulissat Icefjord, a huge river of ice that gargantuan icebergs float down on their way out to sea, after breaking off from one of the world's most active glaciers. Some are so big they get stuck in the fjord for years, towering above passing boats or flipping over in dramatic fashion—an awesome natural spectacle to witness up close. All on the doorstep of this small city, snoozing beneath the northern lights.",
+      "en-CA": "This Arctic scene captures nighttime at Ilulissat, on Greenland's west coast. This small city is home to roughly 5,000 people and nearly as many sled dogs. While all may look tranquil, Ilulissat has a front-row seat on one of the world's most dynamic and dramatic landscapes. The city is perched at the edge of the Ilulissat Icefjord, a huge river of ice that gargantuan icebergs float down on their way out to sea, after breaking off from one of the world's most active glaciers. Some are so big they get stuck in the fjord for years, towering above passing boats or flipping over in dramatic fashion—an awesome natural spectacle to witness up close. All on the doorstep of this small city, snoozing beneath the northern lights.",
+      "it-IT": "Ilulissat riposa sotto le luci colorate dell’aurora boreale, sulla costa occidentale della Groenlandia. Questa suggestiva cittadina artica si affaccia su un immenso fiordo glaciale, lungo il quale giganteschi iceberg, originati da uno dei ghiacciai più attivi al mondo, si spostano lentamente verso il mare. I più imponenti possono restare incagliati per anni, svettando maestosi sopra le imbarcazioni. Altri si capovolgono all’improvviso. Uno spettacolo naturale straordinario, alle porte di questa piccola città dalle sfumature mozzafiato.",
+      "pt-BR": "Esta paisagem do Ártico mostra a noite em Ilulissat, na costa oeste da Groenlândia. A pequena cidade abriga cerca de 5 mil habitantes e quase o mesmo número de cães de trenó. Embora tudo pareça tranquilo, Ilulissat ocupa um lugar privilegiado diante de uma das paisagens mais dinâmicas e impressionantes do mundo. A cidade fica às margens do Fiorde de Gelo de Ilulissat, um enorme rio de gelo por onde gigantescos icebergs flutuam em direção ao mar depois de se desprenderem de uma das geleiras mais ativas do mundo.  Alguns são tão grandes que ficam presos no fiorde durante anos, erguendo-se imponentes acima dos barcos que passam ou virando de forma dramática — um espetáculo natural impressionante de observar de perto. Tudo isso acontece às portas desta pequena cidade, que parece adormecer sob a aurora boreal.",
+      "zh-CN": "这幅北极地区的夜景拍摄于格陵兰岛西岸的伊卢利萨特。这座小城有约5000名居民，雪橇犬的数量也差不多。这里看似宁静，却是观看世界上最富变化、最壮观的自然景象之一的绝佳地点。小城坐落在伊卢利萨特冰湾边上。冰湾宛如一条巨大的冰河，一座座巨型冰山从世界上最活跃的冰川之一崩离后，沿着冰湾漂向大海。有些冰山大得能在湾里卡上好几年，高高耸立在过往船只上方，有时还会猛然翻转。近距离看去，场面蔚为壮观。而这一切，就发生在北极光下静静入睡的小城家门口。"
     },
     "quickFacts": {
-      "en-US": "Iceland banned the importation of other horse breeds in 982 CE.",
-      "en-GB": "Iceland banned the importation of other horse breeds in 982 CE.",
-      "en-CA": "Iceland banned the importation of other horse breeds in 982 CE.",
-      "de-DE": "Island hat bereits im Jahr 982 die Einfuhr anderer Pferderassen verboten.",
-      "fr-FR": "Pour préserver la race, l'Islande a interdit l'importation d'autres chevaux en 982.",
-      "it-IT": "Dal 982 d.C., in Islanda è vietato importare cavalli di altre razze.",
-      "es-ES": "Islandia prohibió en el año 982 d. C. la importación de otras razas de caballos.",
-      "pt-BR": "A Islândia proibiu a importação de outras raças de cavalos no ano 982 d.C.",
-      "ja-JP": "アイスランドでは982年に、ほかの品種の馬を持ち込むことが禁止されました。",
-      "zh-CN": "公元982年，冰岛禁止进口其他品种的马。",
-      "en-IN": "Iceland banned the importation of other horse breeds in 982 CE."
+      "zh-CN": "2004年，伊卢利萨特冰湾成为格陵兰岛首个被列入联合国教科文组织《世界遗产名录》的地点。"
     },
     "captions": {
-      "en-ww": "Icelandic horses at sunset",
-      "en-US": "Icelandic horses at sunset",
-      "en-GB": "Icelandic horses at sunset",
-      "en-CA": "Icelandic horses at sunset",
-      "de-DE": "Islandpferde bei Sonnenuntergang",
-      "fr-FR": "Chevaux islandais au coucher du soleil",
+      "en-GB": "Aurora borealis over Ilulissat, Greenland",
+      "de-DE": "Nordlicht über Ilulissat, Grönland",
+      "fr-FR": "Aurore boréale sur Ilulissat, Groenland",
       "it-IT": "",
-      "es-ES": "Caballos islandeses al atardecer",
+      "es-ES": "Aurora boreal sobre Ilulissat, Groenlandia",
       "pt-BR": "",
-      "ja-JP": "夕暮れのアイスランドホース",
+      "ja-JP": "イルリサット上空に広がるオーロラ",
       "zh-CN": "",
-      "en-IN": "Icelandic horses at sunset"
+      "en-IN": "Aurora borealis over Ilulissat, Greenland"
     },
     "copyrightlinks": {
-      "en-ww": "https://www.bing.com/search?q=Icelandic+horses&form=hpcapt&filters=HpDate%3a%2220261213_0800%22",
-      "en-US": "https://www.bing.com/search?q=Icelandic+horses&form=hpcapt&filters=HpDate%3a%2220261213_0800%22",
-      "en-GB": "https://www.bing.com/search?q=Icelandic+horses&form=hpcapt&filters=HpDate%3a%2220261213_0000%22",
-      "en-CA": "https://www.bing.com/search?q=Icelandic+horses&form=hpcapt&filters=HpDate%3a%2220261213_0500%22",
-      "de-DE": "https://www.bing.com/search?q=Islandpferde&form=hpcapt&filters=HpDate%3a%2220261212_2300%22",
-      "fr-FR": "https://www.bing.com/search?q=cheval+islandais&form=hpcapt&filters=HpDate%3a%2220261212_2300%22",
-      "it-IT": "https://www.bing.com/search?q=Cavalli+Islandesi&form=hpcapt",
-      "es-ES": "https://www.bing.com/search?q=caballos+islandeses&form=hpcapt&filters=HpDate%3a%2220261212_2300%22",
-      "pt-BR": "https://www.bing.com/search?q=Cavalos+islandeses&form=hpcapt&mkt=pt-br",
-      "ja-JP": "https://www.bing.com/search?q=%e3%82%a2%e3%82%a4%e3%82%b9%e3%83%a9%e3%83%b3%e3%83%89%e3%83%9b%e3%83%bc%e3%82%b9&form=hpcapt&filters=HpDate%3a%2220261212_1500%22",
-      "zh-CN": "https://www.bing.com/search?q=%e5%86%b0%e5%b2%9b%e9%a9%ac&form=hpcapt&mkt=zh-cn",
-      "en-IN": "https://www.bing.com/search?q=Icelandic+horses&form=hpcapt&filters=HpDate%3a%2220261212_1830%22"
+      "en-GB": "https://www.bing.com/search?q=Ilulissat&form=hpcapt&filters=HpDate%3a%2220261227_0000%22",
+      "de-DE": "https://www.bing.com/search?q=Ilulissat&form=hpcapt&filters=HpDate%3a%2220261226_2300%22",
+      "fr-FR": "https://www.bing.com/search?q=Ilulissat&form=hpcapt&filters=HpDate%3a%2220261226_2300%22",
+      "it-IT": "https://www.bing.com/search?q=Ilulissat&form=hpcapt",
+      "es-ES": "https://www.bing.com/search?q=Ilulissat&form=hpcapt&filters=HpDate%3a%2220261226_2300%22",
+      "pt-BR": "https://www.bing.com/search?q=Ilulissat+na+Groenl%c3%a2ndia+&form=hpcapt&mkt=pt-br",
+      "ja-JP": "https://www.bing.com/search?q=%e3%82%a4%e3%83%ab%e3%83%aa%e3%82%b5%e3%83%83%e3%83%88&form=hpcapt&filters=HpDate%3a%2220261226_1500%22",
+      "zh-CN": "https://www.bing.com/search?q=%e4%bc%8a%e5%8d%a2%e5%88%a9%e8%90%a8%e7%89%b9&form=hpcapt&mkt=zh-cn",
+      "en-IN": "https://www.bing.com/search?q=Ilulissat&form=hpcapt&filters=HpDate%3a%2220261226_1830%22"
     },
     "urlbases": {
-      "en-ww": "/th?id=OHR.FourGait_EN-US3037551528",
-      "en-US": "/th?id=OHR.FourGait_EN-US3037551528",
-      "en-GB": "/th?id=OHR.FourGait_EN-GB6155029168",
-      "en-CA": "/th?id=OHR.FourGait_EN-CA3451376310",
-      "de-DE": "/th?id=OHR.FourGait_DE-DE2565840557",
-      "fr-FR": "/th?id=OHR.FourGait_FR-FR2546458116",
-      "it-IT": "/th?id=OHR.FourGait_IT-IT8088593101",
-      "es-ES": "/th?id=OHR.FourGait_ES-ES8116217034",
-      "pt-BR": "/th?id=OHR.FourGait_PT-BR7127236673",
-      "ja-JP": "/th?id=OHR.FourGait_JA-JP4928603182",
-      "zh-CN": "/th?id=OHR.FourGait_ZH-CN9285391293",
-      "en-IN": "/th?id=OHR.FourGait_EN-IN8318467270"
+      "en-GB": "/th?id=OHR.GreenlandAurora_EN-GB4085300570",
+      "de-DE": "/th?id=OHR.GreenlandAurora_DE-DE0739311576",
+      "fr-FR": "/th?id=OHR.GreenlandAurora_FR-FR9806698129",
+      "it-IT": "/th?id=OHR.GreenlandAurora_IT-IT2165522838",
+      "es-ES": "/th?id=OHR.GreenlandAurora_ES-ES9559442015",
+      "pt-BR": "/th?id=OHR.GreenlandAurora_PT-BR0357343382",
+      "ja-JP": "/th?id=OHR.GreenlandAurora_JA-JP2581286981",
+      "zh-CN": "/th?id=OHR.GreenlandAurora_ZH-CN4310467098",
+      "en-IN": "/th?id=OHR.GreenlandAurora_EN-IN9711236545"
     }
   },
   "Campeche": {
