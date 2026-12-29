@@ -1,3 +1,4 @@
+import os
 import unittest
 
 import bing_gallery_github as gallery
@@ -55,12 +56,11 @@ class GalleryUpdateTests(unittest.TestCase):
         )
         self.assertIn("en-ww", gallery.ENGLISH_MARKETS)
 
-    def test_generated_template_uses_css_background_for_sized_flag(self):
+    def test_generated_template_uses_local_flag_asset(self):
         html = gallery.generate_html([])
-        self.assertIn(
-            "https://binghomepagewallpapers.x10host.com/images/flags/en-ww.png",
-            html,
-        )
+        self.assertIn('src="assets/flags/en-ww.png"', html)
+        self.assertNotIn("binghomepagewallpapers.x10host.com", html)
+        self.assertTrue(os.path.isfile("assets/flags/en-ww.png"))
         self.assertIn("function marketIconHtml(m)", html)
         self.assertIn('class="international-flag" role="img"', html)
         self.assertIn("onerror=\"this.hidden=true;this.nextElementSibling.hidden=false\"", html)
