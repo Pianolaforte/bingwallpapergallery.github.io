@@ -53,7 +53,7 @@ jobs:
           if not any(m.get('code') == 'en-GB' and m.get('name') == 'UK' for m in markets):
               print('ERROR: Existing EN-GB / UK market missing')
               sys.exit(1)
-          if 'http://binghomepagewallpapers.x10host.com/images/flags/en-ww.png' not in html:
+          if 'assets/flags/en-ww.png' not in html or not os.path.isfile('assets/flags/en-ww.png'):
               print('ERROR: EN-WW flag icon missing')
               sys.exit(1)
           total = len(imgs)

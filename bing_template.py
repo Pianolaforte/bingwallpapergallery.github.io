@@ -467,7 +467,7 @@ function buildMarketFlags(markets) {
 }
 function marketIconHtml(m) {
     if (m.code === 'en-ww') {
-        return '<span class="international-flag" role="img" aria-label="' + m.name + '" title="' + m.name + '"><img src="https://binghomepagewallpapers.x10host.com/images/flags/en-ww.png" alt="' + m.name + '" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><svg class="flag-fallback" viewBox="0 0 24 16" aria-hidden="true" hidden><circle cx="12" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="12" cy="8" rx="2.8" ry="6" fill="none" stroke="currentColor" stroke-width="1"/><path d="M6.4 6h11.2M6.4 10h11.2" fill="none" stroke="currentColor" stroke-width="1"/></svg></span>';
+        return '<span class="international-flag" role="img" aria-label="' + m.name + '" title="' + m.name + '"><img src="assets/flags/en-ww.png" alt="' + m.name + '" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><svg class="flag-fallback" viewBox="0 0 24 16" aria-hidden="true" hidden><circle cx="12" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="12" cy="8" rx="2.8" ry="6" fill="none" stroke="currentColor" stroke-width="1"/><path d="M6.4 6h11.2M6.4 10h11.2" fill="none" stroke="currentColor" stroke-width="1"/></svg></span>';
     }
     return '<span class="fi fi-' + m.flag + '" title="' + m.name + '"></span>';
 }
