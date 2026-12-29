@@ -123,7 +123,7 @@ body {
 }
 .stream-title:hover { color: #4caf50; }
 .stream-desc {
-    font-size: 13px; color: #888; line-height: 1.5; margin-top: 4px;
+    font-size: 13px; color: #bbb; line-height: 1.5; margin-top: 4px;
     display: -webkit-box; -webkit-line-clamp: 2;
     -webkit-box-orient: vertical; overflow: hidden;
 }
@@ -328,15 +328,16 @@ body.dark-mode .stream-item { background: #16213e; box-shadow: 0 1px 3px rgba(0,
 body.dark-mode .stream-item:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.5); }
 body.dark-mode .stream-title { color: #e0e0e0; }
 body.dark-mode .stream-title:hover { color: #4caf50; }
-body.dark-mode .stream-desc { color: #aaa; }
-body.dark-mode .stream-copyright { color: #666; }
+body.dark-mode .stream-desc { color: #bbb; }
+body.dark-mode .stream-date { color: #888; }
+body.dark-mode .stream-copyright { color: #777; }
 body.dark-mode .card { background: #16213e; box-shadow: 0 1px 3px rgba(0,0,0,0.3); }
 body.dark-mode .card:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.5); }
 body.dark-mode .card-title { color: #e0e0e0; }
 body.dark-mode .card-title:hover { color: #4caf50; }
-body.dark-mode .card-desc { color: #777; }
-body.dark-mode .card-date { color: #aaa; }
-body.dark-mode .card-copyright { color: #999; }
+body.dark-mode .card-desc { color: #bbb; }
+body.dark-mode .card-date { color: #888; }
+body.dark-mode .card-copyright { color: #777; }
 body.dark-mode .detail-info { background: #16213e; box-shadow: 0 1px 3px rgba(0,0,0,0.3); }
 body.dark-mode .detail-image-wrap { box-shadow: 0 4px 20px rgba(0,0,0,0.4); }
 body.dark-mode .detail-title { color: #e0e0e0; }
@@ -527,7 +528,7 @@ function renderStreamView() {
     var pageItems = imgs.slice(start, start + app.itemsPerPage);
     var h = '';
     pageItems.forEach(function(img) {
-        var dp = img.desc ? '<div class="stream-desc">' + escapeHtml(img.desc.substring(0, 150)) + '</div>' : '';
+        var dp = img.desc ? '<div class="stream-desc">' + escapeHtml(img.desc.substring(0, 120)) + (img.desc.length > 120 ? '&hellip;' : '') + '</div>' : '';
         h += '<div class="stream-item" data-name="' + img.name + '">' +
             '<div class="stream-thumb" onclick="app.navigate(`#/image/' + img.name + '`)"><img src="' + img.thumb + '" alt="' + escapeHtml(img.title) + '" loading="lazy" /></div>' +
             '<div class="stream-info"><div class="stream-date">' + img.dateFormatted + '</div>' +

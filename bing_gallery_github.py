@@ -924,7 +924,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-
 .stream-info { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
 .stream-date { font-size: 12px; color: #999; }
 .stream-title { font-size: 16px; font-weight: 600; color: #1a2744; line-height: 1.4; cursor: pointer; }
-.stream-desc { font-size: 13px; color: #666; line-height: 1.5; }
+.stream-desc { font-size: 13px; color: #bbb; line-height: 1.5; }
 .stream-copyright { font-size: 11px; color: #aaa; }
 .stream-downloads { display: flex; gap: 8px; margin-top: 4px; }
 .stream-markets { font-size: 16px; }
@@ -998,9 +998,12 @@ body.dark-mode .stream-item { background: #16213e; }
 body.dark-mode .stream-title { color: #e0e0e0; }
 body.dark-mode .card { background: #16213e; }
 body.dark-mode .card-title { color: #e0e0e0; }
-body.dark-mode .card-desc { color: #777; }
-body.dark-mode .card-date { color: #aaa; }
-body.dark-mode .card-copyright { color: #999; }
+body.dark-mode .stream-desc { color: #bbb; }
+body.dark-mode .stream-date { color: #888; }
+body.dark-mode .stream-copyright { color: #777; }
+body.dark-mode .card-desc { color: #bbb; }
+body.dark-mode .card-date { color: #888; }
+body.dark-mode .card-copyright { color: #777; }
 body.dark-mode .detail-info { background: #16213e; }
 body.dark-mode .detail-title { color: #e0e0e0; }
 body.dark-mode .desc-text, body.dark-mode .desc-text-zh { color: #ccc; }
@@ -1104,7 +1107,7 @@ function renderStreamView() {
     var pageItems = imgs.slice(start, start + app.itemsPerPage);
     var h = '';
     pageItems.forEach(function(img) {
-        var dp = img.desc ? '<div class="stream-desc">' + escapeHtml(img.desc.substring(0, 150)) + '</div>' : '';
+        var dp = img.desc ? '<div class="stream-desc">' + escapeHtml(img.desc.substring(0, 120)) + (img.desc.length > 120 ? '&hellip;' : '') + '</div>' : '';
         h += '<div class="stream-item" data-name="' + img.name + '"><div class="stream-thumb" onclick="app.navigate(`#/image/' + img.name + '`)"><img src="' + img.thumb + '" alt="' + escapeHtml(img.title) + '" loading="lazy" /></div><div class="stream-info"><div class="stream-date">' + img.dateFormatted + '</div><div class="stream-title" onclick="app.navigate(`#/image/' + img.name + '`)">' + escapeHtml(img.title) + '</div>' + dp + '<div class="stream-copyright">' + escapeHtml(img.copyright) + '</div><div class="stream-downloads"><a href="' + img.uhd + '" class="dl-btn uhd-btn" target="_blank" onclick="event.stopPropagation()">UHD</a><a href="' + img.h1200 + '" class="dl-btn h1200-btn" target="_blank" onclick="event.stopPropagation()">1920x1200</a></div><div class="stream-markets">' + buildMarketFlags(img.markets) + '</div></div></div>';
     });
     c.innerHTML = h;

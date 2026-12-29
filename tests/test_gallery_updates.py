@@ -86,7 +86,21 @@ class GalleryUpdateTests(unittest.TestCase):
         self.assertRegex(html, r"\.card-desc\s*\{\s*font-size: 12px; color: #aaa;")
         self.assertIn(".card-date { font-size: 12px; color: #777;", html)
         self.assertIn("font-size: 11px; color: #888; line-height: 1.3; margin-top: 2px;", html)
+        self.assertIn(".stream-desc {", html)
+        self.assertIn("font-size: 13px; color: #bbb; line-height: 1.5;", html)
+        self.assertIn("body.dark-mode .stream-desc { color: #bbb; }", html)
+        self.assertIn("body.dark-mode .card-desc { color: #bbb; }", html)
         self.assertIn(".card-markets { display: flex; flex-wrap: nowrap;", html)
+
+    def test_stream_and_card_previews_both_truncate_at_120_with_ellipsis(self):
+        html = gallery.generate_html([])
+        for renderer in ("renderStreamView()", "renderCardView()"):
+            start = html.index("function " + renderer)
+            end = html.find("\nfunction ", start + 1)
+            renderer_html = html[start:end if end != -1 else None]
+            self.assertIn("img.desc.substring(0, 120)", renderer_html)
+            self.assertIn("(img.desc.length > 120 ? '&hellip;' : '')", renderer_html)
+            self.assertNotIn("substring(0, 150)", renderer_html)
 
     def test_gallery_view_is_saved_and_restored_after_detail(self):
         html = gallery.generate_html([])
