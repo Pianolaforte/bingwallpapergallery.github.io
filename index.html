@@ -136,17 +136,17 @@ body {
 }
 .card-title:hover { color: #4caf50; }
 .card-desc {
-    font-size: 12px; color: #bbb; line-height: 1.4; margin-top: 4px;
+    font-size: 12px; color: #aaa; line-height: 1.4; margin-top: 4px;
     display: -webkit-box; -webkit-line-clamp: 2;
     -webkit-box-orient: vertical; overflow: hidden;
 }
-.card-date { font-size: 12px; color: #999; margin-top: 6px; }
+.card-date { font-size: 12px; color: #777; margin-top: 6px; }
 .card-copyright {
-    font-size: 11px; color: #aaa; line-height: 1.3; margin-top: 2px;
+    font-size: 11px; color: #888; line-height: 1.3; margin-top: 2px;
     overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
 }
 .card-downloads { display: flex; gap: 8px; margin-top: 8px; }
-.card-markets { font-size: 16px; margin-top: 6px; }
+.card-markets { display: flex; flex-wrap: nowrap; align-items: center; gap: 2px; overflow-x: auto; white-space: nowrap; font-size: 16px; margin-top: 6px; }
 
 /* Detail View */
 .detail-container { max-width: 1200px; margin: 0 auto; padding: 24px 16px; }
@@ -353,8 +353,7 @@ body.dark-mode .page-btn.active { background: #4caf50; color: white; border-colo
 .international-flag [hidden] { display: none !important; }
 .stream-markets .fi, .card-markets .fi { width: 1.4em; height: 1em; margin: 1px 2px; }
 .detail-market-tag .fi { width: 1.4em; height: 1em; margin-right: 4px; }
-.stream-markets .international-flag, .card-markets .international-flag { width: 1.4em; height: 1em; margin: 1px 2px; }
-.detail-market-tag .international-flag { width: 1.4em; height: 1em; margin-right: 4px; }
+.detail-market-tag .international-flag { margin-right: 4px; }
 
 .dl-btn {
     display: inline-flex; align-items: center; padding: 4px 10px;
@@ -402,7 +401,7 @@ body.dark-mode .page-btn.active { background: #4caf50; color: white; border-colo
     <div class="tabs" id="tabsBar"></div>
 </div>
 
-<div class="update-time">Last updated: 2026-12-29 05:33:45 UTC | v5.8.6-github</div>
+<div class="update-time">Last updated: 2026-12-30 04:34:04 UTC | v5.8.6-github</div>
 
 <div class="main view-container" id="streamView">
     <div id="streamList"></div>
@@ -421,10 +420,89 @@ body.dark-mode .page-btn.active { background: #4caf50; color: white; border-colo
 <script>
 var ALL_IMAGES = [
   {
+    "name": "CastleCalascio",
+    "date": "20261230",
+    "dateFormatted": "December 30, 2026",
+    "markets": [
+      {
+        "code": "en-GB",
+        "name": "UK",
+        "flag": "gb"
+      },
+      {
+        "code": "de-DE",
+        "name": "DE",
+        "flag": "de"
+      },
+      {
+        "code": "fr-FR",
+        "name": "FR",
+        "flag": "fr"
+      },
+      {
+        "code": "it-IT",
+        "name": "IT",
+        "flag": "it"
+      },
+      {
+        "code": "es-ES",
+        "name": "ES",
+        "flag": "es"
+      },
+      {
+        "code": "pt-BR",
+        "name": "BR",
+        "flag": "br"
+      },
+      {
+        "code": "ja-JP",
+        "name": "JP",
+        "flag": "jp"
+      },
+      {
+        "code": "zh-CN",
+        "name": "CN",
+        "flag": "cn"
+      },
+      {
+        "code": "en-IN",
+        "name": "IN",
+        "flag": "in"
+      }
+    ],
+    "hasEnglish": true,
+    "title": "A fortress in the sky. Rocca Calascio castle, Abruzzo, Italy",
+    "copyright": "© Robert Harding/Adobe Stock",
+    "copyrightlink": "https://www.bing.com/search?q=Rocca+Calascio+castle%2c+L%27Aquila%2c+Abruzzo&form=hpcapt&filters=HpDate%3a%2220261230_0000%22",
+    "sourceMarket": "en-GB",
+    "desc": "As dusk falls on the Apennine mountains, a medieval hamlet huddles beneath one of Italy's highest fortresses. Both the Rocca Calascio fortress and village were hit hard by a devastating earthquake in 1703 and are now largely abandoned. But hikers and tourists still make the trek to Rocca Calascio, which stands around 4,790 feet above sea level, in the province of L'Aquila. Probably built as a watchtower around 1000 CE, it was fortified in the following centuries as the settlement developed around it. But with no invading forces to fend off, the fortress was likely used instead to guard the routes of shepherds moving sheep between mountain pastures and the plains. After the earthquake, villagers moved further downhill, leaving behind crumbling medieval buildings. The fort and some buildings have been partially stabilized, while others remain in a state of dignified ruin.",
+    "titleZh": "卡拉肖堡，阿布鲁佐大区，意大利",
+    "descZh": "暮色降临亚平宁山脉，一座中世纪小村依偎在意大利海拔最高的堡垒之一脚下。1703年，一场破坏性极强的地震重创了卡拉肖堡和卡拉肖古村，如今两处大多已废弃。不过，徒步者和游客仍会跋涉前来探访这处位于拉奎拉省、海拔约4790英尺的古迹。堡垒最初可能是公元1000年前后建起的一座瞭望塔。此后几个世纪，随着周边聚落发展，塔楼逐步加固为堡垒。不过，既然没有入侵者需要抵御，堡垒更可能是用来守护牧羊人驱赶羊群往返高山牧场与平原的路线。地震后，村民搬到了山坡更低处，留下逐渐坍塌的中世纪建筑。堡垒和部分建筑已得到一定程度的加固，其余虽已残破，却仍显庄重。",
+    "localDesc": "",
+    "localLangName": "",
+    "descLang": "",
+    "quickFact": "Scenes from the 1980s movies \"Ladyhawke\" and \"The Name of the Rose\" were filmed at Rocca Calascio.",
+    "quickFactZh": "米歇尔·菲佛和鲁特格尔·哈尔主演的奇幻电影《鹰狼传奇》的部分场景在卡拉肖堡取景。",
+    "thumb": "https://www.bing.com/th?id=OHR.CastleCalascio_EN-GB5823508267_1920x1080.jpg",
+    "uhd": "https://www.bing.com/th?id=OHR.CastleCalascio_EN-GB5823508267_UHD.jpg",
+    "h1200": "https://www.bing.com/th?id=OHR.CastleCalascio_EN-GB5823508267_1920x1200.jpg",
+    "h1080": "https://www.bing.com/th?id=OHR.CastleCalascio_EN-GB5823508267_1920x1080.jpg"
+  },
+  {
     "name": "BoholHills",
     "date": "20261229",
     "dateFormatted": "December 29, 2026",
     "markets": [
+      {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
+      {
+        "code": "en-US",
+        "name": "US",
+        "flag": "us"
+      },
       {
         "code": "en-GB",
         "name": "UK",
@@ -478,9 +556,9 @@ var ALL_IMAGES = [
     ],
     "hasEnglish": true,
     "title": "A taste of the Chocolate Hills. Chocolate Hills in Bohol, Philippines",
-    "copyright": "© Maciej Rutkowski/Getty Images",
-    "copyrightlink": "https://www.bing.com/search?q=Chocolate+Hills%2c+Bohol%2c+Philippines&form=hpcapt&filters=HpDate%3a%2220261229_0000%22",
-    "sourceMarket": "en-GB",
+    "copyright": "Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)",
+    "copyrightlink": "https://www.bing.com/search?q=Chocolate+Hills%2c+Bohol%2c+Philippines&form=hpcapt&filters=HpDate%3a%2220261229_0800%22",
+    "sourceMarket": "en-US",
     "desc": "Dotted around this lush terrain on the island of Bohol, the Chocolate Hills are among the Philippines' most eye-catching natural wonders. There are hundreds of these strangely uniform, conical hills, some up to 390 feet tall, stretching as far as the eye can see. The grass covering the hills turns a cocoa brown color during the dry season, hence the name, but turns back to green when the rain returns. Tectonic movement is thought to have lifted ancient coral reef limestone from the seabed, which rain and erosion formed into these molehill-shaped mounds over millions of years. You might prefer to believe local folklore instead: the hills are the remnants of boulders thrown by battling giants, or the tears of a giant whose heart was broken.",
     "titleZh": "巧克力山，薄荷岛，菲律宾",
     "descZh": "巧克力山散布在薄荷岛这片郁郁葱葱的土地上，是菲律宾最引人注目的自然奇观之一。数百座形状出奇一致的圆锥形山丘延伸到视野尽头，有些高达390英尺。旱季一到，山丘上的草就变成可可色，这也正是巧克力山名字的由来；等雨水回来，山丘又会恢复青绿。据推测，地壳运动将古珊瑚礁形成的石灰岩从海床抬升，随后，雨水和侵蚀作用历经数百万年，把它们塑造成这些形似鼹鼠土堆的小山丘。你或许更愿意相信当地传说：这些山丘是巨人打斗时互掷的巨石留下的，或是一个伤心的巨人落下的眼泪。",
@@ -489,10 +567,10 @@ var ALL_IMAGES = [
     "descLang": "",
     "quickFact": "",
     "quickFactZh": "1997年7月1日，菲律宾以总统公告将薄荷省的巧克力山及其周边地区划定为自然纪念地。",
-    "thumb": "https://www.bing.com/th?id=OHR.BoholHills_EN-GB4248363253_1920x1080.jpg",
-    "uhd": "https://www.bing.com/th?id=OHR.BoholHills_EN-GB4248363253_UHD.jpg",
-    "h1200": "https://www.bing.com/th?id=OHR.BoholHills_EN-GB4248363253_1920x1200.jpg",
-    "h1080": "https://www.bing.com/th?id=OHR.BoholHills_EN-GB4248363253_1920x1080.jpg"
+    "thumb": "https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_1920x1080.jpg",
+    "uhd": "https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_UHD.jpg",
+    "h1200": "https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_1920x1200.jpg",
+    "h1080": "https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_1920x1080.jpg"
   },
   {
     "name": "GwaliorTemple",
@@ -986,7 +1064,7 @@ var ALL_IMAGES = [
     "copyrightlink": "https://www.bing.com/search?q=the+dome+edinburgh+christmas&form=hpcapt&filters=HpDate%3a%2220261223_0800%22",
     "sourceMarket": "en-US",
     "desc": "Thousands of twinkling lights spiral around the towering columns of Edinburgh’s The Dome, transforming its stately façade into the holiday spectacle seen in today's image. Formerly a bank headquarters, the landmark also features gilded balusters, arched ceilings, and a central dome, its design evoking a classical Greek temple in the middle of the bustling city. Today, the historic building has entered the hospitality world, now home to The Dome, a popular restaurant and bar well known for its elaborate holiday display. Each year, thousands of lights, garlands, and ornaments transform the grand building into one of the Scottish capital's most distinctive festive sights. The decorations are on display this season until January 10.",
-    "titleZh": "穹顶餐厅，爱丁堡，苏格兰",
+    "titleZh": "披上璀璨灯饰",
     "descZh": "成千上万盏闪烁的彩灯盘绕在爱丁堡穹顶餐厅高耸的立柱上，将其庄严的外立面装点成今天图片中所见的节日奇观。这座地标建筑曾是银行总部，还拥有镀金栏杆、拱形天花板和中央穹顶，其设计让人联想到繁忙都市中的一座古希腊神庙。如今，这座历史建筑已转型为餐饮场所，成为以精美节日布置闻名的人气餐厅和酒吧“穹顶”。每年，成千上万盏彩灯、花环和装饰品都会将这座宏伟建筑变成苏格兰首府最独具特色的节日景点之一。本季的装饰将展出至1月10日。",
     "localDesc": "",
     "localLangName": "",
@@ -1566,54 +1644,9 @@ var ALL_IMAGES = [
         "flag": "us"
       },
       {
-        "code": "en-GB",
-        "name": "UK",
-        "flag": "gb"
-      },
-      {
         "code": "en-CA",
         "name": "CA",
         "flag": "ca"
-      },
-      {
-        "code": "de-DE",
-        "name": "DE",
-        "flag": "de"
-      },
-      {
-        "code": "fr-FR",
-        "name": "FR",
-        "flag": "fr"
-      },
-      {
-        "code": "it-IT",
-        "name": "IT",
-        "flag": "it"
-      },
-      {
-        "code": "es-ES",
-        "name": "ES",
-        "flag": "es"
-      },
-      {
-        "code": "pt-BR",
-        "name": "BR",
-        "flag": "br"
-      },
-      {
-        "code": "ja-JP",
-        "name": "JP",
-        "flag": "jp"
-      },
-      {
-        "code": "zh-CN",
-        "name": "CN",
-        "flag": "cn"
-      },
-      {
-        "code": "en-IN",
-        "name": "IN",
-        "flag": "in"
       }
     ],
     "hasEnglish": true,
