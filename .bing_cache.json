@@ -1,4 +1,158 @@
 {
+  "LondonNYE": {
+    "name": "LondonNYE",
+    "urlbase": "/th?id=OHR.LondonNYE_EN-US8154555850",
+    "date": "20261231",
+    "dateFormatted": "December 31, 2026",
+    "markets": [
+      {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
+      {
+        "code": "en-US",
+        "name": "US",
+        "flag": "us"
+      },
+      {
+        "code": "en-GB",
+        "name": "UK",
+        "flag": "gb"
+      },
+      {
+        "code": "en-CA",
+        "name": "CA",
+        "flag": "ca"
+      },
+      {
+        "code": "de-DE",
+        "name": "DE",
+        "flag": "de"
+      },
+      {
+        "code": "fr-FR",
+        "name": "FR",
+        "flag": "fr"
+      },
+      {
+        "code": "es-ES",
+        "name": "ES",
+        "flag": "es"
+      },
+      {
+        "code": "pt-BR",
+        "name": "BR",
+        "flag": "br"
+      },
+      {
+        "code": "ja-JP",
+        "name": "JP",
+        "flag": "jp"
+      },
+      {
+        "code": "zh-CN",
+        "name": "CN",
+        "flag": "cn"
+      },
+      {
+        "code": "en-IN",
+        "name": "IN",
+        "flag": "in"
+      }
+    ],
+    "titles": {
+      "en-ww": "Goodbye 2026! New Year's Eve",
+      "en-US": "Goodbye 2026! New Year's Eve",
+      "en-GB": "Goodbye 2026! New Year's Eve",
+      "en-CA": "Goodbye 2026! New Year's Eve",
+      "de-DE": "Lebe wohl 2026! Silvester",
+      "fr-FR": "Au revoir 2026, bon réveillon ! Réveillon du nouvel an",
+      "es-ES": "¡Adiós, 2026! Nochevieja",
+      "pt-BR": "Tchau, 2026!",
+      "ja-JP": "2026年、ありがとう！ 大晦日",
+      "zh-CN": "跨年夜午夜的大本钟，伦敦，英格兰",
+      "en-IN": "Goodbye 2026! New Year's Eve"
+    },
+    "copyrights": {
+      "en-ww": "Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)",
+      "en-US": "Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)",
+      "en-GB": "Big Ben at midnight on New Year's Eve, London (© oversnap/Getty Images)",
+      "en-CA": "Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)",
+      "de-DE": "Big Ben um Mitternacht zu Silvester, London, England (© oversnap/Getty Images)",
+      "fr-FR": "Big Ben le soir du réveillon, Londres, Angleterre (© oversnap/Getty Images)",
+      "es-ES": "El \"Big Ben\" a medianoche en Nochevieja, Londres, Inglaterra (© oversnap/Getty Images)",
+      "pt-BR": "Big Ben à meia-noite na véspera de Ano-Novo, Londres, Inglaterra (© oversnap/Getty Images)",
+      "ja-JP": "大晦日の深夜0時を迎えたビッグ・ベン、ロンドン、イングランド (© oversnap/Getty Images)",
+      "zh-CN": "跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)",
+      "en-IN": "Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)"
+    },
+    "descs": {
+      "en-ww": "As midnight strikes and the year ends, the chimes of Big Ben form an iconic part of London's celebrations, launching a huge firework display that lights up the city's skyline. The famous clock tower near the Houses of Parliament has sounded out the hour for Londoners since 1863, but its New Year's Eve chimes have been broadcast more widely since 1923, inviting the rest of the world to join the countdown as the minute hand ticks toward 12 o'clock. Whether you're bidding the old year farewell with fireworks, a rendition of Auld Lang Syne, watching the Times Square Ball Drop, or joining countless other New Year traditions worldwide, we wish you a great one. See you next year!",
+      "en-US": "As midnight strikes and the year ends, the chimes of Big Ben form an iconic part of London's celebrations, launching a huge firework display that lights up the city's skyline. The famous clock tower near the Houses of Parliament has sounded out the hour for Londoners since 1863, but its New Year's Eve chimes have been broadcast more widely since 1923, inviting the rest of the world to join the countdown as the minute hand ticks toward 12 o'clock. Whether you're bidding the old year farewell with fireworks, a rendition of Auld Lang Syne, watching the Times Square Ball Drop, or joining countless other New Year traditions worldwide, we wish you a great one. See you next year!",
+      "en-GB": "As midnight approaches and the year draws to a close, the chimes of Big Ben form an iconic part of London's New Year's Eve celebrations, alongside a spectacular fireworks display that lights up the city's skyline. The famous Elizabeth Tower, beside the Houses of Parliament, has become one of London's most recognisable landmarks. Its Great Clock began keeping time in 1859, with Big Ben's famous strikes returning to full service in 1863. The chimes were first broadcast across the UK on New Year's Eve in 1923, inviting the nation to join the countdown as the minute hand ticks towards midnight. Whether you're bidding the old year farewell with fireworks, singing Auld Lang Syne or joining one of the countless other New Year traditions around the world, we wish you a great one. See you next year!",
+      "en-CA": "As midnight strikes and the year ends, the chimes of Big Ben form an iconic part of London's celebrations, launching a huge firework display that lights up the city's skyline. The famous clock tower near the Houses of Parliament has sounded out the hour for Londoners since 1863, but its New Year's Eve chimes have been broadcast more widely since 1923, inviting the rest of the world to join the countdown as the minute hand ticks toward 12 o'clock. Whether you're bidding the old year farewell with fireworks, a rendition of Auld Lang Syne, watching the Times Square Ball Drop or joining countless other New Year traditions worldwide, we wish you a great one. See you next year!",
+      "de-DE": "Wenn das Jahr um Mitternacht zu Ende geht, sind die Glockenschläge des Big Ben ein fester Bestandteil der Londoner Feierlichkeiten und läuten ein riesiges Feuerwerk ein, das die Skyline und den Himmel über der Stadt in allen Farben erstrahlen lässt. Der berühmte Uhrturm beim Parlamentsgebäude schlägt den Londonern schon seit 1863 die Stunde, doch seit 1923 wird sein Silvesterglockenspiel weltweit übertragen und lädt den Rest der Welt dazu ein, gemeinsam die letzten Sekunden bis Mitternacht hinunterzuzählen. Wo und wie auch immer Sie das alte Jahr verabschieden – wir wünschen Ihnen einen guten Rutsch ins Neue Jahr!",
+      "fr-FR": "À minuit, alors que l'année touche à sa fin, les carillons de Big Ben constituent un élément incontournable des célébrations londoniennes, marquant le début d'un immense feu d'artifice qui illumine la ville. La célèbre tour de l'horloge située près du Parlement et du palais de Westminster, sonne depuis 1863, mais ses carillons du réveillon du Nouvel An sont diffusés à plus grande échelle depuis 1923.",
+      "es-ES": "Cuando suena la medianoche y termina el año, las campanadas del Big Ben son una parte emblemática de las celebraciones de Londres y dan paso a un enorme espectáculo de fuegos artificiales que ilumina el horizonte de la ciudad. La célebre torre del reloj, junto a las Casas del Parlamento, marca las horas para los londinenses desde 1863, pero sus campanadas de Nochevieja se retransmiten ampliamente desde 1923, e invitan al resto del mundo a unirse a la cuenta atrás mientras el minutero se acerca a las 12.",
+      "ja-JP": "2026年、ありがとう！ 大晦日の深夜0時を迎えたビッグ・ベン、ロンドン、イングランド. 大晦日のロンドンでは、深夜0時を告げるビッグ・ベンの鐘の音とともに、華やかな花火が夜空を彩ります。国会議事堂のそばに立つ時計塔では、19世紀から時を告げる鐘が鳴り響き、1923年からは大晦日の鐘の音がラジオを通じて広く届けられるようになりました。世界各地でも、花火や歌など、さまざまな方法で新年を迎えます。皆さん、よいお年をお迎えください。また来年！",
+      "en-IN": "As midnight strikes and the year ends, the chimes of Big Ben form an iconic part of London's celebrations, launching a huge firework display that lights up the city's skyline. The famous clock tower near the Houses of Parliament has sounded out the hour for Londoners since 1863, but its New Year's Eve chimes have been broadcast more widely since 1923, inviting the rest of the world to join the countdown as the minute hand ticks toward 12 o'clock. Whether you're bidding the old year farewell with fireworks, celebrating with family and friends, heading out to a New Year's Eve party or joining in one of the many traditions that welcome the new year, we wish you a fantastic one. See you next year!",
+      "pt-BR": "Quando chega a meia-noite e o ano termina, as badaladas do Big Ben se tornam uma das marcas mais emblemáticas das comemorações de Londres, dando início a um grande show de fogos de artifício que ilumina o horizonte da cidade. A famosa torre do relógio, próxima ao Parlamento britânico, marca as horas para os londrinos desde 1863, mas suas badaladas na véspera de Ano-Novo passaram a ser transmitidas para um público mais amplo a partir de 1923, convidando o resto do mundo a participar da contagem regressiva enquanto o ponteiro dos minutos se aproxima da meia-noite.",
+      "zh-CN": "午夜钟声响起，旧的一年落下帷幕。大本钟的钟声是伦敦庆祝活动的一大标志，也拉开了盛大烟花表演的序幕，焰火随即点亮城市天际线。自1863年以来，英国国会大厦附近这座著名的钟楼一直为伦敦市民报时；而从1923年起，跨年夜的钟声通过广播传得更远，邀请世界各地的人们在分针走向12点时一同倒数。无论你以焰火告别旧年，唱起《友谊地久天长》，观看时报广场水晶球降落仪式，还是参与世界各地数不尽的其他跨年传统，我们都祝你新年快乐。明年见！"
+    },
+    "quickFacts": {
+      "en-ww": "Although widely known as Big Ben, the clock tower is officially called the Elizabeth Tower. Big Ben is the name given to the great bell inside it.",
+      "en-US": "Although widely known as Big Ben, the clock tower is officially called the Elizabeth Tower. Big Ben is the name given to the great bell inside it.",
+      "en-GB": "Although widely known as Big Ben, the clock tower is officially called the Elizabeth Tower. Big Ben is the name given to the great bell inside it.",
+      "en-CA": "Although widely known as Big Ben, the clock tower is officially called the Elizabeth Tower. Big Ben is the name given to the great bell inside it.",
+      "de-DE": "Obwohl er allgemein als Big Ben bekannt ist, heißt der Uhrturm offiziell „Elizabeth Tower“. Big Ben ist eigentlich der Name der großen Glocke, die sich darin befindet.",
+      "fr-FR": "Communément appelée « Big Ben », la tour de l'horloge se nomme Elizabeth Tower. « Big Ben » est la cloche qui s'y trouve.",
+      "es-ES": "Aunque se le conoce popularmente como Big Ben, la torre del reloj se llama oficialmente Torre Elizabeth. Big Ben es el nombre que recibe la gran campana que alberga.",
+      "pt-BR": "Embora seja amplamente conhecida como Big Ben, a torre do relógio se chama oficialmente Elizabeth Tower. Big Ben é o nome dado ao grande sino que fica em seu interior.",
+      "ja-JP": "時計塔として知られる「ビッグ・ベン」ですが、塔の正式名称は「エリザベス・タワー」です。ビッグ・ベンとは、塔の中にある大きな鐘の愛称です。",
+      "zh-CN": "在大本钟所在钟楼的大钟钟摆上加放一枚英国货币十进制改革前的便士，时钟每天就会多走0.4秒。",
+      "en-IN": "Although widely known as Big Ben, the clock tower is officially called the Elizabeth Tower. Big Ben is the name given to the great bell inside it."
+    },
+    "captions": {
+      "en-ww": "New Year's Eve",
+      "en-US": "New Year's Eve",
+      "en-GB": "New Year's Eve",
+      "en-CA": "New Year's Eve",
+      "de-DE": "Silvester",
+      "fr-FR": "Réveillon du nouvel an",
+      "es-ES": "Nochevieja",
+      "pt-BR": "",
+      "ja-JP": "大晦日",
+      "zh-CN": "",
+      "en-IN": "New Year's Eve"
+    },
+    "copyrightlinks": {
+      "en-ww": "https://www.bing.com/search?q=New+Year%27s+Eve&form=hpcapt&filters=HpDate%3a%2220261231_0800%22",
+      "en-US": "https://www.bing.com/search?q=New+Year%27s+Eve&form=hpcapt&filters=HpDate%3a%2220261231_0800%22",
+      "en-GB": "https://www.bing.com/search?q=New+Year%27s+Eve&form=hpcapt&filters=HpDate%3a%2220261231_0000%22",
+      "en-CA": "https://www.bing.com/search?q=New+Year%27s+Eve&form=hpcapt&filters=HpDate%3a%2220261231_0500%22",
+      "de-DE": "https://www.bing.com/search?q=Silvester&form=hpcapt&filters=HpDate%3a%2220261230_2300%22",
+      "fr-FR": "https://www.bing.com/search?q=R%c3%a9veillon+Saint-Sylvestre&form=hpcapt&filters=HpDate%3a%2220261230_2300%22",
+      "es-ES": "https://www.bing.com/search?q=Nochevieja&form=hpcapt&filters=HpDate%3a%2220261230_2300%22",
+      "pt-BR": "https://www.bing.com/search?q=V%c3%a9spera+de+ano-novo&form=hpcapt&mkt=pt-br",
+      "ja-JP": "https://www.bing.com/search?q=%e5%a4%a7%e6%99%a6%e6%97%a5&form=hpcapt&filters=HpDate%3a%2220261230_1500%22",
+      "zh-CN": "https://www.bing.com/search?q=%e8%b7%a8%e5%b9%b4%e5%a4%9c&form=hpcapt&mkt=zh-cn",
+      "en-IN": "https://www.bing.com/search?q=New+Year%27s+Eve&form=hpcapt&filters=HpDate%3a%2220261230_1830%22"
+    },
+    "urlbases": {
+      "en-ww": "/th?id=OHR.LondonNYE_EN-US8154555850",
+      "en-US": "/th?id=OHR.LondonNYE_EN-US8154555850",
+      "en-GB": "/th?id=OHR.LondonNYE_EN-GB4428693194",
+      "en-CA": "/th?id=OHR.LondonNYE_EN-CA2253844049",
+      "de-DE": "/th?id=OHR.LondonNYE_DE-DE7304061780",
+      "fr-FR": "/th?id=OHR.LondonNYE_FR-FR8145249590",
+      "es-ES": "/th?id=OHR.LondonNYE_ES-ES6909295031",
+      "pt-BR": "/th?id=OHR.LondonNYE_PT-BR2636715556",
+      "ja-JP": "/th?id=OHR.LondonNYE_JA-JP4365105791",
+      "zh-CN": "/th?id=OHR.LondonNYE_ZH-CN5407461757",
+      "en-IN": "/th?id=OHR.LondonNYE_EN-IN2867585790"
+    }
+  },
   "CastleCalascio": {
     "name": "CastleCalascio",
     "urlbase": "/th?id=OHR.CastleCalascio_EN-US8069987053",
@@ -863,7 +1017,7 @@
       "es-ES": "¡Felices fiestas! Navidad",
       "pt-BR": "Boas festas!",
       "ja-JP": "メリークリスマス！ クリスマス",
-      "zh-CN": "冬日里的驯鹿，拉普兰大区，芬兰",
+      "zh-CN": "节日快乐！",
       "en-IN": "Walking in a reindeer wonderland. Christmas Day"
     },
     "copyrights": {
@@ -1874,14 +2028,82 @@
         "flag": "us"
       },
       {
-        "code": "en-GB",
-        "name": "UK",
-        "flag": "gb"
-      },
-      {
         "code": "en-CA",
         "name": "CA",
         "flag": "ca"
+      }
+    ],
+    "titles": {
+      "en-ww": "The glow of inspiration. Porto Venere, La Spezia, Italy",
+      "en-US": "The glow of inspiration. Porto Venere, La Spezia, Italy",
+      "en-CA": "The glow of inspiration. Porto Venere, La Spezia, Italy",
+      "en-GB": "The glow of inspiration. Porto Venere, La Spezia, Italy",
+      "de-DE": "Glänzende Inspiration. Porto Venere, La Spezia, Italien",
+      "fr-FR": "Lueur d'inspiration. Porto Venere, La Spezia, Italie",
+      "it-IT": "Un mare di luci",
+      "es-ES": "El brillo de la inspiración. Porto Venere, La Spezia, Italia",
+      "pt-BR": "O brilho que inspira",
+      "ja-JP": "詩人を魅了した港町. ポルトヴェーネレ、ラ・スペツィア、イタリア",
+      "zh-CN": "灵感闪耀的光芒",
+      "en-IN": "The glow of inspiration. Porto Venere, La Spezia, Italy"
+    },
+    "copyrights": {
+      "en-ww": "Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)",
+      "en-US": "Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)",
+      "en-CA": "Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)",
+      "en-GB": "Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)",
+      "de-DE": "Porto Venere, La Spezia, Italien (© Sean Pavone/Getty Images)",
+      "fr-FR": "Porto Venere, La Spezia, Italie (© Sean Pavone/Getty Images)",
+      "it-IT": "Porto Venere, La Spezia, Italia (© Sean Pavone/Getty Images)",
+      "es-ES": "Porto Venere, La Spezia, Italia (© Sean Pavone/Getty Images)",
+      "pt-BR": "Porto Venere, La Spezia, Itália (© Sean Pavone/Getty Images)",
+      "ja-JP": "ポルトヴェーネレ、ラ・スペツィア、イタリア (© Sean Pavone/Getty Images)",
+      "zh-CN": "韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)",
+      "en-IN": "Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)"
+    },
+    "descs": {
+      "en-ww": "Nestled along the coast in northwestern Italy, the colorful waterfront buildings of Porto Venere shine with festive lights in today's image. The Church of San Pietro overlooks the Ligurian Sea while the historic Doria Castle stands watch over the village, as its reflection shimmers across the harbor among rows of moored boats. Porto Venere sits at the edge of the Gulf of Poets, named for the writers and artists long inspired by this picturesque stretch of coastline. For centuries, the seaside village has drawn much of its character from the Mediterranean, blending its natural beauty and coastal culture. In December, the holiday season adds a little extra sparkle to the coast.",
+      "en-US": "Nestled along the coast in northwestern Italy, the colorful waterfront buildings of Porto Venere shine with festive lights in today's image. The Church of San Pietro overlooks the Ligurian Sea while the historic Doria Castle stands watch over the village, as its reflection shimmers across the harbor among rows of moored boats. Porto Venere sits at the edge of the Gulf of Poets, named for the writers and artists long inspired by this picturesque stretch of coastline. For centuries, the seaside village has drawn much of its character from the Mediterranean, blending its natural beauty and coastal culture. In December, the holiday season adds a little extra sparkle to the coast.",
+      "en-CA": "Nestled along the coast of northwestern Italy, the colourful waterfront buildings of Porto Venere shine with festive lights in today's image. The Church of San Pietro overlooks the Ligurian Sea while the historic Doria Castle stands watch over the village, its reflection shimmering across the harbour among rows of moored boats. Porto Venere sits at the edge of the Gulf of Poets, named for the writers and artists long inspired by this picturesque stretch of coastline. For centuries, the seaside village has drawn much of its character from the Mediterranean, blending natural beauty with coastal culture. In December, the holiday season adds a little extra sparkle to the shore.",
+      "en-GB": "Nestled along the coast in north-west Italy, the colourful waterfront buildings of Porto Venere glow with festive lights in today's image. The Church of San Pietro overlooks the Ligurian Sea, while historic Doria Castle stands watch over the village. Its reflection shimmers across the harbour, among rows of moored boats. Porto Venere sits at the edge of the Gulf of Poets, named after the writers and artists who have long drawn inspiration from this picturesque stretch of coastline. For centuries, the seaside village has been shaped by its Mediterranean setting, blending natural beauty with coastal culture. In December, the festive season adds a little extra sparkle to the coast.",
+      "de-DE": "An der Nordwestküste Italiens erstrahlen die farbenfrohen Häuser von Porto Venere auf dem heutigen Bild im festlichen Lichterglanz. Die Kirche San Pietro blickt hinaus auf das Ligurische Meer, das mittelalterliche Castello Doria thront über dem Dorf und die Lichter der Stadt spiegeln sich im Hafen zwischen den kleinen Booten wider. Porto Venere liegt am „Golf der Dichter“, benannt nach den Schriftstellern und Künstlern, die sich immer wieder von diesem malerischen Küstenabschnitt inspirieren ließen. Das Mittelmeer bestimmt seit Jahrhunderten das Leben im Küstendorf, in dem Natur und maritime Kultur eng verbunden sind. Im Dezember verleiht die Adventszeit der Küste einen besonders funkelnden Glanz.",
+      "fr-FR": "Les bâtiments colorés du front de mer de Porto Venere resplendissent de lumières festives sur la photo du jour. Au nord-ouest de l’Italie, ce petit village de pêcheurs qui jouxte les fameuses Cinq Terres, a su garder toute son authenticité. L’église San Pietro surplombe la mer tandis que l’historique château Doria veille sur le village.",
+      "es-ES": "Acurrucados a lo largo de la costa del noroeste de Italia, los coloridos edificios del paseo marítimo de Porto Venere brillan con luces festivas en la imagen de hoy. La iglesia de San Pedro domina el mar de Liguria, mientras que el histórico castillo Doria vigila el pueblo y su reflejo centellea en el puerto entre hileras de barcos amarrados. Porto Venere se sitúa al borde del golfo de los Poetas, llamado así por los escritores y artistas que durante mucho tiempo se han inspirado en este pintoresco tramo de costa. Durante siglos, esta localidad marinera ha tomado buena parte de su carácter del Mediterráneo, que fusiona belleza natural y cultura costera. En diciembre, la temporada navideña añade un destello extra a la costa.",
+      "ja-JP": "イタリア北西部の海岸沿いにあるポルトヴェーネレは、色とりどりの建物が並ぶ港町です。リグリア海を見下ろすサン・ピエトロ教会や、町を見守るようにそびえるドーリア城が印象的です。港には船が並び、建物の明かりが水面に映り込んでいます。この町がある「詩人の湾」は、美しい海岸に心ひかれた詩人や芸術家たちにちなんで名付けられました。地中海とともに歩んできた町は、12月になるとクリスマスの明かりに彩られ、ひときわ華やかな雰囲気に包まれます。",
+      "en-IN": "Nestled along the coast in north-west Italy, the colourful waterfront buildings of Porto Venere shine with festive lights in today's image. The Church of San Pietro overlooks the Ligurian Sea while the historic Doria Castle stands watch over the village, as its reflection shimmers across the harbour among rows of moored boats. Porto Venere sits at the edge of the Gulf of Poets, named for the writers and artists long inspired by this picturesque stretch of coastline. For centuries, the seaside village has drawn much of its character from the Mediterranean, blending its natural beauty and coastal culture. In December, the festive season adds a little extra sparkle to the coast.",
+      "it-IT": "Incastonato lungo la costa ligure, il borgo di Porto Venere risplende a festa nell'immagine di oggi. Mentre la Chiesa di San Pietro domina il mare, lo storico Castello Doria veglia sul villaggio, che si specchia luminoso tra le barche. Porto Venere sorge sulla sponda ovest del Golfo dei Poeti, che deve il suo nome ai tanti scrittori del passato ispirati dal suo suggestivo paesaggio. Da secoli, questo borgo marinaro mantiene inalterato il suo carattere mediterraneo, tra bellezze naturali e ricchezza culturale. E quando arriva dicembre, le feste lo illuminano con un tocco di magia.",
+      "pt-BR": "Situada na costa do noroeste da Itália, Porto Venere aparece na imagem de hoje com seus prédios coloridos à beira-mar iluminados por luzes festivas. A Igreja de San Pietro se ergue sobre o Mar da Ligúria, enquanto o histórico Castelo Doria parece vigiar a vila; seu reflexo cintila nas águas do porto entre fileiras de barcos ancorados. Porto Venere fica na extremidade do Golfo dos Poetas, assim chamado em homenagem aos escritores e artistas que, ao longo do tempo, encontraram inspiração nesse trecho pitoresco da costa. Há séculos, a vila litorânea molda grande parte de sua identidade a partir do Mediterrâneo, unindo beleza natural e cultura costeira. Em dezembro, a temporada de festas de fim de ano acrescenta um brilho ainda mais especial à costa.",
+      "zh-CN": "今天的图片中，坐落于意大利西北部海岸的韦内雷港，一排排色彩缤纷的滨水建筑在节日灯光下熠熠生辉。圣彼得教堂俯瞰利古里亚海，历史悠久的多里亚城堡则守望着村镇；停泊成排船只的港湾中，村镇的倒影随波闪烁。韦内雷港位于诗人湾边缘，这片海湾因长久以来从这段如画海岸线汲取灵感的作家和艺术家而得名。几个世纪以来，这座海滨村镇的风貌深受地中海影响，融自然之美与海岸文化于一体。到了12月，节日季又为这片海岸增添了几分光彩。"
+    },
+    "quickFacts": {
+      "zh-CN": "韦内雷港与附近的五渔村同属一处联合国教科文组织世界遗产文化景观，于1997年列入《世界遗产名录》。"
+    },
+    "captions": {
+      "en-ww": "Porto Venere, La Spezia, Italy",
+      "en-US": "Porto Venere, La Spezia, Italy",
+      "en-CA": "Porto Venere, La Spezia, Italy"
+    },
+    "copyrightlinks": {
+      "en-ww": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italy&form=hpcapt&filters=HpDate%3a%2220261218_0800%22",
+      "en-US": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italy&form=hpcapt&filters=HpDate%3a%2220261218_0800%22",
+      "en-CA": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italy&form=hpcapt&filters=HpDate%3a%2220261218_0500%22"
+    },
+    "urlbases": {
+      "en-ww": "/th?id=OHR.PortoVenere_EN-US4168711770",
+      "en-US": "/th?id=OHR.PortoVenere_EN-US4168711770",
+      "en-CA": "/th?id=OHR.PortoVenere_EN-CA4367846440"
+    }
+  },
+  "TreeLions": {
+    "name": "TreeLions",
+    "urlbase": "/th?id=OHR.TreeLions_EN-GB1743366444",
+    "date": "20270101",
+    "dateFormatted": "January 01, 2027",
+    "markets": [
+      {
+        "code": "en-GB",
+        "name": "UK",
+        "flag": "gb"
       },
       {
         "code": "de-DE",
@@ -1925,304 +2147,82 @@
       }
     ],
     "titles": {
-      "en-ww": "The glow of inspiration. Porto Venere, La Spezia, Italy",
-      "en-US": "The glow of inspiration. Porto Venere, La Spezia, Italy",
-      "en-GB": "The glow of inspiration. Porto Venere, La Spezia, Italy",
-      "en-CA": "The glow of inspiration. Porto Venere, La Spezia, Italy",
-      "de-DE": "Glänzende Inspiration. Porto Venere, La Spezia, Italien",
-      "fr-FR": "Lueur d'inspiration. Porto Venere, La Spezia, Italie",
-      "it-IT": "Un mare di luci",
-      "es-ES": "El brillo de la inspiración. Porto Venere, La Spezia, Italia",
-      "pt-BR": "O brilho que inspira",
-      "ja-JP": "詩人を魅了した港町. ポルトヴェーネレ、ラ・スペツィア、イタリア",
-      "zh-CN": "灵感闪耀的光芒",
-      "en-IN": "The glow of inspiration. Porto Venere, La Spezia, Italy"
+      "en-GB": "New Year naps. Happy New Year!",
+      "de-DE": "Ein ruhiger Start. Frohes Neues Jahr!",
+      "fr-FR": "Sieste bien méritée. Bonne année 2027 !",
+      "it-IT": "Pisolino di Capodanno",
+      "es-ES": "Siestas de Año Nuevo. ¡Feliz Año Nuevo!",
+      "pt-BR": "Sestas de Ano Novo",
+      "ja-JP": "新年はのんびりスタート. あけましておめでとうございます！",
+      "zh-CN": "在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚",
+      "en-IN": "New Year naps. Happy New Year!",
+      "en-ww": "New Year naps. Lions resting in a tree, Serengeti National Park, Tanzania",
+      "en-US": "New Year naps. Lions resting in a tree, Serengeti National Park, Tanzania",
+      "en-CA": "New Year naps. Lions resting in a tree, Serengeti National Park, Tanzania"
     },
     "copyrights": {
-      "en-ww": "Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)",
-      "en-US": "Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)",
-      "en-GB": "Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)",
-      "en-CA": "Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)",
-      "de-DE": "Porto Venere, La Spezia, Italien (© Sean Pavone/Getty Images)",
-      "fr-FR": "Porto Venere, La Spezia, Italie (© Sean Pavone/Getty Images)",
-      "it-IT": "Porto Venere, La Spezia, Italia (© Sean Pavone/Getty Images)",
-      "es-ES": "Porto Venere, La Spezia, Italia (© Sean Pavone/Getty Images)",
-      "pt-BR": "Porto Venere, La Spezia, Itália (© Sean Pavone/Getty Images)",
-      "ja-JP": "ポルトヴェーネレ、ラ・スペツィア、イタリア (© Sean Pavone/Getty Images)",
-      "zh-CN": "韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)",
-      "en-IN": "Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)"
+      "en-GB": "Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)",
+      "de-DE": "Löwen beim Ausruhen auf einem Baum, Serengeti-Nationalpark, Tansania (© Photoservice/Getty Images Plus)",
+      "fr-FR": "Lions au repos, parc national de Serengeti, Tanzanie (© Photoservice/Getty Images Plus)",
+      "it-IT": "Leoni che riposano su un albero, Parco Nazionale del Serengeti, Tanzania (© Photoservice/Getty Images Plus)",
+      "es-ES": "Leones descansando en un árbol, parque nacional del Serengueti, Tanzania (© Photoservice/Getty Images Plus)",
+      "pt-BR": "Leões descansando em uma árvore, Parque Nacional do Serengeti, Tanzânia (© Photoservice/Getty Images Plus)",
+      "ja-JP": "木の上で休むライオンたち、セレンゲティ国立公園、タンザニア (© Photoservice/Getty Images Plus)",
+      "zh-CN": "在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)",
+      "en-IN": "Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)",
+      "en-ww": "© Photoservice/Getty Images Plus",
+      "en-US": "© Photoservice/Getty Images Plus",
+      "en-CA": "© Photoservice/Getty Images Plus"
     },
     "descs": {
-      "en-ww": "Nestled along the coast in northwestern Italy, the colorful waterfront buildings of Porto Venere shine with festive lights in today's image. The Church of San Pietro overlooks the Ligurian Sea while the historic Doria Castle stands watch over the village, as its reflection shimmers across the harbor among rows of moored boats. Porto Venere sits at the edge of the Gulf of Poets, named for the writers and artists long inspired by this picturesque stretch of coastline. For centuries, the seaside village has drawn much of its character from the Mediterranean, blending its natural beauty and coastal culture. In December, the holiday season adds a little extra sparkle to the coast.",
-      "en-US": "Nestled along the coast in northwestern Italy, the colorful waterfront buildings of Porto Venere shine with festive lights in today's image. The Church of San Pietro overlooks the Ligurian Sea while the historic Doria Castle stands watch over the village, as its reflection shimmers across the harbor among rows of moored boats. Porto Venere sits at the edge of the Gulf of Poets, named for the writers and artists long inspired by this picturesque stretch of coastline. For centuries, the seaside village has drawn much of its character from the Mediterranean, blending its natural beauty and coastal culture. In December, the holiday season adds a little extra sparkle to the coast.",
-      "en-GB": "Nestled along the coast in north-west Italy, the colourful waterfront buildings of Porto Venere glow with festive lights in today's image. The Church of San Pietro overlooks the Ligurian Sea, while historic Doria Castle stands watch over the village. Its reflection shimmers across the harbour, among rows of moored boats. Porto Venere sits at the edge of the Gulf of Poets, named after the writers and artists who have long drawn inspiration from this picturesque stretch of coastline. For centuries, the seaside village has been shaped by its Mediterranean setting, blending natural beauty with coastal culture. In December, the festive season adds a little extra sparkle to the coast.",
-      "en-CA": "Nestled along the coast of northwestern Italy, the colourful waterfront buildings of Porto Venere shine with festive lights in today's image. The Church of San Pietro overlooks the Ligurian Sea while the historic Doria Castle stands watch over the village, its reflection shimmering across the harbour among rows of moored boats. Porto Venere sits at the edge of the Gulf of Poets, named for the writers and artists long inspired by this picturesque stretch of coastline. For centuries, the seaside village has drawn much of its character from the Mediterranean, blending natural beauty with coastal culture. In December, the holiday season adds a little extra sparkle to the shore.",
-      "de-DE": "An der Nordwestküste Italiens erstrahlen die farbenfrohen Häuser von Porto Venere auf dem heutigen Bild im festlichen Lichterglanz. Die Kirche San Pietro blickt hinaus auf das Ligurische Meer, das mittelalterliche Castello Doria thront über dem Dorf und die Lichter der Stadt spiegeln sich im Hafen zwischen den kleinen Booten wider. Porto Venere liegt am „Golf der Dichter“, benannt nach den Schriftstellern und Künstlern, die sich immer wieder von diesem malerischen Küstenabschnitt inspirieren ließen. Das Mittelmeer bestimmt seit Jahrhunderten das Leben im Küstendorf, in dem Natur und maritime Kultur eng verbunden sind. Im Dezember verleiht die Adventszeit der Küste einen besonders funkelnden Glanz.",
-      "fr-FR": "Les bâtiments colorés du front de mer de Porto Venere resplendissent de lumières festives sur la photo du jour. Au nord-ouest de l’Italie, ce petit village de pêcheurs qui jouxte les fameuses Cinq Terres, a su garder toute son authenticité. L’église San Pietro surplombe la mer tandis que l’historique château Doria veille sur le village.",
-      "es-ES": "Acurrucados a lo largo de la costa del noroeste de Italia, los coloridos edificios del paseo marítimo de Porto Venere brillan con luces festivas en la imagen de hoy. La iglesia de San Pedro domina el mar de Liguria, mientras que el histórico castillo Doria vigila el pueblo y su reflejo centellea en el puerto entre hileras de barcos amarrados. Porto Venere se sitúa al borde del golfo de los Poetas, llamado así por los escritores y artistas que durante mucho tiempo se han inspirado en este pintoresco tramo de costa. Durante siglos, esta localidad marinera ha tomado buena parte de su carácter del Mediterráneo, que fusiona belleza natural y cultura costera. En diciembre, la temporada navideña añade un destello extra a la costa.",
-      "ja-JP": "イタリア北西部の海岸沿いにあるポルトヴェーネレは、色とりどりの建物が並ぶ港町です。リグリア海を見下ろすサン・ピエトロ教会や、町を見守るようにそびえるドーリア城が印象的です。港には船が並び、建物の明かりが水面に映り込んでいます。この町がある「詩人の湾」は、美しい海岸に心ひかれた詩人や芸術家たちにちなんで名付けられました。地中海とともに歩んできた町は、12月になるとクリスマスの明かりに彩られ、ひときわ華やかな雰囲気に包まれます。",
-      "en-IN": "Nestled along the coast in north-west Italy, the colourful waterfront buildings of Porto Venere shine with festive lights in today's image. The Church of San Pietro overlooks the Ligurian Sea while the historic Doria Castle stands watch over the village, as its reflection shimmers across the harbour among rows of moored boats. Porto Venere sits at the edge of the Gulf of Poets, named for the writers and artists long inspired by this picturesque stretch of coastline. For centuries, the seaside village has drawn much of its character from the Mediterranean, blending its natural beauty and coastal culture. In December, the festive season adds a little extra sparkle to the coast.",
-      "it-IT": "Incastonato lungo la costa ligure, il borgo di Porto Venere risplende a festa nell'immagine di oggi. Mentre la Chiesa di San Pietro domina il mare, lo storico Castello Doria veglia sul villaggio, che si specchia luminoso tra le barche. Porto Venere sorge sulla sponda ovest del Golfo dei Poeti, che deve il suo nome ai tanti scrittori del passato ispirati dal suo suggestivo paesaggio. Da secoli, questo borgo marinaro mantiene inalterato il suo carattere mediterraneo, tra bellezze naturali e ricchezza culturale. E quando arriva dicembre, le feste lo illuminano con un tocco di magia.",
-      "pt-BR": "Situada na costa do noroeste da Itália, Porto Venere aparece na imagem de hoje com seus prédios coloridos à beira-mar iluminados por luzes festivas. A Igreja de San Pietro se ergue sobre o Mar da Ligúria, enquanto o histórico Castelo Doria parece vigiar a vila; seu reflexo cintila nas águas do porto entre fileiras de barcos ancorados. Porto Venere fica na extremidade do Golfo dos Poetas, assim chamado em homenagem aos escritores e artistas que, ao longo do tempo, encontraram inspiração nesse trecho pitoresco da costa. Há séculos, a vila litorânea molda grande parte de sua identidade a partir do Mediterrâneo, unindo beleza natural e cultura costeira. Em dezembro, a temporada de festas de fim de ano acrescenta um brilho ainda mais especial à costa.",
-      "zh-CN": "今天的图片中，坐落于意大利西北部海岸的韦内雷港，一排排色彩缤纷的滨水建筑在节日灯光下熠熠生辉。圣彼得教堂俯瞰利古里亚海，历史悠久的多里亚城堡则守望着村镇；停泊成排船只的港湾中，村镇的倒影随波闪烁。韦内雷港位于诗人湾边缘，这片海湾因长久以来从这段如画海岸线汲取灵感的作家和艺术家而得名。几个世纪以来，这座海滨村镇的风貌深受地中海影响，融自然之美与海岸文化于一体。到了12月，节日季又为这片海岸增添了几分光彩。"
+      "en-GB": "Lions may rule the savannah, but even these big cats need some time to rest and recharge. Although most of their time is spent on the ground, lions in Serengeti National Park are also capable climbers. Whether they're seeking refuge from biting insects, finding a vantage point from which to watch their prey, or trading their roars for snores like the pride in today's image, lions are often seen in treetops across the Serengeti. Visitors have spotted up to 12 lions resting together in a single acacia tree. If your New Year's Day looks similarly laid-back, consider yourself in good company. Sometimes the best way to start afresh is to slow down, get comfortable and recharge for whatever adventures the new year brings.",
+      "de-DE": "Löwen mögen zwar die Savanne beherrschen, doch auch diese Großkatzen brauchen Zeit, um sich auszuruhen und neue Kraft zu tanken. Obwohl sie den Großteil ihrer Zeit am Boden verbringen, sind Löwen im Serengeti-Nationalpark auch geschickte Kletterer. Oft suchen sie Schutz vor Insekten oder sichern sich einen Aussichtspunkt, um Beute zu beobachten. Oder aber sie wollen so wie das Rudel auf dem heutigen Bild, einfach weniger brüllen und lieber eine Runde schnarchen. In der Serengeti sieht man Löwen oft in den Baumkronen, Touristen sollen schon bis zu 12 Löwen gesichtet haben, die sich gemeinsam in einem einzigen Akazienbaum ausgeruht haben. Wenn Ihr Neujahrstag ähnlich entspannt verläuft, befinden Sie sich in guter Gesellschaft. Manchmal ist der beste Weg, einen Neuanfang zu machen, einfach einen Gang herunterzuschalten, es sich gemütlich zu machen und neue Energie zu tanken – für all die Abenteuer, die im neuen Jahr warten.",
+      "fr-FR": "Les lions règnent peut-être sur la savane, mais même ces grands félins ont besoin de temps pour se reposer et reprendre des forces. Bien qu’ils passent la majeure partie de leur temps au sol, les lions du parc national du Serengeti sont également d’excellents grimpeurs. Que ce soit pour échapper aux insectes ou pour s’assurer un point d’observation privilégié afin de guetter leurs proies, les lions aiment se retrouver à la cime des arbres.",
+      "es-ES": "Los leones pueden reinar en la sabana, pero hasta estos grandes felinos necesitan un rato para descansar y recargar fuerzas. Aunque pasan la mayor parte del tiempo en el suelo, los leones del parque nacional del Serengueti también son buenos trepadores. Tanto si buscan refugio frente a los insectos que pican, como si quieren ganar un punto de vigilancia para observar a sus presas o cambiar los rugidos por ronquidos, como la manada de la imagen de hoy, es habitual ver leones en las copas de los árboles del Serengueti. Algunos turistas han llegado a ver hasta 12 leones descansando juntos en una misma acacia.",
+      "ja-JP": "サバンナの王者ライオンも、ときにはのんびり休む時間が必要です。タンザニアのセレンゲティ国立公園では、普段は地上で過ごすライオンたちが、木の上でくつろぐ姿も見られます。虫を避けたり、高い場所から獲物を探したりするほか、写真のように木の上で昼寝をすることもあります。なかには、1本のアカシアの木で12頭ものライオンが一緒に休んでいたという目撃例もあります。新年の始まりをゆっくり過ごすのもいいですね。ライオンたちを見習って、のんびり体を休めながら、新しい一年に向けて元気を蓄えてみませんか。",
+      "en-IN": "Lions may rule the savannah, but even these big cats need some time to rest and recharge. Although most of their time is spent on the ground, lions in Serengeti National Park are also capable climbers. Whether they're seeking refuge from biting insects, gaining a vantage point to watch prey, or trading their roars for snores like the pride in today's image, lions are often seen in treetops across the Serengeti. Tourists have seen up to 12 lions resting together in a single acacia tree. If your New Year's Day looks similarly laid-back, consider yourself in good company. Sometimes the best way to start fresh is to slow down, get comfortable and recharge for whatever adventures the new year brings.",
+      "en-ww": "Lions may rule the savanna, but even these big cats need some time to rest and recharge. Although most of their time is spent on the ground, lions in Serengeti National Park are also capable climbers. Whether they're seeking refuge from biting insects, gaining a vantage point to watch prey, or trading their roars for snores like the pride in today's image, lions are often seen in treetops across the Serengeti. Tourists have seen up to 12 lions resting together in a single acacia tree. If your New Year's Day looks similarly laid-back, consider yourself in good company. Sometimes the best way to start fresh is to slow down, get comfortable, and recharge for whatever adventures the new year brings.",
+      "en-US": "Lions may rule the savanna, but even these big cats need some time to rest and recharge. Although most of their time is spent on the ground, lions in Serengeti National Park are also capable climbers. Whether they're seeking refuge from biting insects, gaining a vantage point to watch prey, or trading their roars for snores like the pride in today's image, lions are often seen in treetops across the Serengeti. Tourists have seen up to 12 lions resting together in a single acacia tree. If your New Year's Day looks similarly laid-back, consider yourself in good company. Sometimes the best way to start fresh is to slow down, get comfortable, and recharge for whatever adventures the new year brings.",
+      "en-CA": "Lions may rule the savannah, but even these big cats need some time to rest and recharge. Although most of their time is spent on the ground, lions in Serengeti National Park are also capable climbers. Whether they're seeking refuge from biting insects, gaining a vantage point to watch prey or trading their roars for snores like the pride in today's image, lions are often seen in treetops across the Serengeti. Tourists have seen up to 12 lions resting together in a single acacia tree. If your New Year's Day looks similarly laid-back, consider yourself in good company. Sometimes the best way to start fresh is to slow down, get comfortable and recharge for whatever adventures the new year brings.",
+      "it-IT": "Anche il re della savana ha bisogno di riposo! Nel Parco nazionale del Serengeti, in Tanzania, i leoni, abili arrampicatori, si rifugiano spesso sugli alberi per sfuggire agli insetti, osservare le prede dall’alto o semplicemente schiacciare un pisolino, come nell’immagine di oggi. Se anche tu, come questi grandi felini, vuoi trascorrere il Capodanno all’insegna del relax, sei in buona compagnia. Tra buoni propositi e nuovi progetti per il 2027, ricaricare le energie può essere la scelta migliore per iniziare l’anno col piede giusto.",
+      "pt-BR": "Os leões podem reinar na savana, mas até esses grandes felinos precisam de um tempo para descansar e recarregar as energias. Embora passem a maior parte do tempo no chão, os leões do Parque Nacional do Serengeti também são bons escaladores. Seja para escapar de insetos que picam, encontrar um ponto privilegiado para observar as presas ou trocar os rugidos pelos roncos, como o grupo de leões da imagem de hoje, é comum ver leões descansando nas copas das árvores por todo o Serengeti. Turistas já avistaram até 12 leões descansando juntos em uma única acácia. Se o seu dia de Ano-Novo estiver igualmente tranquilo, saiba que você está em boa companhia. Às vezes, a melhor maneira de começar de novo é desacelerar, ficar confortável e recarregar as energias para as aventuras que o novo ano trouxer.",
+      "zh-CN": "狮子也许是热带草原上的霸主，但连这些大猫也需要时间休息、恢复体力。虽然狮子大部分时间都待在地面上，塞伦盖蒂国家公园的狮子却也很会爬树。无论是为了躲避叮咬的昆虫、占据高处观察猎物，还是像今天图片中的狮群一样，把吼声换成鼾声，在塞伦盖蒂各处的树梢上都常能看到狮子。有游客曾看到多达12只狮子在同一棵金合欢类树上休息。要是你的元旦也过得这般悠闲，这群狮子可就和你想到一块儿去了。有时，新一年的最好开场，就是放慢脚步，舒服地歇一歇，为新年里不知会遇到的种种冒险养足精神。"
     },
     "quickFacts": {
-      "zh-CN": "韦内雷港与附近的五渔村同属一处联合国教科文组织世界遗产文化景观，于1997年列入《世界遗产名录》。"
+      "zh-CN": "雄狮和雌狮都会用吼声宣示领地。它们的吼声最远可传到5英里外。"
     },
     "captions": {
-      "en-ww": "Porto Venere, La Spezia, Italy",
-      "en-US": "Porto Venere, La Spezia, Italy",
-      "en-GB": "Porto Venere, La Spezia, Italy",
-      "en-CA": "Porto Venere, La Spezia, Italy",
-      "de-DE": "Porto Venere, La Spezia, Italien",
-      "fr-FR": "Porto Venere, La Spezia, Italie",
+      "en-GB": "Happy New Year!",
+      "de-DE": "Frohes Neues Jahr!",
+      "fr-FR": "Bonne année 2027 !",
       "it-IT": "",
-      "es-ES": "Porto Venere, La Spezia, Italia",
+      "es-ES": "¡Feliz Año Nuevo!",
       "pt-BR": "",
-      "ja-JP": "ポルトヴェーネレ、ラ・スペツィア、イタリア",
+      "ja-JP": "あけましておめでとうございます！",
       "zh-CN": "",
-      "en-IN": "Porto Venere, La Spezia, Italy"
+      "en-IN": "Happy New Year!"
     },
     "copyrightlinks": {
-      "en-ww": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italy&form=hpcapt&filters=HpDate%3a%2220261218_0800%22",
-      "en-US": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italy&form=hpcapt&filters=HpDate%3a%2220261218_0800%22",
-      "en-GB": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italy&form=hpcapt&filters=HpDate%3a%2220261218_0000%22",
-      "en-CA": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italy&form=hpcapt&filters=HpDate%3a%2220261218_0500%22",
-      "de-DE": "https://www.bing.com/search?q=Porto+Venere%2c+La+Spezia%2c+Italien&form=hpcapt&filters=HpDate%3a%2220261217_2300%22",
-      "fr-FR": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italie&form=hpcapt&filters=HpDate%3a%2220261217_2300%22",
-      "it-IT": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italia&form=hpcapt",
-      "es-ES": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italia&form=hpcapt&filters=HpDate%3a%2220261217_2300%22",
-      "pt-BR": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+It%c3%a1lia&form=hpcapt&mkt=pt-br",
-      "ja-JP": "https://www.bing.com/search?q=%e3%83%9d%e3%83%ab%e3%83%88%e3%83%b4%e3%82%a7%e3%83%bc%e3%83%8d%e3%83%ac+%e3%83%a9%e3%83%bb%e3%82%b9%e3%83%9a%e3%83%84%e3%82%a3%e3%82%a2+%e3%82%a4%e3%82%bf%e3%83%aa%e3%82%a2&form=hpcapt&filters=HpDate%3a%2220261217_1500%22",
-      "zh-CN": "https://www.bing.com/search?q=%e6%84%8f%e5%a4%a7%e5%88%a9%e6%8b%89%e6%96%af%e4%bd%a9%e9%bd%90%e4%ba%9a%e9%9f%a6%e5%86%85%e9%9b%b7%e6%b8%af&form=hpcapt&mkt=zh-cn",
-      "en-IN": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italy&form=hpcapt&filters=HpDate%3a%2220261217_1830%22"
+      "en-GB": "https://www.bing.com/search?q=New+Year%27s+Day&form=hpcapt&filters=HpDate%3a%2220270101_0000%22",
+      "de-DE": "https://www.bing.com/search?q=Neujahrstag&form=hpcapt&filters=HpDate%3a%2220261231_2300%22",
+      "fr-FR": "https://www.bing.com/search?q=Jour+de+l%27an&form=hpcapt&filters=HpDate%3a%2220261231_2300%22",
+      "it-IT": "https://www.bing.com/search?q=Capodanno&form=hpcapt",
+      "es-ES": "https://www.bing.com/search?q=A%c3%b1o+Nuevo&form=hpcapt&filters=HpDate%3a%2220261231_2300%22",
+      "pt-BR": "https://www.bing.com/search?q=Dia+de+Ano-Novo&form=hpcapt&mkt=pt-br",
+      "ja-JP": "https://www.bing.com/search?q=%e5%85%83%e6%97%a5&form=hpcapt&filters=HpDate%3a%2220261231_1500%22",
+      "zh-CN": "https://www.bing.com/search?q=%e5%85%83%e6%97%a6&form=hpcapt&mkt=zh-cn",
+      "en-IN": "https://www.bing.com/search?q=New+Year%27s+Day&form=hpcapt&filters=HpDate%3a%2220261231_1830%22"
     },
     "urlbases": {
-      "en-ww": "/th?id=OHR.PortoVenere_EN-US4168711770",
-      "en-US": "/th?id=OHR.PortoVenere_EN-US4168711770",
-      "en-GB": "/th?id=OHR.PortoVenere_EN-GB4163386040",
-      "en-CA": "/th?id=OHR.PortoVenere_EN-CA4367846440",
-      "de-DE": "/th?id=OHR.PortoVenere_DE-DE6629367553",
-      "fr-FR": "/th?id=OHR.PortoVenere_FR-FR2895931220",
-      "it-IT": "/th?id=OHR.PortoVenere_IT-IT5722217521",
-      "es-ES": "/th?id=OHR.PortoVenere_ES-ES8556483537",
-      "pt-BR": "/th?id=OHR.PortoVenere_PT-BR9003412312",
-      "ja-JP": "/th?id=OHR.PortoVenere_JA-JP6027701917",
-      "zh-CN": "/th?id=OHR.PortoVenere_ZH-CN2256584154",
-      "en-IN": "/th?id=OHR.PortoVenere_EN-IN1826301450"
-    }
-  },
-  "TadamiLineTrain": {
-    "name": "TadamiLineTrain",
-    "urlbase": "/th?id=OHR.TadamiLineTrain_EN-US7961115982",
-    "date": "20261217",
-    "dateFormatted": "December 17, 2026",
-    "markets": [
-      {
-        "code": "en-ww",
-        "name": "GB",
-        "flag": "ww"
-      },
-      {
-        "code": "en-US",
-        "name": "US",
-        "flag": "us"
-      },
-      {
-        "code": "en-CA",
-        "name": "CA",
-        "flag": "ca"
-      }
-    ],
-    "titles": {
-      "en-ww": "Taking the scenic route. First Tadami River Bridge, Japan",
-      "en-US": "Taking the scenic route. First Tadami River Bridge, Japan",
-      "en-CA": "Taking the scenic route. First Tadami River Bridge, Japan",
-      "en-GB": "Taking the scenic route. First Tadami River Bridge, Japan",
-      "de-DE": "Eine malerische Strecke. Erste Tadami-Brücke, Japan",
-      "fr-FR": "Emprunter l’itinéraire panoramique. Train de Tadami, préfecture de Fukushima",
-      "it-IT": "Rotaie da sogno",
-      "es-ES": "Por la ruta más pintoresca. Primer puente sobre el río Tadami, Japón",
-      "pt-BR": "O caminho é o espetáculo",
-      "ja-JP": "絶景を楽しむ列車の旅. 第一只見川橋梁、日本",
-      "zh-CN": "沿途皆是风景",
-      "en-IN": "Taking the scenic route. First Tadami River Bridge, Japan"
-    },
-    "copyrights": {
-      "en-ww": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)",
-      "en-US": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)",
-      "en-CA": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)",
-      "en-GB": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)",
-      "de-DE": "Erste Tadami-Brücke, Präfektur Fukushima, Japan (© iStock/Getty Images Plus)",
-      "fr-FR": "Train de Tadami traversant le pont n˚1, Japon (© iStock/Getty Images Plus)",
-      "it-IT": "Primo ponte sul fiume Tadami, prefettura di Fukushima, Giappone (© iStock/Getty Images Plus)",
-      "es-ES": "Primer puente sobre el río Tadami, prefectura de Fukushima, Japón (© iStock/Getty Images Plus)",
-      "pt-BR": "Primeira Ponte sobre o Rio Tadami, província de Fukushima, Japão (© iStock/Getty Images Plus)",
-      "ja-JP": "第一只見川橋梁、福島県、日本 (© iStock/Getty Images Plus)",
-      "zh-CN": "第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus)",
-      "en-IN": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)"
-    },
-    "descs": {
-      "en-ww": "Welcome to one of Japan's snowiest regions, where this little train carries passengers across 84 miles of rugged, mountainous landscapes. The Tadami Line runs through some of the most rural parts of Fukushima Prefecture before crossing into its neighbor, Niigata, on the country's biggest island, Honshu.",
-      "en-US": "Welcome to one of Japan's snowiest regions, where this little train carries passengers across 84 miles of rugged, mountainous landscapes. The Tadami Line runs through some of the most rural parts of Fukushima Prefecture before crossing into its neighbor, Niigata, on the country's biggest island, Honshu.",
-      "en-CA": "Welcome to one of Japan’s snowiest regions, where a small train carries passengers across 135 kilometres of rugged mountain scenery. The Tadami Line passes through some of the most remote parts of Fukushima Prefecture before crossing into neighbouring Niigata on Honshu, Japan’s largest island. Winding alongside the Tadami River, the railway travels through tunnels, over bridges and past forested mountains, offering striking views in every season. One of its most famous landmarks is the First Tadami River Bridge, shown in today’s image spanning a wooded valley with its iron framework reflected in the waters below. For photographers hoping to capture the perfect shot, timing is everything as the distinctive green train makes its way between stations near the town of Mishima.",
-      "en-GB": "Welcome to one of Japan's snowiest regions, where this little train carries passengers along 135 kilometres of rugged mountain scenery. The Tadami Line runs through some of the most rural parts of Fukushima Prefecture before crossing into neighbouring Niigata Prefecture, on Honshu, Japan's largest island.",
-      "de-DE": "Willkommen in einer der schneereichsten Regionen Japans, wo dieser kleine Zug Fahrgäste durch 135 Kilometer raue Berglandschaft befördert. Die Tadami-Linie durchquert einige der ländlichsten Gebiete der Präfektur Fukushima, bevor sie in die Nachbarpräfektur Niigata auf der größten Insel des Landes, Honshū, weiterfährt.",
-      "fr-FR": "La ligne Tadami est une ligne ferroviaire qui traverse les zones rurales de la préfecture de Fukushima, avant d’arriver à Honshu, la plus grande île du Japon. Ce petit train vert transporte ses passagers sur un parcours de 135 kilomètres à travers des paysages montagneux escarpés qui rend le trajet des plus photogénique. La voie ferrée serpente le long de la rivière Tadami, traverse des tunnels et enjambe de nombreux ponts. Le pont n˚1 sur cette photo est le plus prisé des photographes, sa structure en fer se reflétant dans les eaux de la rivière entourée d’une vallée boisée.",
-      "es-ES": "Bienvenidos a una de las regiones más nevadas de Japón, donde este pequeño tren transporta pasajeros a lo largo de 135 km de paisajes montañosos y escarpados. La línea Tadami atraviesa algunas de las zonas más rurales de la prefectura de Fukushima antes de cruzar a la vecina Niigata, en Honshu, la isla más grande del país.",
-      "ja-JP": "日本有数の豪雪地帯を走る只見線は、福島県と新潟県を結ぶ全長約135kmのローカル線です。只見川に沿って山あいを進み、トンネルを抜け、いくつもの橋を渡りながら、のどかな風景の中を走ります。冬は一面の銀世界、夏は鮮やかな緑、秋は赤や黄色に染まる山々と、季節ごとに違った表情を楽しめます。なかでも三島町の第一只見川橋梁は人気の撮影スポットです。川面に映る鉄橋の上を小さな列車が通るタイミングを狙えば、絵になる一枚が撮れます。",
-      "en-IN": "Welcome to one of Japan's snowiest regions, where this little train carries passengers across 135 km of rugged, mountainous landscapes. The Tadami Line runs through some of the most rural parts of Fukushima Prefecture before crossing into its neighbour, Niigata, on the country's biggest island, Honshu.",
-      "it-IT": "Benvenuti in una delle regioni più nevose del Giappone, dove la linea Tadami si estende per 135 chilometri tra boschi e suggestivi paesaggi montani. Il percorso ferroviario attraversa le aree rurali della prefettura di Fukushima fino a raggiungere Niigata, sull’isola di Honshu. Queste rotaie da sogno si snodano lungo il fiume Tadami tra montagne, gallerie e numerosi ponti, regalando in ogni stagione scenari colorati, dal bianco invernale al verde estivo, fino alle sfumature dorate dell’autunno. Nell’immagine di oggi, uno dei luoghi più fotografati: il primo ponte sul fiume Tadami, mentre si specchia nell’acqua sottostante.",
-      "pt-BR": "Bem-vindo a uma das regiões com mais neve do Japão, onde este pequeno trem transporta passageiros por cerca de 135 quilômetros através de paisagens montanhosas e acidentadas. A Linha Tadami atravessa algumas das áreas mais rurais da província de Fukushima antes de seguir para a província vizinha de Niigata, na maior ilha do país, Honshu. A ferrovia serpenteia ao longo do rio Tadami, passando por montanhas, atravessando túneis e cruzando inúmeras pontes. Cada estação traz cenários pitorescos, desde a paisagem prateada coberta de neve no inverno até a vegetação exuberante do verão e os tons de vermelho e dourado do outono.",
-      "zh-CN": "欢迎来到日本降雪最多的地区之一。在这里，这列小火车载着乘客穿越84英里崎岖的山地风光。只见线穿过福岛县一些最偏远的乡村地区，随后进入毗邻的新潟；两地都位于日本最大的岛屿本州岛上。"
-    },
-    "quickFacts": {
-      "zh-CN": "2011年7月的暴雨导致只见线部分路段停运；2022年10月1日，该线恢复全线运行。"
-    },
-    "captions": {
-      "en-ww": "First Tadami River Bridge, Japan",
-      "en-US": "First Tadami River Bridge, Japan",
-      "en-CA": "First Tadami River Bridge, Japan"
-    },
-    "copyrightlinks": {
-      "en-ww": "https://www.bing.com/search?q=Tadami+Line+Japan&form=hpcapt&filters=HpDate%3a%2220261217_0800%22",
-      "en-US": "https://www.bing.com/search?q=Tadami+Line+Japan&form=hpcapt&filters=HpDate%3a%2220261217_0800%22",
-      "en-CA": "https://www.bing.com/search?q=Tadami+Line+Japan&form=hpcapt&filters=HpDate%3a%2220261217_0500%22"
-    },
-    "urlbases": {
-      "en-ww": "/th?id=OHR.TadamiLineTrain_EN-US7961115982",
-      "en-US": "/th?id=OHR.TadamiLineTrain_EN-US7961115982",
-      "en-CA": "/th?id=OHR.TadamiLineTrain_EN-CA7571627233"
-    }
-  },
-  "LondonNYE": {
-    "name": "LondonNYE",
-    "urlbase": "/th?id=OHR.LondonNYE_EN-GB4428693194",
-    "date": "20261231",
-    "dateFormatted": "December 31, 2026",
-    "markets": [
-      {
-        "code": "en-GB",
-        "name": "UK",
-        "flag": "gb"
-      },
-      {
-        "code": "de-DE",
-        "name": "DE",
-        "flag": "de"
-      },
-      {
-        "code": "fr-FR",
-        "name": "FR",
-        "flag": "fr"
-      },
-      {
-        "code": "es-ES",
-        "name": "ES",
-        "flag": "es"
-      },
-      {
-        "code": "pt-BR",
-        "name": "BR",
-        "flag": "br"
-      },
-      {
-        "code": "ja-JP",
-        "name": "JP",
-        "flag": "jp"
-      },
-      {
-        "code": "zh-CN",
-        "name": "CN",
-        "flag": "cn"
-      },
-      {
-        "code": "en-IN",
-        "name": "IN",
-        "flag": "in"
-      }
-    ],
-    "titles": {
-      "en-GB": "Goodbye 2026! New Year's Eve",
-      "de-DE": "Lebe wohl 2026! Silvester",
-      "fr-FR": "Au revoir 2026, bon réveillon ! Réveillon du nouvel an",
-      "es-ES": "¡Adiós, 2026! Nochevieja",
-      "pt-BR": "Tchau, 2026!",
-      "ja-JP": "2026年、ありがとう！ 大晦日",
-      "zh-CN": "跨年夜午夜的大本钟，伦敦，英格兰",
-      "en-IN": "Goodbye 2026! New Year's Eve",
-      "en-ww": "Goodbye 2026! Big Ben at midnight on New Year's Eve, London, England",
-      "en-US": "Goodbye 2026! Big Ben at midnight on New Year's Eve, London, England",
-      "en-CA": "Goodbye 2026! Big Ben at midnight on New Year's Eve, London, England"
-    },
-    "copyrights": {
-      "en-GB": "Big Ben at midnight on New Year's Eve, London (© oversnap/Getty Images)",
-      "de-DE": "Big Ben um Mitternacht zu Silvester, London, England (© oversnap/Getty Images)",
-      "fr-FR": "Big Ben le soir du réveillon, Londres, Angleterre (© oversnap/Getty Images)",
-      "es-ES": "El \"Big Ben\" a medianoche en Nochevieja, Londres, Inglaterra (© oversnap/Getty Images)",
-      "pt-BR": "Big Ben à meia-noite na véspera de Ano-Novo, Londres, Inglaterra (© oversnap/Getty Images)",
-      "ja-JP": "大晦日の深夜0時を迎えたビッグ・ベン、ロンドン、イングランド (© oversnap/Getty Images)",
-      "zh-CN": "跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)",
-      "en-IN": "Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)",
-      "en-ww": "© oversnap/Getty Images",
-      "en-US": "© oversnap/Getty Images",
-      "en-CA": "© oversnap/Getty Images"
-    },
-    "descs": {
-      "en-GB": "As midnight approaches and the year draws to a close, the chimes of Big Ben form an iconic part of London's New Year's Eve celebrations, alongside a spectacular fireworks display that lights up the city's skyline. The famous Elizabeth Tower, beside the Houses of Parliament, has become one of London's most recognisable landmarks. Its Great Clock began keeping time in 1859, with Big Ben's famous strikes returning to full service in 1863. The chimes were first broadcast across the UK on New Year's Eve in 1923, inviting the nation to join the countdown as the minute hand ticks towards midnight. Whether you're bidding the old year farewell with fireworks, singing Auld Lang Syne or joining one of the countless other New Year traditions around the world, we wish you a great one. See you next year!",
-      "de-DE": "Wenn das Jahr um Mitternacht zu Ende geht, sind die Glockenschläge des Big Ben ein fester Bestandteil der Londoner Feierlichkeiten und läuten ein riesiges Feuerwerk ein, das die Skyline und den Himmel über der Stadt in allen Farben erstrahlen lässt. Der berühmte Uhrturm beim Parlamentsgebäude schlägt den Londonern schon seit 1863 die Stunde, doch seit 1923 wird sein Silvesterglockenspiel weltweit übertragen und lädt den Rest der Welt dazu ein, gemeinsam die letzten Sekunden bis Mitternacht hinunterzuzählen. Wo und wie auch immer Sie das alte Jahr verabschieden – wir wünschen Ihnen einen guten Rutsch ins Neue Jahr!",
-      "fr-FR": "À minuit, alors que l'année touche à sa fin, les carillons de Big Ben constituent un élément incontournable des célébrations londoniennes, marquant le début d'un immense feu d'artifice qui illumine la ville. La célèbre tour de l'horloge située près du Parlement et du palais de Westminster, sonne depuis 1863, mais ses carillons du réveillon du Nouvel An sont diffusés à plus grande échelle depuis 1923.",
-      "es-ES": "Cuando suena la medianoche y termina el año, las campanadas del Big Ben son una parte emblemática de las celebraciones de Londres y dan paso a un enorme espectáculo de fuegos artificiales que ilumina el horizonte de la ciudad. La célebre torre del reloj, junto a las Casas del Parlamento, marca las horas para los londinenses desde 1863, pero sus campanadas de Nochevieja se retransmiten ampliamente desde 1923, e invitan al resto del mundo a unirse a la cuenta atrás mientras el minutero se acerca a las 12.",
-      "ja-JP": "2026年、ありがとう！ 大晦日の深夜0時を迎えたビッグ・ベン、ロンドン、イングランド. 大晦日のロンドンでは、深夜0時を告げるビッグ・ベンの鐘の音とともに、華やかな花火が夜空を彩ります。国会議事堂のそばに立つ時計塔では、19世紀から時を告げる鐘が鳴り響き、1923年からは大晦日の鐘の音がラジオを通じて広く届けられるようになりました。世界各地でも、花火や歌など、さまざまな方法で新年を迎えます。皆さん、よいお年をお迎えください。また来年！",
-      "en-IN": "As midnight strikes and the year ends, the chimes of Big Ben form an iconic part of London's celebrations, launching a huge firework display that lights up the city's skyline. The famous clock tower near the Houses of Parliament has sounded out the hour for Londoners since 1863, but its New Year's Eve chimes have been broadcast more widely since 1923, inviting the rest of the world to join the countdown as the minute hand ticks toward 12 o'clock. Whether you're bidding the old year farewell with fireworks, celebrating with family and friends, heading out to a New Year's Eve party or joining in one of the many traditions that welcome the new year, we wish you a fantastic one. See you next year!",
-      "en-ww": "As midnight strikes and the year ends, the chimes of Big Ben form an iconic part of London's celebrations, launching a huge firework display that lights up the city's skyline. The famous clock tower near the Houses of Parliament has sounded out the hour for Londoners since 1863, but its New Year's Eve chimes have been broadcast more widely since 1923, inviting the rest of the world to join the countdown as the minute hand ticks toward 12 o'clock. Whether you're bidding the old year farewell with fireworks, a rendition of Auld Lang Syne, watching the Times Square Ball Drop, or joining countless other New Year traditions worldwide, we wish you a great one. See you next year!",
-      "en-US": "As midnight strikes and the year ends, the chimes of Big Ben form an iconic part of London's celebrations, launching a huge firework display that lights up the city's skyline. The famous clock tower near the Houses of Parliament has sounded out the hour for Londoners since 1863, but its New Year's Eve chimes have been broadcast more widely since 1923, inviting the rest of the world to join the countdown as the minute hand ticks toward 12 o'clock. Whether you're bidding the old year farewell with fireworks, a rendition of Auld Lang Syne, watching the Times Square Ball Drop, or joining countless other New Year traditions worldwide, we wish you a great one. See you next year!",
-      "en-CA": "As midnight strikes and the year ends, the chimes of Big Ben form an iconic part of London's celebrations, launching a huge firework display that lights up the city's skyline. The famous clock tower near the Houses of Parliament has sounded out the hour for Londoners since 1863, but its New Year's Eve chimes have been broadcast more widely since 1923, inviting the rest of the world to join the countdown as the minute hand ticks toward 12 o'clock. Whether you're bidding the old year farewell with fireworks, a rendition of Auld Lang Syne, watching the Times Square Ball Drop or joining countless other New Year traditions worldwide, we wish you a great one. See you next year!",
-      "pt-BR": "Quando chega a meia-noite e o ano termina, as badaladas do Big Ben se tornam uma das marcas mais emblemáticas das comemorações de Londres, dando início a um grande show de fogos de artifício que ilumina o horizonte da cidade. A famosa torre do relógio, próxima ao Parlamento britânico, marca as horas para os londrinos desde 1863, mas suas badaladas na véspera de Ano-Novo passaram a ser transmitidas para um público mais amplo a partir de 1923, convidando o resto do mundo a participar da contagem regressiva enquanto o ponteiro dos minutos se aproxima da meia-noite.",
-      "zh-CN": "午夜钟声响起，旧的一年落下帷幕。大本钟的钟声是伦敦庆祝活动的一大标志，也拉开了盛大烟花表演的序幕，焰火随即点亮城市天际线。自1863年以来，英国国会大厦附近这座著名的钟楼一直为伦敦市民报时；而从1923年起，跨年夜的钟声通过广播传得更远，邀请世界各地的人们在分针走向12点时一同倒数。无论你以焰火告别旧年，唱起《友谊地久天长》，观看时报广场水晶球降落仪式，还是参与世界各地数不尽的其他跨年传统，我们都祝你新年快乐。明年见！"
-    },
-    "quickFacts": {
-      "en-ww": "Although widely known as Big Ben, the clock tower is officially called the Elizabeth Tower. Big Ben is the name given to the great bell inside it.",
-      "en-US": "Although widely known as Big Ben, the clock tower is officially called the Elizabeth Tower. Big Ben is the name given to the great bell inside it.",
-      "en-GB": "Although widely known as Big Ben, the clock tower is officially called the Elizabeth Tower. Big Ben is the name given to the great bell inside it.",
-      "en-CA": "Although widely known as Big Ben, the clock tower is officially called the Elizabeth Tower. Big Ben is the name given to the great bell inside it.",
-      "de-DE": "Obwohl er allgemein als Big Ben bekannt ist, heißt der Uhrturm offiziell „Elizabeth Tower“. Big Ben ist eigentlich der Name der großen Glocke, die sich darin befindet.",
-      "fr-FR": "Communément appelée « Big Ben », la tour de l'horloge se nomme Elizabeth Tower. « Big Ben » est la cloche qui s'y trouve.",
-      "es-ES": "Aunque se le conoce popularmente como Big Ben, la torre del reloj se llama oficialmente Torre Elizabeth. Big Ben es el nombre que recibe la gran campana que alberga.",
-      "pt-BR": "Embora seja amplamente conhecida como Big Ben, a torre do relógio se chama oficialmente Elizabeth Tower. Big Ben é o nome dado ao grande sino que fica em seu interior.",
-      "ja-JP": "時計塔として知られる「ビッグ・ベン」ですが、塔の正式名称は「エリザベス・タワー」です。ビッグ・ベンとは、塔の中にある大きな鐘の愛称です。",
-      "zh-CN": "在大本钟所在钟楼的大钟钟摆上加放一枚英国货币十进制改革前的便士，时钟每天就会多走0.4秒。",
-      "en-IN": "Although widely known as Big Ben, the clock tower is officially called the Elizabeth Tower. Big Ben is the name given to the great bell inside it."
-    },
-    "captions": {
-      "en-GB": "New Year's Eve",
-      "de-DE": "Silvester",
-      "fr-FR": "Réveillon du nouvel an",
-      "es-ES": "Nochevieja",
-      "pt-BR": "",
-      "ja-JP": "大晦日",
-      "zh-CN": "",
-      "en-IN": "New Year's Eve"
-    },
-    "copyrightlinks": {
-      "en-GB": "https://www.bing.com/search?q=New+Year%27s+Eve&form=hpcapt&filters=HpDate%3a%2220261231_0000%22",
-      "de-DE": "https://www.bing.com/search?q=Silvester&form=hpcapt&filters=HpDate%3a%2220261230_2300%22",
-      "fr-FR": "https://www.bing.com/search?q=R%c3%a9veillon+Saint-Sylvestre&form=hpcapt&filters=HpDate%3a%2220261230_2300%22",
-      "es-ES": "https://www.bing.com/search?q=Nochevieja&form=hpcapt&filters=HpDate%3a%2220261230_2300%22",
-      "pt-BR": "https://www.bing.com/search?q=V%c3%a9spera+de+ano-novo&form=hpcapt&mkt=pt-br",
-      "ja-JP": "https://www.bing.com/search?q=%e5%a4%a7%e6%99%a6%e6%97%a5&form=hpcapt&filters=HpDate%3a%2220261230_1500%22",
-      "zh-CN": "https://www.bing.com/search?q=%e8%b7%a8%e5%b9%b4%e5%a4%9c&form=hpcapt&mkt=zh-cn",
-      "en-IN": "https://www.bing.com/search?q=New+Year%27s+Eve&form=hpcapt&filters=HpDate%3a%2220261230_1830%22"
-    },
-    "urlbases": {
-      "en-GB": "/th?id=OHR.LondonNYE_EN-GB4428693194",
-      "de-DE": "/th?id=OHR.LondonNYE_DE-DE7304061780",
-      "fr-FR": "/th?id=OHR.LondonNYE_FR-FR8145249590",
-      "es-ES": "/th?id=OHR.LondonNYE_ES-ES6909295031",
-      "pt-BR": "/th?id=OHR.LondonNYE_PT-BR2636715556",
-      "ja-JP": "/th?id=OHR.LondonNYE_JA-JP4365105791",
-      "zh-CN": "/th?id=OHR.LondonNYE_ZH-CN5407461757",
-      "en-IN": "/th?id=OHR.LondonNYE_EN-IN2867585790"
+      "en-GB": "/th?id=OHR.TreeLions_EN-GB1743366444",
+      "de-DE": "/th?id=OHR.TreeLions_DE-DE4915515039",
+      "fr-FR": "/th?id=OHR.TreeLions_FR-FR1396262380",
+      "it-IT": "/th?id=OHR.TreeLions_IT-IT4616749977",
+      "es-ES": "/th?id=OHR.TreeLions_ES-ES1955401832",
+      "pt-BR": "/th?id=OHR.TreeLions_PT-BR5229932422",
+      "ja-JP": "/th?id=OHR.TreeLions_JA-JP8070279782",
+      "zh-CN": "/th?id=OHR.TreeLions_ZH-CN7162636551",
+      "en-IN": "/th?id=OHR.TreeLions_EN-IN0702760887"
     }
   },
   "CapodannoTorino": {
@@ -2350,6 +2350,89 @@
     },
     "urlbases": {
       "zh-CN": "/th?id=OHR.BNPsunrise_ZH-CN2905271043"
+    }
+  },
+  "TadamiLineTrain": {
+    "name": "TadamiLineTrain",
+    "urlbase": "/th?id=OHR.TadamiLineTrain_EN-US7961115982",
+    "date": "20261217",
+    "dateFormatted": "December 17, 2026",
+    "markets": [
+      {
+        "code": "en-ww",
+        "name": "GB",
+        "flag": "ww"
+      },
+      {
+        "code": "en-US",
+        "name": "US",
+        "flag": "us"
+      },
+      {
+        "code": "en-CA",
+        "name": "CA",
+        "flag": "ca"
+      }
+    ],
+    "titles": {
+      "en-ww": "Taking the scenic route. First Tadami River Bridge, Japan",
+      "en-US": "Taking the scenic route. First Tadami River Bridge, Japan",
+      "en-CA": "Taking the scenic route. First Tadami River Bridge, Japan",
+      "en-GB": "Taking the scenic route. First Tadami River Bridge, Japan",
+      "de-DE": "Eine malerische Strecke. Erste Tadami-Brücke, Japan",
+      "fr-FR": "Emprunter l’itinéraire panoramique. Train de Tadami, préfecture de Fukushima",
+      "it-IT": "Rotaie da sogno",
+      "es-ES": "Por la ruta más pintoresca. Primer puente sobre el río Tadami, Japón",
+      "pt-BR": "O caminho é o espetáculo",
+      "ja-JP": "絶景を楽しむ列車の旅. 第一只見川橋梁、日本",
+      "zh-CN": "沿途皆是风景",
+      "en-IN": "Taking the scenic route. First Tadami River Bridge, Japan"
+    },
+    "copyrights": {
+      "en-ww": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)",
+      "en-US": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)",
+      "en-CA": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)",
+      "en-GB": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)",
+      "de-DE": "Erste Tadami-Brücke, Präfektur Fukushima, Japan (© iStock/Getty Images Plus)",
+      "fr-FR": "Train de Tadami traversant le pont n˚1, Japon (© iStock/Getty Images Plus)",
+      "it-IT": "Primo ponte sul fiume Tadami, prefettura di Fukushima, Giappone (© iStock/Getty Images Plus)",
+      "es-ES": "Primer puente sobre el río Tadami, prefectura de Fukushima, Japón (© iStock/Getty Images Plus)",
+      "pt-BR": "Primeira Ponte sobre o Rio Tadami, província de Fukushima, Japão (© iStock/Getty Images Plus)",
+      "ja-JP": "第一只見川橋梁、福島県、日本 (© iStock/Getty Images Plus)",
+      "zh-CN": "第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus)",
+      "en-IN": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)"
+    },
+    "descs": {
+      "en-ww": "Welcome to one of Japan's snowiest regions, where this little train carries passengers across 84 miles of rugged, mountainous landscapes. The Tadami Line runs through some of the most rural parts of Fukushima Prefecture before crossing into its neighbor, Niigata, on the country's biggest island, Honshu.",
+      "en-US": "Welcome to one of Japan's snowiest regions, where this little train carries passengers across 84 miles of rugged, mountainous landscapes. The Tadami Line runs through some of the most rural parts of Fukushima Prefecture before crossing into its neighbor, Niigata, on the country's biggest island, Honshu.",
+      "en-CA": "Welcome to one of Japan’s snowiest regions, where a small train carries passengers across 135 kilometres of rugged mountain scenery. The Tadami Line passes through some of the most remote parts of Fukushima Prefecture before crossing into neighbouring Niigata on Honshu, Japan’s largest island. Winding alongside the Tadami River, the railway travels through tunnels, over bridges and past forested mountains, offering striking views in every season. One of its most famous landmarks is the First Tadami River Bridge, shown in today’s image spanning a wooded valley with its iron framework reflected in the waters below. For photographers hoping to capture the perfect shot, timing is everything as the distinctive green train makes its way between stations near the town of Mishima.",
+      "en-GB": "Welcome to one of Japan's snowiest regions, where this little train carries passengers along 135 kilometres of rugged mountain scenery. The Tadami Line runs through some of the most rural parts of Fukushima Prefecture before crossing into neighbouring Niigata Prefecture, on Honshu, Japan's largest island.",
+      "de-DE": "Willkommen in einer der schneereichsten Regionen Japans, wo dieser kleine Zug Fahrgäste durch 135 Kilometer raue Berglandschaft befördert. Die Tadami-Linie durchquert einige der ländlichsten Gebiete der Präfektur Fukushima, bevor sie in die Nachbarpräfektur Niigata auf der größten Insel des Landes, Honshū, weiterfährt.",
+      "fr-FR": "La ligne Tadami est une ligne ferroviaire qui traverse les zones rurales de la préfecture de Fukushima, avant d’arriver à Honshu, la plus grande île du Japon. Ce petit train vert transporte ses passagers sur un parcours de 135 kilomètres à travers des paysages montagneux escarpés qui rend le trajet des plus photogénique. La voie ferrée serpente le long de la rivière Tadami, traverse des tunnels et enjambe de nombreux ponts. Le pont n˚1 sur cette photo est le plus prisé des photographes, sa structure en fer se reflétant dans les eaux de la rivière entourée d’une vallée boisée.",
+      "es-ES": "Bienvenidos a una de las regiones más nevadas de Japón, donde este pequeño tren transporta pasajeros a lo largo de 135 km de paisajes montañosos y escarpados. La línea Tadami atraviesa algunas de las zonas más rurales de la prefectura de Fukushima antes de cruzar a la vecina Niigata, en Honshu, la isla más grande del país.",
+      "ja-JP": "日本有数の豪雪地帯を走る只見線は、福島県と新潟県を結ぶ全長約135kmのローカル線です。只見川に沿って山あいを進み、トンネルを抜け、いくつもの橋を渡りながら、のどかな風景の中を走ります。冬は一面の銀世界、夏は鮮やかな緑、秋は赤や黄色に染まる山々と、季節ごとに違った表情を楽しめます。なかでも三島町の第一只見川橋梁は人気の撮影スポットです。川面に映る鉄橋の上を小さな列車が通るタイミングを狙えば、絵になる一枚が撮れます。",
+      "en-IN": "Welcome to one of Japan's snowiest regions, where this little train carries passengers across 135 km of rugged, mountainous landscapes. The Tadami Line runs through some of the most rural parts of Fukushima Prefecture before crossing into its neighbour, Niigata, on the country's biggest island, Honshu.",
+      "it-IT": "Benvenuti in una delle regioni più nevose del Giappone, dove la linea Tadami si estende per 135 chilometri tra boschi e suggestivi paesaggi montani. Il percorso ferroviario attraversa le aree rurali della prefettura di Fukushima fino a raggiungere Niigata, sull’isola di Honshu. Queste rotaie da sogno si snodano lungo il fiume Tadami tra montagne, gallerie e numerosi ponti, regalando in ogni stagione scenari colorati, dal bianco invernale al verde estivo, fino alle sfumature dorate dell’autunno. Nell’immagine di oggi, uno dei luoghi più fotografati: il primo ponte sul fiume Tadami, mentre si specchia nell’acqua sottostante.",
+      "pt-BR": "Bem-vindo a uma das regiões com mais neve do Japão, onde este pequeno trem transporta passageiros por cerca de 135 quilômetros através de paisagens montanhosas e acidentadas. A Linha Tadami atravessa algumas das áreas mais rurais da província de Fukushima antes de seguir para a província vizinha de Niigata, na maior ilha do país, Honshu. A ferrovia serpenteia ao longo do rio Tadami, passando por montanhas, atravessando túneis e cruzando inúmeras pontes. Cada estação traz cenários pitorescos, desde a paisagem prateada coberta de neve no inverno até a vegetação exuberante do verão e os tons de vermelho e dourado do outono.",
+      "zh-CN": "欢迎来到日本降雪最多的地区之一。在这里，这列小火车载着乘客穿越84英里崎岖的山地风光。只见线穿过福岛县一些最偏远的乡村地区，随后进入毗邻的新潟；两地都位于日本最大的岛屿本州岛上。"
+    },
+    "quickFacts": {
+      "zh-CN": "2011年7月的暴雨导致只见线部分路段停运；2022年10月1日，该线恢复全线运行。"
+    },
+    "captions": {
+      "en-ww": "First Tadami River Bridge, Japan",
+      "en-US": "First Tadami River Bridge, Japan",
+      "en-CA": "First Tadami River Bridge, Japan"
+    },
+    "copyrightlinks": {
+      "en-ww": "https://www.bing.com/search?q=Tadami+Line+Japan&form=hpcapt&filters=HpDate%3a%2220261217_0800%22",
+      "en-US": "https://www.bing.com/search?q=Tadami+Line+Japan&form=hpcapt&filters=HpDate%3a%2220261217_0800%22",
+      "en-CA": "https://www.bing.com/search?q=Tadami+Line+Japan&form=hpcapt&filters=HpDate%3a%2220261217_0500%22"
+    },
+    "urlbases": {
+      "en-ww": "/th?id=OHR.TadamiLineTrain_EN-US7961115982",
+      "en-US": "/th?id=OHR.TadamiLineTrain_EN-US7961115982",
+      "en-CA": "/th?id=OHR.TadamiLineTrain_EN-CA7571627233"
     }
   },
   "Pokljuka": {
